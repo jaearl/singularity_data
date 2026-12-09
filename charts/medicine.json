@@ -1,0 +1,85 @@
+{
+  "id": "medicine",
+  "order": 12,
+  "title": "Medicine: licensing exam questions",
+  "short": "Medicine",
+  "about": "The best AI score on MedQA, questions in the style of the US Medical Licensing Examination that every American doctor must pass. Models went from failing to above 90% in under four years; the pass mark is about 60%.",
+  "kind": "series",
+  "unit": "percent",
+  "scale": "linear",
+  "headline": "none",
+  "sources": [
+    {
+      "name": "Jin et al., MedQA",
+      "url": "https://arxiv.org/abs/2009.13081"
+    },
+    {
+      "name": "Singhal et al., Med-PaLM",
+      "url": "https://arxiv.org/abs/2212.13138"
+    },
+    {
+      "name": "Nori et al., From Medprompt to o1",
+      "url": "https://arxiv.org/abs/2411.03590"
+    },
+    {
+      "name": "Kung et al., ChatGPT on the USMLE (pass mark)",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000198"
+    }
+  ],
+  "series": [
+    {
+      "name": "Best AI score on MedQA (US, four options)",
+      "released": "2020-09-28",
+      "human": 60,
+      "human_label": "Pass mark, about 60%",
+      "human_source": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000198",
+      "points": [
+        {
+          "date": "2020-09-28",
+          "value": 36.7,
+          "label": "BioBERT",
+          "source": "https://arxiv.org/abs/2203.15827",
+          "note": "the best result when the test was published, as tabled in the LinkBERT paper"
+        },
+        {
+          "date": "2022-03-29",
+          "value": 44.6,
+          "label": "BioLinkBERT",
+          "source": "https://arxiv.org/abs/2203.15827"
+        },
+        {
+          "date": "2022-12-26",
+          "value": 67.6,
+          "label": "Flan-PaLM",
+          "source": "https://arxiv.org/abs/2212.13138",
+          "note": "the first model past the pass mark"
+        },
+        {
+          "date": "2023-05-16",
+          "value": 86.5,
+          "label": "Med-PaLM 2",
+          "source": "https://arxiv.org/abs/2305.09617"
+        },
+        {
+          "date": "2023-11-28",
+          "value": 90.2,
+          "label": "GPT-4 with Medprompt",
+          "source": "https://arxiv.org/abs/2311.16452"
+        },
+        {
+          "date": "2024-04-29",
+          "value": 91.1,
+          "label": "Med-Gemini",
+          "source": "https://arxiv.org/abs/2404.18416"
+        },
+        {
+          "date": "2024-09-12",
+          "value": 96,
+          "label": "o1-preview",
+          "source": "https://arxiv.org/abs/2411.03590",
+          "note": "no special prompting"
+        }
+      ]
+    }
+  ]
+}
