@@ -2,7 +2,7 @@
   "id": "task-horizon",
   "order": 1,
   "title": "How long a task AI can do on its own",
-  "about": "The length of task, measured by how long it takes a skilled person, that the best AI model of its day completes with 50% reliability. It has doubled roughly every seven months since 2019, and faster since 2023.",
+  "about": "How long a task, timed by how long it takes a skilled person, an AI model can finish on its own half the time. Each faint dot is a model METR has measured; the line follows the best of its day. It has doubled roughly every seven months since 2019, and faster since 2023.",
   "kind": "series",
   "unit": "minutes",
   "scale": "log",
@@ -15,6 +15,10 @@
     {
       "name": "METR, Measuring AI Ability to Complete Long Tasks",
       "url": "https://arxiv.org/abs/2503.14499"
+    },
+    {
+      "name": "Epoch AI, benchmarking hub (METR results compiled)",
+      "url": "https://epoch.ai/benchmarks"
     }
   ],
   "series": [
@@ -164,6 +168,157 @@
           "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
           "estimate": true,
           "note": "95% interval 508.9 to 3304 minutes"
+        }
+      ]
+    },
+    {
+      "name": "Other models measured (19)",
+      "style": "dots",
+      "hue": 0,
+      "points": [
+        {
+          "date": "2024-01-25",
+          "value": 5.366,
+          "label": "GPT-4 Turbo Preview (January 2024)",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-03-04",
+          "value": 3.952,
+          "label": "Claude 3 Opus",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
+        },
+        {
+          "date": "2024-04-09",
+          "value": 3.733,
+          "label": "GPT-4 Turbo",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
+        },
+        {
+          "date": "2024-06-07",
+          "value": 2.244,
+          "label": "Qwen2-72B",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-09-19",
+          "value": 5.166,
+          "label": "Qwen2.5-72B",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-12-26",
+          "value": 18.47,
+          "label": "DeepSeek-V3",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 26.93,
+          "label": "DeepSeek-R1",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-03-24",
+          "value": 23.12,
+          "label": "DeepSeek-V3 (Mar 2025)",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-05-22",
+          "value": 100.4,
+          "label": "Claude Opus 4",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
+        },
+        {
+          "date": "2025-05-28",
+          "value": 31.17,
+          "label": "DeepSeek-R1 (May 2025)",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-06-05",
+          "value": 38.73,
+          "label": "Gemini 2.5 Pro Preview (Jun 2025)",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-07-09",
+          "value": 110.1,
+          "label": "Grok 4",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-05",
+          "value": 100.5,
+          "label": "Claude Opus 4.1",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
+        },
+        {
+          "date": "2025-09-29",
+          "value": 121.9,
+          "label": "Claude Sonnet 4.5 (16k thinking)",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-11-06",
+          "value": 54.19,
+          "label": "Kimi K2 Thinking (Fireworks)",
+          "source": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "estimate": true,
+          "note": "METR measurement, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-11-19",
+          "value": 223.7,
+          "label": "GPT-5.1-Codex-Max",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
+        },
+        {
+          "date": "2026-02-05",
+          "value": 349.5,
+          "label": "GPT-5.3-Codex",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
+        },
+        {
+          "date": "2026-02-19",
+          "value": 384.1,
+          "label": "Gemini 3.1 Pro",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
+        },
+        {
+          "date": "2026-03-05",
+          "value": 341.7,
+          "label": "GPT-5.4",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true
         }
       ]
     }

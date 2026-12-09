@@ -49,7 +49,7 @@ One file per chart, in `charts/`. The page shows them in the order of their `ord
   The page fits it from the points, so nobody types it in.
 - `short`: a few words naming the measure in the pace panel, e.g. "Task length" ("Task length doubles every ...").
 - A series can also have `released` (when a benchmark was published), `human` (the human baseline, drawn as a line,
-  with its own `human_source` link, and optionally `human_label` naming who set it, e.g. "PhD physicists"), `better: "lower"` (when a lower value is better, such as an error rate) and
+  with its own `human_source` link, and optionally `human_label` naming who set it, e.g. "PhD physicists"), `hue` (0 to 5: a colour, so a cloud of models can share the colour of the line tracing its records), `better: "lower"` (when a lower value is better, such as an error rate) and
   `style: "dots"` (a scatter of separate things, such as models: no line joins the points, and only points marked
   `highlight` are named on the chart).
 

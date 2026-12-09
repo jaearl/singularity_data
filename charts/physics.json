@@ -1,52 +1,2842 @@
 {
   "id": "physics",
   "order": 10,
-  "title": "Physics: graduate questions",
-  "short": "Physics",
-  "about": "AI scores on the physics questions of GPQA Diamond, written by physicists to be hard even with web search. PhD physicists answering questions in their own field scored 57%. Few labs report physics separately, so the points are few.",
+  "title": "Science: from graduate exams to research physics",
+  "short": "Science",
+  "about": "GPQA Diamond: graduate questions in physics, chemistry and biology, written to be hard even with web search; PhD experts answering in their own field score 65%. CritPt: unpublished research-level physics problems from working physicists, which no model could solve at all when it appeared. Each dot is a model; each line the best of its day.",
   "kind": "series",
   "unit": "percent",
   "scale": "linear",
   "headline": "none",
   "sources": [
     {
-      "name": "OpenAI, Learning to reason with LLMs",
-      "url": "https://openai.com/index/learning-to-reason-with-llms/"
+      "name": "Epoch AI, benchmarking hub",
+      "url": "https://epoch.ai/benchmarks"
     },
     {
       "name": "Rein et al., GPQA",
       "url": "https://arxiv.org/abs/2311.12022"
+    },
+    {
+      "name": "CritPt",
+      "url": "https://critpt.com/"
     }
   ],
   "series": [
     {
-      "name": "GPQA Diamond, physics questions",
-      "human": 57.3,
+      "name": "Best on GPQA Diamond",
+      "hue": 0,
+      "human": 65,
+      "human_label": "PhD experts, 65%",
       "human_source": "https://arxiv.org/abs/2311.12022",
       "points": [
         {
+          "date": "2023-03-14",
+          "value": 35.7,
+          "label": "GPT-4 (Mar 2023)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFkbLkW5ed8rnZGFJMevDFn.eval",
+          "note": "Epoch AI's run of gpt-4-0314"
+        },
+        {
+          "date": "2023-11-06",
+          "value": 42.4,
+          "label": "GPT-4 Turbo Preview (Nov 2023)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAWewipyfSQb8hXtS8d4fNL.eval",
+          "note": "Epoch AI's run of gpt-4-1106-preview"
+        },
+        {
+          "date": "2024-02-29",
+          "value": 47.2,
+          "label": "Claude 3 Opus",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhTnDa4gn8RYduCEYqoNywe.eval",
+          "note": "Epoch AI's run of claude-3-opus-20240229"
+        },
+        {
           "date": "2024-05-13",
-          "value": 59.5,
-          "label": "GPT-4o",
-          "source": "https://openai.com/index/learning-to-reason-with-llms/",
-          "note": "single attempt; date of the model's release, scored by OpenAI in September 2024"
+          "value": 48.9,
+          "label": "GPT-4o (May 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FY59q8WbEDp2HH8oovyJCj9.eval",
+          "note": "Epoch AI's run of gpt-4o-2024-05-13"
+        },
+        {
+          "date": "2024-06-20",
+          "value": 54,
+          "label": "Claude 3.5 Sonnet (Jun 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F78Wpvp8WDByAcQRBas72cs.eval",
+          "note": "Epoch AI's run of claude-3-5-sonnet-20240620"
         },
         {
           "date": "2024-09-12",
-          "value": 89.4,
-          "label": "o1-preview",
-          "source": "https://openai.com/index/learning-to-reason-with-llms/",
-          "note": "single attempt"
+          "value": 62.4,
+          "label": "o1-mini (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FX2gKewiGPZx5DLFEddUUqW.eval",
+          "note": "Epoch AI's run of o1-mini-2024-09-12_high"
         },
         {
-          "date": "2024-12-05",
-          "value": 92.8,
-          "label": "o1",
-          "source": "https://openai.com/index/learning-to-reason-with-llms/",
-          "note": "single attempt, scored September 2024; date of the model's release"
+          "date": "2024-12-17",
+          "value": 76.8,
+          "label": "o1 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNAkCFiFiDSN3NXMj7HMvMS.eval",
+          "note": "Epoch AI's run of o1-2024-12-17_high"
+        },
+        {
+          "date": "2025-01-31",
+          "value": 77,
+          "label": "o3-mini (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMzsTvCEEfEpzn4WvxYdJkX.eval",
+          "note": "Epoch AI's run of o3-mini-2025-01-31_high"
+        },
+        {
+          "date": "2025-02-24",
+          "value": 78.5,
+          "label": "Claude 3.7 Sonnet (64k thinking)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2t26VSNdsAE5pefQEMP25x.eval",
+          "note": "Epoch AI's run of claude-3-7-sonnet-20250219_64K"
+        },
+        {
+          "date": "2025-03-25",
+          "value": 83.8,
+          "label": "Gemini 2.5 Pro Exp (Mar 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWKjzEQdfnBHnYeZoKeCWnB.eval",
+          "note": "Epoch AI's run of gemini-2.5-pro-exp-03-25"
+        },
+        {
+          "date": "2025-06-17",
+          "value": 85.3,
+          "label": "Gemini 2.5 Pro (Jun 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcqUZ6gcq2HBnShFRWvKjGr.eval",
+          "note": "Epoch AI's run of gemini-2.5-pro"
+        },
+        {
+          "date": "2025-07-09",
+          "value": 87,
+          "label": "Grok 4",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of grok-4-0709"
+        },
+        {
+          "date": "2025-11-13",
+          "value": 87.6,
+          "label": "GPT-5.1 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCSVtMksEVjBNsGJGjW4GcQ.eval",
+          "note": "Epoch AI's run of gpt-5.1-2025-11-13_high"
+        },
+        {
+          "date": "2025-11-18",
+          "value": 92.6,
+          "label": "Gemini 3 Pro Preview",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCg54udQGcTCnfDGX2qePLZ.eval",
+          "note": "Epoch AI's run of gemini-3-pro-preview"
+        },
+        {
+          "date": "2026-02-19",
+          "value": 94.4,
+          "label": "Gemini 3.1 Pro Preview",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBgmrBFsbsaD8rNpebv49Da.eval",
+          "note": "Epoch AI's run of gemini-3.1-pro-preview_high"
+        },
+        {
+          "date": "2026-03-05",
+          "value": 94.6,
+          "label": "GPT-5.4 Pro (xhigh)",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of gpt-5.4-pro-2026-03-05_xhigh"
+        },
+        {
+          "date": "2026-08-13",
+          "value": 94.8,
+          "label": "Gemini 3.7 Flash (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXyVL3VffJ6UboY97vxpohL.eval",
+          "note": "Epoch AI's run of gemini-3.7-flash_high"
+        },
+        {
+          "date": "2026-09-02",
+          "value": 95.4,
+          "label": "Gemini 3.8 Flash (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBr3mjs2GrYcCwX9AMwcihU.eval",
+          "note": "Epoch AI's run of gemini-3.8-flash_high"
+        },
+        {
+          "date": "2026-09-03",
+          "value": 95.8,
+          "label": "GPT-6 Astra (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3h8STJpG2VzY9LiBUzwotv.eval",
+          "note": "Epoch AI's run of gpt-6-astra_max"
+        },
+        {
+          "date": "2026-10-13",
+          "value": 96.4,
+          "label": "Gemini 4 Argon (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQEouTvczNsxgkR4i7i8wBF.eval",
+          "note": "Epoch AI's run of gemini-4-argon_high"
+        },
+        {
+          "date": "2026-11-10",
+          "value": 96.5,
+          "label": "Gemini 4 Carbon (high)",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of gemini-4-carbon_high"
+        },
+        {
+          "date": "2026-11-12",
+          "value": 96.8,
+          "label": "Gemini 4 Hydrogen (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXRQWGQeJDNvVcvSYCn247P.eval",
+          "note": "Epoch AI's run of gemini-4-hydrogen_xhigh"
         }
-      ],
-      "human_label": "PhD physicists, 57%"
+      ]
+    },
+    {
+      "name": "Every model on GPQA Diamond (239)",
+      "style": "dots",
+      "hue": 0,
+      "points": [
+        {
+          "date": "2023-06-13",
+          "value": 30.7,
+          "label": "GPT-4 (Jun 2023)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Ffu7pWqbSC4MUBdwv3GFNa5.eval",
+          "note": "Epoch AI's run of gpt-4-0613"
+        },
+        {
+          "date": "2023-07-11",
+          "value": 34.7,
+          "label": "Claude 2",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmTa4f52zsEuxdrPy7WfQvX.eval",
+          "note": "Epoch AI's run of claude-2.0"
+        },
+        {
+          "date": "2023-07-18",
+          "value": 26.3,
+          "label": "Llama 2-70B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FevPjJw9SKqq3TieSdxrSQn.eval",
+          "note": "Epoch AI's run of Llama-2-70b-chat-hf"
+        },
+        {
+          "date": "2023-11-06",
+          "value": 28,
+          "label": "GPT-3.5 Turbo (Nov 2023)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FenhRcQmfN6RFB2zu7R3Uxr.eval",
+          "note": "Epoch AI's run of gpt-3.5-turbo-1106"
+        },
+        {
+          "date": "2023-11-21",
+          "value": 33,
+          "label": "Claude 2.1",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeMAisrJd7fAUHPfcPWXeXo.eval",
+          "note": "Epoch AI's run of claude-2.1"
+        },
+        {
+          "date": "2023-11-22",
+          "value": 14.7,
+          "label": "Yi-34B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWxMpEBcTf8qPFPz4BrF86B.eval",
+          "note": "Epoch AI's run of Yi-34B-Chat"
+        },
+        {
+          "date": "2023-11-29",
+          "value": 24.6,
+          "label": "DeepSeek LLM 67B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F82RTgqgiC2UuM5M37L3WWM.eval",
+          "note": "Epoch AI's run of deepseek-llm-67b-chat"
+        },
+        {
+          "date": "2023-12-11",
+          "value": 30.6,
+          "label": "Mixtral 8x7B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSn2qbB2HiySe7NcG28jnyM.eval",
+          "note": "Epoch AI's run of Mixtral-8x7B-Instruct-v0.1"
+        },
+        {
+          "date": "2023-12-13",
+          "value": 34,
+          "label": "Gemini 1.0 Pro",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FibpS8bs4z3wD3Hb6F3kpdV.eval",
+          "note": "Epoch AI's run of gemini-1.0-pro-001"
+        },
+        {
+          "date": "2024-01-25",
+          "value": 27.2,
+          "label": "GPT-3.5 Turbo (Jan 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeZaQhpbhbzbo3sbKGS5Efa.eval",
+          "note": "Epoch AI's run of gpt-3.5-turbo-0125"
+        },
+        {
+          "date": "2024-02-04",
+          "value": 28.8,
+          "label": "Qwen1.5-72B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNeqeQSxHmdUNLk9Ytpo6qo.eval",
+          "note": "Epoch AI's run of qwen1.5-72b-chat"
+        },
+        {
+          "date": "2024-02-26",
+          "value": 38.8,
+          "label": "Mistral Large",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdDeREdDJ5bVyci3APZxzWb.eval",
+          "note": "Epoch AI's run of mistral-large-2402"
+        },
+        {
+          "date": "2024-02-29",
+          "value": 40.6,
+          "label": "Claude 3 Sonnet",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQLejPZXhjX6SQCQgzjNvCG.eval",
+          "note": "Epoch AI's run of claude-3-sonnet-20240229"
+        },
+        {
+          "date": "2024-03-07",
+          "value": 36.3,
+          "label": "Claude 3 Haiku",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FT3FWdCCWBryVjxwTcoY5bK.eval",
+          "note": "Epoch AI's run of claude-3-haiku-20240307"
+        },
+        {
+          "date": "2024-03-27",
+          "value": 32.9,
+          "label": "DBRX",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTTa3hu7PgRxHgizVreZsdJ.eval",
+          "note": "Epoch AI's run of dbrx-instruct"
+        },
+        {
+          "date": "2024-04-03",
+          "value": 30.7,
+          "label": "Qwen1.5-32B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9K6c9b6v9zQrQYtw827BDn.eval",
+          "note": "Epoch AI's run of qwen1.5-32b-chat"
+        },
+        {
+          "date": "2024-04-09",
+          "value": 46.6,
+          "label": "GPT-4 Turbo (Apr 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTaCoN7eyPQEfDWXqs2MpcF.eval",
+          "note": "Epoch AI's run of gpt-4-turbo-2024-04-09"
+        },
+        {
+          "date": "2024-04-15",
+          "value": 43.4,
+          "label": "WizardLM-2 8x22B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMQJA3RUjsQzSubGJiukZ7A.eval",
+          "note": "Epoch AI's run of WizardLM-2-8x22B"
+        },
+        {
+          "date": "2024-04-17",
+          "value": 34.1,
+          "label": "Mixtral 8x22B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FifAM3DJBdm5eU9Y2DjaEvW.eval",
+          "note": "Epoch AI's run of open-mixtral-8x22b"
+        },
+        {
+          "date": "2024-04-18",
+          "value": 40.6,
+          "label": "Llama 3-70B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjrvutCoFFG4KxYtU7REdpe.eval",
+          "note": "Epoch AI's run of Meta-Llama-3-70B-Instruct"
+        },
+        {
+          "date": "2024-04-18",
+          "value": 26.1,
+          "label": "Llama 3-8B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiT3BBFWjsZk2rKHKeJDsM8.eval",
+          "note": "Epoch AI's run of Meta-Llama-3-8B-Instruct"
+        },
+        {
+          "date": "2024-04-23",
+          "value": 27.6,
+          "label": "phi-3-medium 14B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbDS2AGEf3AywbVcdDyAKZK.eval",
+          "note": "Epoch AI's run of Phi-3-medium-128k-instruct"
+        },
+        {
+          "date": "2024-05-13",
+          "value": 32,
+          "label": "Yi-1.5-34B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJwi8JTeeTxJuJY8qidxngw.eval",
+          "note": "Epoch AI's run of Yi-1.5-34B-Chat"
+        },
+        {
+          "date": "2024-05-14",
+          "value": 45.9,
+          "label": "Gemini 1.5 Pro (May 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPKdqpKZ9tqDWyWJ7GksBWz.eval",
+          "note": "Epoch AI's run of gemini-1.5-pro-001"
+        },
+        {
+          "date": "2024-05-23",
+          "value": 40.4,
+          "label": "Gemini 1.5 Flash (May 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHc2ycMP6DyCZxCPjKbZFQU.eval",
+          "note": "Epoch AI's run of gemini-1.5-flash-001"
+        },
+        {
+          "date": "2024-05-27",
+          "value": 15.2,
+          "label": "Mistral 7B v0.3",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYbQkMPC2GtNLhxqTEhhVsa.eval",
+          "note": "Epoch AI's run of Mistral-7B-Instruct-v0.3"
+        },
+        {
+          "date": "2024-06-07",
+          "value": 40.8,
+          "label": "Qwen2-72B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPex6SpYJX8ZPySncfNNy7H.eval",
+          "note": "Epoch AI's run of qwen2-72b-instruct"
+        },
+        {
+          "date": "2024-06-20",
+          "value": 37.5,
+          "label": "Hermes 2 Theta Llama-3 70B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDHdeZNynu4VtRp2VGkCGvd.eval",
+          "note": "Epoch AI's run of Hermes-2-Theta-Llama-3-70B"
+        },
+        {
+          "date": "2024-06-24",
+          "value": 36.5,
+          "label": "Gemma 2 27B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZUJxsJDpHnLXxNiDcvj22W.eval",
+          "note": "Epoch AI's run of gemma-2-27b-it"
+        },
+        {
+          "date": "2024-06-24",
+          "value": 27.5,
+          "label": "Gemma 2 9B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfQjoHKyUEPAuwdrBGfL8SG.eval",
+          "note": "Epoch AI's run of gemma-2-9b-it"
+        },
+        {
+          "date": "2024-07-18",
+          "value": 37.7,
+          "label": "GPT-4o mini",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FL9yfwZC3snsKZshBXTaXjc.eval",
+          "note": "Epoch AI's run of gpt-4o-mini-2024-07-18"
+        },
+        {
+          "date": "2024-07-18",
+          "value": 29.9,
+          "label": "Mistral NeMo",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXCSWtbDquA7FUiWfd7kh9q.eval",
+          "note": "Epoch AI's run of open-mistral-nemo-2407"
+        },
+        {
+          "date": "2024-07-23",
+          "value": 50.9,
+          "label": "Llama 3.1-405B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS5QYXSvQBRSbUbXSnAGbMm.eval",
+          "note": "Epoch AI's run of Llama-3.1-405B-Instruct"
+        },
+        {
+          "date": "2024-07-23",
+          "value": 44.2,
+          "label": "Llama 3.1-70B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMEwMcmSV32JHrsNoAq4BFL.eval",
+          "note": "Epoch AI's run of Llama-3.1-70B-Instruct"
+        },
+        {
+          "date": "2024-07-23",
+          "value": 27,
+          "label": "Llama 3.1-8B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfxwRTtt8bLV4DNutwtMEox.eval",
+          "note": "Epoch AI's run of Llama-3.1-8B-Instruct"
+        },
+        {
+          "date": "2024-07-24",
+          "value": 49,
+          "label": "Mistral Large 2 (Jul 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZQPNnicTuhuscJvni85PFY.eval",
+          "note": "Epoch AI's run of mistral-large-2407"
+        },
+        {
+          "date": "2024-08-06",
+          "value": 49.2,
+          "label": "GPT-4o (Aug 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfairJpL9VekDBKxYHG9ZoG.eval",
+          "note": "Epoch AI's run of gpt-4o-2024-08-06"
+        },
+        {
+          "date": "2024-09-12",
+          "value": 50.3,
+          "label": "o1-preview",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7CkADTsoNbDd88uqYbqfwj.eval",
+          "note": "Epoch AI's run of o1-preview-2024-09-12"
+        },
+        {
+          "date": "2024-09-17",
+          "value": 46.1,
+          "label": "Qwen2.5-32B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fd6JihAFVqUy3u9suNt4P3L.eval",
+          "note": "Epoch AI's run of qwen2.5-32b-instruct"
+        },
+        {
+          "date": "2024-09-19",
+          "value": 49.1,
+          "label": "Qwen2.5-72B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWtALgW6VSFdihDZWXRm2AZ.eval",
+          "note": "Epoch AI's run of qwen2.5-72b-instruct"
+        },
+        {
+          "date": "2024-09-19",
+          "value": 35.5,
+          "label": "Qwen2.5-7B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6jkd5nJzspGZJtvZynZZTD.eval",
+          "note": "Epoch AI's run of qwen2.5-7b-instruct"
+        },
+        {
+          "date": "2024-09-24",
+          "value": 57.2,
+          "label": "Gemini 1.5 Pro (Sept 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9TrLEEw8TvsyugyCjwvUvD.eval",
+          "note": "Epoch AI's run of gemini-1.5-pro-002"
+        },
+        {
+          "date": "2024-09-24",
+          "value": 47.3,
+          "label": "Gemini 1.5 Flash (Sep 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPCLvrs4TEBtqQqcYeU8pAG.eval",
+          "note": "Epoch AI's run of gemini-1.5-flash-002"
+        },
+        {
+          "date": "2024-09-24",
+          "value": 41,
+          "label": "Llama 3.2 90B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9SSHEP95FYVZvHDdoHSRy3.eval",
+          "note": "Epoch AI's run of Llama-3.2-90B-Vision-Instruct"
+        },
+        {
+          "date": "2024-09-24",
+          "value": 23.9,
+          "label": "Llama 3.2 1B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFGEsLTxzZ7fE9aq7DhdqZb.eval",
+          "note": "Epoch AI's run of Llama-3.2-1B-Instruct"
+        },
+        {
+          "date": "2024-10-03",
+          "value": 33,
+          "label": "Gemini 1.5 Flash 8B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgFT36W4KU3wggLQ9nNCctg.eval",
+          "note": "Epoch AI's run of gemini-1.5-flash-8b-001"
+        },
+        {
+          "date": "2024-10-16",
+          "value": 27.1,
+          "label": "Ministral 8B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDGEzZA6nvTne4MEGSuo3Tm.eval",
+          "note": "Epoch AI's run of ministral-8b-2410"
+        },
+        {
+          "date": "2024-10-16",
+          "value": 25.3,
+          "label": "Ministral 3B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbJV4D8SEo9zMJPEYTTXJNZ.eval",
+          "note": "Epoch AI's run of ministral-3b-2410"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 55.3,
+          "label": "Claude 3.5 Sonnet (Oct 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJCCVcVLz3J4TQXSU67hMJZ.eval",
+          "note": "Epoch AI's run of claude-3-5-sonnet-20241022"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 38.1,
+          "label": "Claude 3.5 Haiku (Oct 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJpLxrpvthx7A75sbaHZ9Et.eval",
+          "note": "Epoch AI's run of claude-3-5-haiku-20241022"
+        },
+        {
+          "date": "2024-11-01",
+          "value": 41.8,
+          "label": "Qwen-Turbo",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9Ke5At9bYuf56SmKJJ7Sz7.eval",
+          "note": "Epoch AI's run of qwen-turbo-2024-11-01"
+        },
+        {
+          "date": "2024-11-18",
+          "value": 51.3,
+          "label": "Mistral Large 2411",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fn9gpXfUzo8SbWqvrG2q4xM.eval",
+          "note": "Epoch AI's run of mistral-large-2411"
+        },
+        {
+          "date": "2024-11-20",
+          "value": 47.9,
+          "label": "GPT-4o (Nov 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgULKGqAe9nG9syxmYMtkhi.eval",
+          "note": "Epoch AI's run of gpt-4o-2024-11-20"
+        },
+        {
+          "date": "2024-11-21",
+          "value": 46.3,
+          "label": "Tulu 3 (Tülu 3) 70B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5JgivNDZp2D7Lc7cpDhS28.eval",
+          "note": "Epoch AI's run of Llama-3.1-Tulu-3-70B-DPO"
+        },
+        {
+          "date": "2024-12-06",
+          "value": 47.4,
+          "label": "Llama 3.3 70B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTxXS78Wg2pSCDbpmeJuzQn.eval",
+          "note": "Epoch AI's run of Llama-3.3-70B-Instruct"
+        },
+        {
+          "date": "2024-12-12",
+          "value": 56.1,
+          "label": "Phi-4",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRAwuPRwJedy7P2KeQhEmr8.eval",
+          "note": "Epoch AI's run of phi-4"
+        },
+        {
+          "date": "2024-12-12",
+          "value": 53.8,
+          "label": "Grok-2 (Dec 2024)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F83DRJD4FvjwqU9eStRaNiU.eval",
+          "note": "Epoch AI's run of grok-2-1212"
+        },
+        {
+          "date": "2024-12-26",
+          "value": 56.5,
+          "label": "DeepSeek-V3",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVwo3nMA8g2gGBCyTdKFMQJ.eval",
+          "note": "Epoch AI's run of DeepSeek-V3"
+        },
+        {
+          "date": "2024-12-31",
+          "value": 33.9,
+          "label": "Eurus-2-7B-PRIME",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRJm4u2vXF6PUmThJGzAfHE.eval",
+          "note": "Epoch AI's run of Eurus-2-7B-PRIME"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 69.2,
+          "label": "DeepSeek-R1",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfFGyQR2mfDufvrSV2rzWyV.eval",
+          "note": "Epoch AI's run of DeepSeek-R1"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 64.1,
+          "label": "DeepSeek-R1-Distill-Qwen-32B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fdwyb2yzFewGT6w6oFdVMAc.eval",
+          "note": "Epoch AI's run of DeepSeek-R1-Distill-Qwen-32B"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 55.7,
+          "label": "DeepSeek-R1-Distill-Llama-70B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Ff6pnAATjxmrFJS353EjQKi.eval",
+          "note": "Epoch AI's run of DeepSeek-R1-Distill-Llama-70B"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 44.7,
+          "label": "DeepSeek-R1-Distill-Qwen-14B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8UqaLobhmNJLuPGTTpeaCw.eval",
+          "note": "Epoch AI's run of DeepSeek-R1-Distill-Qwen-14B"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 33.6,
+          "label": "DeepSeek-R1-Distill-Qwen-1.5B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FESnXA8LqMqhjcsoWQaMLVQ.eval",
+          "note": "Epoch AI's run of DeepSeek-R1-Distill-Qwen-1.5B"
+        },
+        {
+          "date": "2025-01-21",
+          "value": 57.1,
+          "label": "Gemini 2.0 Flash Thinking Exp",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fag9w2w4xa47ghZaWt5oZey.eval",
+          "note": "Epoch AI's run of gemini-2.0-flash-thinking-exp-01-21"
+        },
+        {
+          "date": "2025-01-25",
+          "value": 56.1,
+          "label": "Qwen2.5-Max",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGBf7rqHkGGzfX87V37F9mH.eval",
+          "note": "Epoch AI's run of qwen-max-2025-01-25"
+        },
+        {
+          "date": "2025-01-25",
+          "value": 48.1,
+          "label": "Qwen Plus (Jan 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQtraMoKiQRRpZc9txpFAYF.eval",
+          "note": "Epoch AI's run of qwen-plus-2025-01-25"
+        },
+        {
+          "date": "2025-01-30",
+          "value": 47.3,
+          "label": "Mistral Small 3",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYJPwhEJa6qQWB23HQjByxt.eval",
+          "note": "Epoch AI's run of mistral-small-3-2501"
+        },
+        {
+          "date": "2025-02-05",
+          "value": 65.7,
+          "label": "Gemini 2.0 Pro Exp (Feb 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fg5YE7G6DXb45EH4HxEdiht.eval",
+          "note": "Epoch AI's run of gemini-2.0-pro-exp-02-05"
+        },
+        {
+          "date": "2025-02-05",
+          "value": 64.1,
+          "label": "Gemini 2.0 Flash (Feb 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfbszwTApm3f28z5VA6oXBK.eval",
+          "note": "Epoch AI's run of gemini-2.0-flash-001"
+        },
+        {
+          "date": "2025-02-27",
+          "value": 68.7,
+          "label": "GPT-4.5 Preview (Feb 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdodibSv7pk8GtqeMy4YLQg.eval",
+          "note": "Epoch AI's run of gpt-4.5-preview-2025-02-27"
+        },
+        {
+          "date": "2025-03-05",
+          "value": 65.3,
+          "label": "QwQ-32B-Preview",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPUXMxQiRY6XaG6NjwsEDLy.eval",
+          "note": "Epoch AI's run of QwQ-32B"
+        },
+        {
+          "date": "2025-03-12",
+          "value": 47.7,
+          "label": "Gemma 3 27B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjdFH2zZdssYKDVJQPKXvNB.eval",
+          "note": "Epoch AI's run of gemma-3-27b-it"
+        },
+        {
+          "date": "2025-03-12",
+          "value": 39.5,
+          "label": "Gemma 3 12B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKfQKr2ibCFMx5xBELoiM3Y.eval",
+          "note": "Epoch AI's run of gemma-3-12b-it"
+        },
+        {
+          "date": "2025-03-12",
+          "value": 23.2,
+          "label": "Gemma 3 4B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMcJyXLHBzx5VjAqXjmrrsb.eval",
+          "note": "Epoch AI's run of gemma-3-4b-it"
+        },
+        {
+          "date": "2025-03-12",
+          "value": 19.9,
+          "label": "Gemma 3 1B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPc6CyTEYKbcdDUDKzGZnS9.eval",
+          "note": "Epoch AI's run of gemma-3-1b-it"
+        },
+        {
+          "date": "2025-03-17",
+          "value": 47.5,
+          "label": "Mistral Small 3.1",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS8bBDAbucsFceirHxeEDvu.eval",
+          "note": "Epoch AI's run of mistral-small-2503"
+        },
+        {
+          "date": "2025-03-24",
+          "value": 67.6,
+          "label": "DeepSeek-V3 (Mar 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVjfLwKbT6kTprYsMGcz2YT.eval",
+          "note": "Epoch AI's run of DeepSeek-V3-0324"
+        },
+        {
+          "date": "2025-04-05",
+          "value": 67,
+          "label": "Llama 4 Maverick (FP8)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLyHy99ubGCqBhoaksQjkiF.eval",
+          "note": "Epoch AI's run of Llama-4-Maverick-17B-128E-Instruct-FP8"
+        },
+        {
+          "date": "2025-04-05",
+          "value": 51.8,
+          "label": "Llama 4 Scout",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMsXAXDEKP3xBKtiA7aTBBG.eval",
+          "note": "Epoch AI's run of Llama-4-Scout-17B-16E-Instruct"
+        },
+        {
+          "date": "2025-04-08",
+          "value": 65.4,
+          "label": "QWQ-Plus",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPtxHF8BH8WuNdNfDnutGBb.eval",
+          "note": "Epoch AI's run of qwq-plus"
+        },
+        {
+          "date": "2025-04-09",
+          "value": 76.3,
+          "label": "Grok-3 mini",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMcxfQdC5aypnD3STwZUBjH.eval",
+          "note": "Epoch AI's run of grok-3-mini-beta_low"
+        },
+        {
+          "date": "2025-04-09",
+          "value": 67.6,
+          "label": "Grok 3",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFQ8Ykq4JWRSXnyF9rbmLc7.eval",
+          "note": "Epoch AI's run of grok-3-beta"
+        },
+        {
+          "date": "2025-04-14",
+          "value": 66.9,
+          "label": "GPT-4.1",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGj8pd5gU9r4LqwDK8XZ4mL.eval",
+          "note": "Epoch AI's run of gpt-4.1-2025-04-14"
+        },
+        {
+          "date": "2025-04-14",
+          "value": 65.8,
+          "label": "GPT-4.1 mini",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdXHddeGRX7JRVa5UNfad5C.eval",
+          "note": "Epoch AI's run of gpt-4.1-mini-2025-04-14"
+        },
+        {
+          "date": "2025-04-14",
+          "value": 48.9,
+          "label": "GPT-4.1 nano",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FazWfeFPP6zSocuQX3JYBU5.eval",
+          "note": "Epoch AI's run of gpt-4.1-nano-2025-04-14"
+        },
+        {
+          "date": "2025-04-16",
+          "value": 81.8,
+          "label": "o3 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FevANZQ9oQTdGYbDERw7VrD.eval",
+          "note": "Epoch AI's run of o3-2025-04-16_high"
+        },
+        {
+          "date": "2025-04-16",
+          "value": 79.6,
+          "label": "o4-mini (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9Sgsz5XCjscuZkexf7MX9c.eval",
+          "note": "Epoch AI's run of o4-mini-2025-04-16_high"
+        },
+        {
+          "date": "2025-04-28",
+          "value": 56.8,
+          "label": "Qwen3-8B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjRiWmBxtBAyiXiRBRMY8wX.eval",
+          "note": "Epoch AI's run of qwen3-8b"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 70.7,
+          "label": "Qwen3-235B-A22B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FagebmxGseTvmvN4AHN8i4m.eval",
+          "note": "Epoch AI's run of qwen3-235b-a22b"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 65.7,
+          "label": "Qwen3-32B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFfoxqm7YsZr3FimCGsGAJv.eval",
+          "note": "Epoch AI's run of Qwen3-32B"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 63.8,
+          "label": "Qwen3-14B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXGK9DjJHHVWr2LyT298ooL.eval",
+          "note": "Epoch AI's run of qwen3-14b"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 61.7,
+          "label": "Qwen3-30B-A3B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBnX67AoZzgVbHgaM8F8Brz.eval",
+          "note": "Epoch AI's run of Qwen3-30B-A3B"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 52.3,
+          "label": "Qwen3-4B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FG3dinPvwrci2Nu3m9pby2i.eval",
+          "note": "Epoch AI's run of qwen3-4b"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 38,
+          "label": "Qwen3-1.7B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF3CtjUceBrMi9iYmjULx7J.eval",
+          "note": "Epoch AI's run of qwen3-1.7b"
+        },
+        {
+          "date": "2025-05-06",
+          "value": 66.7,
+          "label": "Gemini 2.5 Pro Preview (Jun 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTT66gGiVoeYLGQMCESPrEG.eval",
+          "note": "Epoch AI's run of gemini-2.5-pro-preview-05-06"
+        },
+        {
+          "date": "2025-05-07",
+          "value": 59.5,
+          "label": "Mistral Medium 3",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFNMbfvEEm9PRnrJnrqk2PH.eval",
+          "note": "Epoch AI's run of mistral-medium-2505"
+        },
+        {
+          "date": "2025-05-22",
+          "value": 78.3,
+          "label": "Claude Sonnet 4",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8hGbWtbpUjAQpebkKQfSi7.eval",
+          "note": "Epoch AI's run of claude-sonnet-4-20250514_32K"
+        },
+        {
+          "date": "2025-05-22",
+          "value": 76.3,
+          "label": "Claude Opus 4",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCtxFusPxCraL3EeRJu2c5k.eval",
+          "note": "Epoch AI's run of claude-opus-4-20250514_16K"
+        },
+        {
+          "date": "2025-05-28",
+          "value": 76.3,
+          "label": "DeepSeek-R1 (May 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLiRiryJsGb3h5UuxX8bmJv.eval",
+          "note": "Epoch AI's run of DeepSeek-R1-0528"
+        },
+        {
+          "date": "2025-05-28",
+          "value": 9.3,
+          "label": "deepseek-r1-0528-qwen3-8b",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdszRh7ELyCEukWnwYnUxMp.eval",
+          "note": "Epoch AI's run of deepseek-r1-0528-qwen3-8b"
+        },
+        {
+          "date": "2025-06-10",
+          "value": 56.1,
+          "label": "Magistral Small 1.0",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdwGLob8Vhrwx4Wn376jVmt.eval",
+          "note": "Epoch AI's run of magistral-small-2506"
+        },
+        {
+          "date": "2025-06-11",
+          "value": 77.6,
+          "label": "Doubao-Seed-1.6 (thinking)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkoZMW3Nn9vWz4vZUXdZLEC.eval",
+          "note": "Epoch AI's run of seed-1.6"
+        },
+        {
+          "date": "2025-06-20",
+          "value": 49.1,
+          "label": "Mistral Small 3.2",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FV2CVKXcEdLnEXmppjUEB9M.eval",
+          "note": "Epoch AI's run of mistral-small-3.2-2506"
+        },
+        {
+          "date": "2025-07-25",
+          "value": 80.1,
+          "label": "Qwen3-235B-A22B-Thinking-2507",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fgu39ndv9QxWP3NRxSUJRaX.eval",
+          "note": "Epoch AI's run of Qwen3-235B-A22B-Thinking-2507"
+        },
+        {
+          "date": "2025-07-29",
+          "value": 55.6,
+          "label": "Qwen3-30B-A3B-Instruct (Jul 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FX3HfncZtnLKUPoUuRc9YsR.eval",
+          "note": "Epoch AI's run of qwen3-30b-a3b-instruct-2507"
+        },
+        {
+          "date": "2025-07-30",
+          "value": 70.1,
+          "label": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2gzNF2d53h2oCKDnojLtSP.eval",
+          "note": "Epoch AI's run of qwen3-30b-a3b-thinking-2507"
+        },
+        {
+          "date": "2025-08-05",
+          "value": 77.3,
+          "label": "Claude Opus 4.1",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FerLgyKQs2mg2memE9SJvK5.eval",
+          "note": "Epoch AI's run of claude-opus-4-1-20250805_16K"
+        },
+        {
+          "date": "2025-08-05",
+          "value": 75.8,
+          "label": "gpt-oss-120b",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLC5Rhog6wt2PT84CtJ483h.eval",
+          "note": "Epoch AI's run of openai/gpt-oss-120b_high"
+        },
+        {
+          "date": "2025-08-05",
+          "value": 60.8,
+          "label": "gpt-oss-20b",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGEwyLqZT93Hp55fdtHrJhm.eval",
+          "note": "Epoch AI's run of gpt-oss-20b_medium"
+        },
+        {
+          "date": "2025-08-06",
+          "value": 45.8,
+          "label": "qwen3-4b-instruct-2507",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVhQBa9AViRt2UKSNpEAyjN.eval",
+          "note": "Epoch AI's run of qwen3-4b-instruct-2507"
+        },
+        {
+          "date": "2025-08-07",
+          "value": 86.2,
+          "label": "GPT-5 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9nPyNrZxwtoT7eS4DZbQF6.eval",
+          "note": "Epoch AI's run of gpt-5-2025-08-07_high"
+        },
+        {
+          "date": "2025-08-07",
+          "value": 75,
+          "label": "GPT-5 mini (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjP8EyLtPFsakgnsHe2oJM6.eval",
+          "note": "Epoch AI's run of gpt-5-mini-2025-08-07_high"
+        },
+        {
+          "date": "2025-08-07",
+          "value": 69.4,
+          "label": "GPT-5 nano (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2pSDjMSGDh4HsAxkqUuNQP.eval",
+          "note": "Epoch AI's run of gpt-5-nano-2025-08-07_high"
+        },
+        {
+          "date": "2025-08-20",
+          "value": 71.5,
+          "label": "seed-oss-36b-instruct",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBVat526nF6NUGoVaLCp7DT.eval",
+          "note": "Epoch AI's run of seed-oss-36b-instruct"
+        },
+        {
+          "date": "2025-09-18",
+          "value": 47.6,
+          "label": "Magistral Small 1.2",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3UbYVQELDHAcQgu7sTTnRf.eval",
+          "note": "Epoch AI's run of magistral-small-2509"
+        },
+        {
+          "date": "2025-09-24",
+          "value": 72.6,
+          "label": "Qwen3-Max-Instruct",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F46RCssznDADYeg8MuSgvsj.eval",
+          "note": "Epoch AI's run of qwen3-max-2025-09-23"
+        },
+        {
+          "date": "2025-09-29",
+          "value": 82.3,
+          "label": "Claude Sonnet 4.5 (59k thinking)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXaGuWDxPtqVvyxqdMncKFj.eval",
+          "note": "Epoch AI's run of claude-sonnet-4-5-20250929_59K"
+        },
+        {
+          "date": "2025-10-02",
+          "value": 28.3,
+          "label": "granite-4.0-micro",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSadaSwnSdMpYRstc8zvgjJ.eval",
+          "note": "Epoch AI's run of granite-4.0-micro"
+        },
+        {
+          "date": "2025-10-15",
+          "value": 71.2,
+          "label": "Claude Haiku 4.5",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGEaAdb9UmoUFbEtBx7WzAR.eval",
+          "note": "Epoch AI's run of claude-haiku-4-5-20251001_32K"
+        },
+        {
+          "date": "2025-10-28",
+          "value": 24,
+          "label": "granite-4.0-1b",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoWiE4CniV7k5adL5wDh5r8.eval",
+          "note": "Epoch AI's run of granite-4.0-1b"
+        },
+        {
+          "date": "2025-10-28",
+          "value": 11.2,
+          "label": "granite-4.0-350m",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF6xZSehzKjpybEh8JkGwni.eval",
+          "note": "Epoch AI's run of granite-4.0-350m"
+        },
+        {
+          "date": "2025-11-06",
+          "value": 84.2,
+          "label": "Kimi K2 Thinking (Fireworks)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmuGecFpAg9wHd6gexWJ99L.eval",
+          "note": "Epoch AI's run of kimi-k2-thinking-turbo"
+        },
+        {
+          "date": "2025-11-24",
+          "value": 86,
+          "label": "Claude Opus 4.5 (32k thinking)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKwwo3UFcPDk6iLAeSeeRaa.eval",
+          "note": "Epoch AI's run of claude-opus-4-5-20251101_32K"
+        },
+        {
+          "date": "2025-12-01",
+          "value": 83.4,
+          "label": "DeepSeek-V3.2 (Thinking)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCDdjbqiYYPtEBGoZLMPM3n.eval",
+          "note": "Epoch AI's run of deepseek-reasoner"
+        },
+        {
+          "date": "2025-12-11",
+          "value": 91.4,
+          "label": "GPT-5.2 (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEjo6Fy7XYxUDcCwbejfcYX.eval",
+          "note": "Epoch AI's run of gpt-5.2-2025-12-11_xhigh"
+        },
+        {
+          "date": "2025-12-17",
+          "value": 89.4,
+          "label": "Gemini 3 Flash Preview",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgVdraDT3pXmaExP9VbqME4.eval",
+          "note": "Epoch AI's run of gemini-3-flash-preview_high"
+        },
+        {
+          "date": "2025-12-18",
+          "value": 81.1,
+          "label": "Doubao Seed 1.8 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FacJVeUGikwfGFdzMug4gmd.eval",
+          "note": "Epoch AI's run of seed-1.8_high"
+        },
+        {
+          "date": "2025-12-22",
+          "value": 83.3,
+          "label": "GLM-4.7 (Fireworks)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6phXzd4aCbnBUSQmBsaywa.eval",
+          "note": "Epoch AI's run of glm-4.7"
+        },
+        {
+          "date": "2026-01-27",
+          "value": 87.6,
+          "label": "Kimi K2.5 (Fireworks)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFmqGUq87N4JcuSbo6Uu3U5.eval",
+          "note": "Epoch AI's run of fireworks/kimi-k2p5"
+        },
+        {
+          "date": "2026-02-05",
+          "value": 90.5,
+          "label": "Claude Opus 4.6 (32k thinking)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDiXCMhdfhcjaCUSzYWgACy.eval",
+          "note": "Epoch AI's run of claude-opus-4-6_32K"
+        },
+        {
+          "date": "2026-02-11",
+          "value": 87.8,
+          "label": "GLM-5",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fn4hyz75SVpwPEisKVVjvNg.eval",
+          "note": "Epoch AI's run of glm-5"
+        },
+        {
+          "date": "2026-02-13",
+          "value": 86.4,
+          "label": "Qwen3.5 397B-A17B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbXrmQqzF9sXbuZfRrSc7NP.eval",
+          "note": "Epoch AI's run of qwen3.5-397b-a17b_none"
+        },
+        {
+          "date": "2026-02-14",
+          "value": 88.2,
+          "label": "Doubao-Seed-2.0 Pro (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2z8ecBVZbXKHtpyFyxpJyB.eval",
+          "note": "Epoch AI's run of doubao-seed-2.0-pro-260215_high"
+        },
+        {
+          "date": "2026-02-16",
+          "value": 84.8,
+          "label": "Qwen3.5 Plus",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmGXYSUNCMisvaRzhQp6g2L.eval",
+          "note": "Epoch AI's run of qwen3.5-plus"
+        },
+        {
+          "date": "2026-02-17",
+          "value": 89.3,
+          "label": "Grok 4.20",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSTxFZiSPAPScUuENvXBWLc.eval",
+          "note": "Epoch AI's run of grok-4.20-0309-reasoning"
+        },
+        {
+          "date": "2026-02-17",
+          "value": 87.4,
+          "label": "Claude Sonnet 4.6 (32k thinking)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F58eQmyCfPa3FufhXJFvAL2.eval",
+          "note": "Epoch AI's run of claude-sonnet-4-6_32K"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 83.5,
+          "label": "Qwen3.5-35B-A3B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRWjuCuVGvaRd4vDjJJ6aP2.eval",
+          "note": "Epoch AI's run of qwen3.5-35b-a3b"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 79,
+          "label": "Qwen3.5 9B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fo6migB5WP27uLr9nUWpCiM.eval",
+          "note": "Epoch AI's run of qwen3.5-9B"
+        },
+        {
+          "date": "2026-02-25",
+          "value": 82.3,
+          "label": "Qwen3.5 Flash",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS7wbot7JR53BAjM8F9gaws.eval",
+          "note": "Epoch AI's run of qwen3.5-flash"
+        },
+        {
+          "date": "2026-03-03",
+          "value": 81.8,
+          "label": "Gemini 3.1 Flash-Lite",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnE4hmJo3QV6X5jeGWAeAze.eval",
+          "note": "Epoch AI's run of gemini-3.1-flash-lite_high"
+        },
+        {
+          "date": "2026-03-05",
+          "value": 93.3,
+          "label": "GPT-5.4 (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfFatyce8UvpN7ZivdmrhAy.eval",
+          "note": "Epoch AI's run of gpt-5.4-2026-03-05_xhigh"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 86.9,
+          "label": "GPT-5.4 mini (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgKB2rCD7mHzFN2MCt2YCni.eval",
+          "note": "Epoch AI's run of gpt-5.4-mini-2026-03-17_xhigh"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 78.5,
+          "label": "GPT-5.4 nano (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfZB3qGSohAVYzN97mniuUp.eval",
+          "note": "Epoch AI's run of gpt-5.4-nano-2026-03-17_high"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 88.4,
+          "label": "Qwen 3.6 Plus (2026-04-02)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Ff6ZdMtRpdfskGbrBCzrKSn.eval",
+          "note": "Epoch AI's run of qwen3.6-plus"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 75.8,
+          "label": "Gemma 4 31B IT",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FP5L8qbXo42vTvbU3UvTNjk.eval",
+          "note": "Epoch AI's run of gemma-4-31b-it_minimal"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 73.2,
+          "label": "Gemma 4 26B A4B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUsx9KaiXvHZU4qrzgc4sLg.eval",
+          "note": "Epoch AI's run of gemma-4-26b-a4b-it_minimal"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 89.9,
+          "label": "GLM-5.1",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCBbeMKRRSeRsXnvSfn7Png.eval",
+          "note": "Epoch AI's run of glm-5.1"
+        },
+        {
+          "date": "2026-04-08",
+          "value": 89.8,
+          "label": "Muse Spark",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of muse-spark"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 84.8,
+          "label": "Qwen3.6 35B-A3B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9kErpmgQ42wTvgJaFn478v.eval",
+          "note": "Epoch AI's run of qwen3.6-35b-a3b_none"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 90.2,
+          "label": "Claude Opus 4.7 (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVJezHrJ5YPCbpui8pZgcJg.eval",
+          "note": "Epoch AI's run of claude-opus-4-7_xhigh"
+        },
+        {
+          "date": "2026-04-17",
+          "value": 88.8,
+          "label": "Grok 4.3 Beta",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVw7spGUnJyf3vuzSjTcj2F.eval",
+          "note": "Epoch AI's run of grok-4.3_high"
+        },
+        {
+          "date": "2026-04-20",
+          "value": 90.8,
+          "label": "Kimi K2.6",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLjgJoDosTLkiGVT59smA7q.eval",
+          "note": "Epoch AI's run of kimi-k2.6"
+        },
+        {
+          "date": "2026-04-20",
+          "value": 87.4,
+          "label": "Qwen 3.6 Max (Preview)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJv2hJvjpvA8xJW3Bzv7bfw.eval",
+          "note": "Epoch AI's run of qwen3.6-max-preview"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 85.9,
+          "label": "Qwen3.6 27B",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbuLf8Ne29xmzMZBRQkvrQG.eval",
+          "note": "Epoch AI's run of qwen3.6-27b"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 94,
+          "label": "GPT-5.5 (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFUv4EUwR78nAsdGbiwiLEr.eval",
+          "note": "Epoch AI's run of gpt-5.5-pre-release_xhigh"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 93.9,
+          "label": "GPT-5.5 Pro (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcBmhJzrC3SkfZ7uVgGVYZX.eval",
+          "note": "Epoch AI's run of gpt-5.5-pro-pre-release_xhigh"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 90.9,
+          "label": "DeepSeek v4 Pro (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTPdRwHTJtaJYSu2Cxc5Czn.eval",
+          "note": "Epoch AI's run of deepseek-v4-pro_high"
+        },
+        {
+          "date": "2026-04-27",
+          "value": 83.3,
+          "label": "Qwen 3.6 Flash (2026-04-16)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FH2FvRXagQRQmiNa7WrNMU2.eval",
+          "note": "Epoch AI's run of qwen3.6-flash"
+        },
+        {
+          "date": "2026-04-28",
+          "value": 88.1,
+          "label": "Doubao Seed 2.0 Lite (Apr 2026, high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTJUDw6vaSyDFKZ2UacuD5L.eval",
+          "note": "Epoch AI's run of doubao-seed-2.0-lite-260428_high"
+        },
+        {
+          "date": "2026-05-05",
+          "value": 82.5,
+          "label": "GPT-5.5 Instant",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWPVhgi8NT9grAT7kfipT9G.eval",
+          "note": "Epoch AI's run of gpt-5.5-instant"
+        },
+        {
+          "date": "2026-05-19",
+          "value": 92.8,
+          "label": "Gemini 3.5 Flash",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdYYtcwENFRtm9jZTDA2p9C.eval",
+          "note": "Epoch AI's run of gemini-3.5-flash_high"
+        },
+        {
+          "date": "2026-05-19",
+          "value": 90.9,
+          "label": "Qwen3.7 Max",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FW6mTanyjvXhasFBzHukv4S.eval",
+          "note": "Epoch AI's run of qwen3.7-max"
+        },
+        {
+          "date": "2026-05-28",
+          "value": 91,
+          "label": "Claude Opus 4.8",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdqgqP2uEPswfECCVj2Kbr9.eval",
+          "note": "Epoch AI's run of claude-opus-4-8_max"
+        },
+        {
+          "date": "2026-06-01",
+          "value": 90.9,
+          "label": "MiniMax-M3",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhDESmyGFrbZDomjff3rqzD.eval",
+          "note": "Epoch AI's run of MiniMax-M3"
+        },
+        {
+          "date": "2026-06-02",
+          "value": 87.9,
+          "label": "Qwen3.7 Plus",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FURoWjw9Htc6QPwABVcrybw.eval",
+          "note": "Epoch AI's run of qwen3.7-plus"
+        },
+        {
+          "date": "2026-06-04",
+          "value": 85.4,
+          "label": "Nemotron 3 Ultra",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbpZy8tAbh7UV6A6U7XZtBg.eval",
+          "note": "Epoch AI's run of nemotron-3-ultra"
+        },
+        {
+          "date": "2026-06-09",
+          "value": 93.9,
+          "label": "Claude Fable 5 (with fallback, max)",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of claude-fable-5-fallback_max"
+        },
+        {
+          "date": "2026-06-12",
+          "value": 87.9,
+          "label": "Kimi K2.7 Code",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXneEig6pACkAWeekvgCwNk.eval",
+          "note": "Epoch AI's run of kimi-k2.7-code"
+        },
+        {
+          "date": "2026-06-16",
+          "value": 91.9,
+          "label": "GLM-5.2",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fc5kpB4axzmygRywWqBKFmv.eval",
+          "note": "Epoch AI's run of glm-5.2_max"
+        },
+        {
+          "date": "2026-06-23",
+          "value": 89.6,
+          "label": "Doubao Seed 2.1 Turbo (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeMBLN26MgdzXLL6XgwmKB9.eval",
+          "note": "Epoch AI's run of doubao-seed-2.1-turbo-260628_high"
+        },
+        {
+          "date": "2026-06-23",
+          "value": 89.3,
+          "label": "Doubao Seed 2.1 Pro (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RKgYb6sU9XB5RVBRQ3nCB.eval",
+          "note": "Epoch AI's run of doubao-seed-2.1-pro-260628_high"
+        },
+        {
+          "date": "2026-06-30",
+          "value": 90.5,
+          "label": "Claude Sonnet 5 (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHhiYxEx3Bf8YDPUh34K4DC.eval",
+          "note": "Epoch AI's run of claude-sonnet-5_xhigh"
+        },
+        {
+          "date": "2026-07-08",
+          "value": 93.4,
+          "label": "Grok 4.5 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9kSgmUd9vh4CBXz3tJhctN.eval",
+          "note": "Epoch AI's run of grok-4.5_high"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 93.5,
+          "label": "GPT-5.6 Sol (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnuKCgZReCBsXKCkNj9bK37.eval",
+          "note": "Epoch AI's run of gpt-5.6-sol_max"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 93.3,
+          "label": "GPT-5.6 Terra (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4bLcFNu5zF6YuZf3qVKoHE.eval",
+          "note": "Epoch AI's run of gpt-5.6-terra_max"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 91.6,
+          "label": "GPT-5.6 Luna (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLWkDtkmd3TNmLzMhfZD5HW.eval",
+          "note": "Epoch AI's run of gpt-5.6-luna_max"
+        },
+        {
+          "date": "2026-07-15",
+          "value": 88.5,
+          "label": "Inkling Small (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjTHw5SET8usd7emYPjEDjS.eval",
+          "note": "Epoch AI's run of inkling-small_xhigh"
+        },
+        {
+          "date": "2026-07-15",
+          "value": 88.3,
+          "label": "Inkling (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdfmiZmjAcNkLuAJL4z65eb.eval",
+          "note": "Epoch AI's run of Inkling_xhigh"
+        },
+        {
+          "date": "2026-07-16",
+          "value": 93.1,
+          "label": "Kimi K3 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FB8MaPUe3EYwUZASsNqE7C9.eval",
+          "note": "Epoch AI's run of kimi-k3_max"
+        },
+        {
+          "date": "2026-07-21",
+          "value": 94.1,
+          "label": "Gemini 3.6 Flash",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F86SY5JbPB49xXhHFQW6tHu.eval",
+          "note": "Epoch AI's run of gemini-3.6-flash_high"
+        },
+        {
+          "date": "2026-07-21",
+          "value": 83.3,
+          "label": "Gemini 3.5 Flash-Lite",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fchbh6XstiqtUa5W9zuyfjS.eval",
+          "note": "Epoch AI's run of gemini-3.5-flash-lite_high"
+        },
+        {
+          "date": "2026-07-24",
+          "value": 93.9,
+          "label": "Claude Opus 5 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD3mtasTumfvjR4fjmnHWRy.eval",
+          "note": "Epoch AI's run of claude-opus-5_max"
+        },
+        {
+          "date": "2026-07-27",
+          "value": 82.3,
+          "label": "Qwen3.7 Flash",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fi6i3gQf3ng2aAipvowPpws.eval",
+          "note": "Epoch AI's run of qwen3.7-flash"
+        },
+        {
+          "date": "2026-07-31",
+          "value": 91,
+          "label": "DeepSeek V4 Flash 0731 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEDFusDaaFkh5n2MqKNxMBD.eval",
+          "note": "Epoch AI's run of deepseek-v4-flash-0731_max"
+        },
+        {
+          "date": "2026-08-02",
+          "value": 92.7,
+          "label": "Qwen3.8 Max (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTEVNDC9QXBh7PQvX9kHZip.eval",
+          "note": "Epoch AI's run of qwen3.8-max_xhigh"
+        },
+        {
+          "date": "2026-08-12",
+          "value": 94,
+          "label": "Grok 4.6 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhnP6Z88x8bPEBRZ2PW6kps.eval",
+          "note": "Epoch AI's run of grok-4.6_high"
+        },
+        {
+          "date": "2026-08-13",
+          "value": 91.7,
+          "label": "DeepSeek V4 Pro 0813 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnEJGtXGN588zynPkynZkxz.eval",
+          "note": "Epoch AI's run of deepseek-v4-pro-0813_max"
+        },
+        {
+          "date": "2026-08-14",
+          "value": 90.9,
+          "label": "GLM-5.3 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdLDBahYBTGRNjbsXA5pyr3.eval",
+          "note": "Epoch AI's run of glm-5.3_max"
+        },
+        {
+          "date": "2026-08-14",
+          "value": 89.2,
+          "label": "Qwen3.8 27B (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDaHSiK6jEVJXKi5zRoyUfg.eval",
+          "note": "Epoch AI's run of qwen3.8-27b_xhigh"
+        },
+        {
+          "date": "2026-08-20",
+          "value": 90.2,
+          "label": "GLM-5.3-Flash (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJvt5BNr4ERbE9QGgMcEbmT.eval",
+          "note": "Epoch AI's run of glm-5.3-flash_max"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 92.3,
+          "label": "Qwen3.8 Max (0902) (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVzeQXKBH9maR2nDcZJ8b7S.eval",
+          "note": "Epoch AI's run of qwen3.8-max-0902_xhigh"
+        },
+        {
+          "date": "2026-09-09",
+          "value": 89.8,
+          "label": "DeepSeek V4.1 Flash (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZU5ebpDaDPiDZLgv7cG8B9.eval",
+          "note": "Epoch AI's run of deepseek-v4.1-flash_max"
+        },
+        {
+          "date": "2026-09-21",
+          "value": 92.7,
+          "label": "Grok 4.7 (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhxAhYJfXdPNanxatXpG5hC.eval",
+          "note": "Epoch AI's run of grok-4.7_xhigh"
+        },
+        {
+          "date": "2026-09-22",
+          "value": 94.3,
+          "label": "GPT-6 Sol (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaJD7ZfFftu2cZoToJhhzF7.eval",
+          "note": "Epoch AI's run of gpt-6-sol_max"
+        },
+        {
+          "date": "2026-09-22",
+          "value": 94.1,
+          "label": "Claude Opus 5.5 (with fallback, max)",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of claude-opus-5-5-fallback_max"
+        },
+        {
+          "date": "2026-09-22",
+          "value": 90.5,
+          "label": "GPT-6 Luna (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7F3QFMAkwnCV62HcvxP96q.eval",
+          "note": "Epoch AI's run of gpt-6-luna_max"
+        },
+        {
+          "date": "2026-09-28",
+          "value": 95.6,
+          "label": "Claude Sonnet 5.5 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQPk8jbJvo4986sbWtdte6J.eval",
+          "note": "Epoch AI's run of claude-sonnet-5-5_max"
+        },
+        {
+          "date": "2026-09-29",
+          "value": 95.4,
+          "label": "GPT-6.1 Sol (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLspviLnbeZ82WCngWp6rwR.eval",
+          "note": "Epoch AI's run of gpt-6.1-sol_max"
+        },
+        {
+          "date": "2026-10-06",
+          "value": 88.1,
+          "label": "Mistral Large 4 Preview (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEkx5phukyiJhAcQodMfS2p.eval",
+          "note": "Epoch AI's run of mistral-large-4-0_high"
+        },
+        {
+          "date": "2026-10-07",
+          "value": 89.6,
+          "label": "Claude Haiku 5.5 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZEKWTGJiWFscHimMkiUmec.eval",
+          "note": "Epoch AI's run of claude-haiku-5-5_max"
+        },
+        {
+          "date": "2026-10-15",
+          "value": 88.6,
+          "label": "Muse Spark Open (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJnKpor8c3EKWGvmyjLFVzH.eval",
+          "note": "Epoch AI's run of Muse-Spark-Open-816B-A42B_xhigh"
+        },
+        {
+          "date": "2026-10-17",
+          "value": 93.2,
+          "label": "DeepSeek V4.1 Flash 1017 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZK85PJtsCSeQJgV8dA4R4G.eval",
+          "note": "Epoch AI's run of deepseek-v4.1-flash-1017_max"
+        },
+        {
+          "date": "2026-10-21",
+          "value": 74,
+          "label": "Flint",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3D3yEPVWsJ6NW6BChRHTbx.eval",
+          "note": "Epoch AI's run of flint"
+        },
+        {
+          "date": "2026-10-21",
+          "value": 70.9,
+          "label": "Flint (Q4_1 GGUF)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3fW8YxrH2qQ3ffEE3usEtA.eval",
+          "note": "Epoch AI's run of flint-int4-gguf"
+        },
+        {
+          "date": "2026-10-23",
+          "value": 94.2,
+          "label": "Kimi K3.1 Pro (Together, max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2bhYPjF6VRWc5CeERGq8g5.eval",
+          "note": "Epoch AI's run of kimi-k3.1-pro-together_max"
+        },
+        {
+          "date": "2026-10-26",
+          "value": 94.3,
+          "label": "GPT-6.1 Terra (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5Jm2Rvv9sNx7M8nodinFAp.eval",
+          "note": "Epoch AI's run of gpt-6.1-terra_max"
+        },
+        {
+          "date": "2026-10-29",
+          "value": 90.2,
+          "label": "Mistral Large 4 (high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbrFy5AcCtkxoccgJToWYmR.eval",
+          "note": "Epoch AI's run of mistral-large-4-0-oss_high"
+        },
+        {
+          "date": "2026-11-02",
+          "value": 93.1,
+          "label": "Doubao Seed Evolving (Nov 2026, high)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKWK3fWVchTtVXd4kAEhwK5.eval",
+          "note": "Epoch AI's run of doubao-seed-evolving_high"
+        },
+        {
+          "date": "2026-11-09",
+          "value": 96,
+          "label": "Claude Fable 5.2 (with fallback, max)",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of claude-fable-5-2-fallback_max"
+        },
+        {
+          "date": "2026-11-16",
+          "value": 94,
+          "label": "Qwen4-Max (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJymHNEjNLezBkB7xketUQW.eval",
+          "note": "Epoch AI's run of qwen4-max_xhigh"
+        },
+        {
+          "date": "2026-11-17",
+          "value": 96.8,
+          "label": "GPT-6.2 Astra (max)",
+          "source": "https://epoch.ai/benchmarks",
+          "note": "Epoch AI's run of gpt-6.2-astra_max"
+        },
+        {
+          "date": "2026-11-17",
+          "value": 96.2,
+          "label": "GPT-6.2 Sol (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD2iF9SqjZaKyP3dyi7vHDq.eval",
+          "note": "Epoch AI's run of gpt-6.2-sol_max"
+        },
+        {
+          "date": "2026-11-18",
+          "value": 96.3,
+          "label": "Gemini 4 Neon (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoRxFiWKdd7DmcfFkg999ph.eval",
+          "note": "Epoch AI's run of gemini-4-neon_xhigh"
+        },
+        {
+          "date": "2026-11-20",
+          "value": 86.9,
+          "label": "Inkling 2 Mini (xhigh)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbFSuJiUU6rwsG37vAHDJrj.eval",
+          "note": "Epoch AI's run of inkling-2-mini_xhigh"
+        },
+        {
+          "date": "2026-11-23",
+          "value": 90.5,
+          "label": "GLM-5.4 (max)",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiX99FekibijLF69a6xSPvf.eval",
+          "note": "Epoch AI's run of glm-5.4_max"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 91.5,
+          "label": "Amazon Ergo",
+          "source": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKnePW5CKfnPUogPwmptYFa.eval",
+          "note": "Epoch AI's run of Ergo"
+        }
+      ]
+    },
+    {
+      "name": "Best on CritPt research physics",
+      "hue": 1,
+      "points": [
+        {
+          "date": "2024-07-23",
+          "value": 0,
+          "label": "Llama 3.1-8B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 1.1,
+          "label": "DeepSeek-R1",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-06-17",
+          "value": 2,
+          "label": "Gemini 2.5 Pro (Jun 2025)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-07",
+          "value": 12.6,
+          "label": "GPT-5 (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-05",
+          "value": 16.9,
+          "label": "GPT-5.3 Codex (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-12",
+          "value": 25.7,
+          "label": "Gemini 3 Deep Think",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-05",
+          "value": 30,
+          "label": "GPT-5.4 Pro (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 30.6,
+          "label": "GPT-5.5 Pro (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 32.3,
+          "label": "GPT-5.6 Sol (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-11-09",
+          "value": 35.7,
+          "label": "Claude Fable 5.2 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-11-10",
+          "value": 36,
+          "label": "Gemini 4 Carbon (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        }
+      ]
+    },
+    {
+      "name": "Every model on CritPt (159)",
+      "style": "dots",
+      "hue": 1,
+      "points": [
+        {
+          "date": "2024-07-23",
+          "value": 0,
+          "label": "Llama 3.1-405B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-09-24",
+          "value": 0,
+          "label": "Llama 3.2 11B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 0,
+          "label": "Claude 3.5 Haiku (Oct 2024)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-11-20",
+          "value": 0,
+          "label": "GPT-4o (Nov 2024)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-12-03",
+          "value": 0,
+          "label": "Amazon Nova Micro",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-12-06",
+          "value": 0,
+          "label": "Llama 3.3 70B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-12-12",
+          "value": 0,
+          "label": "Phi-4",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2024-12-26",
+          "value": 0,
+          "label": "DeepSeek-V3",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-01-31",
+          "value": 0.3,
+          "label": "o3-mini (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-02-27",
+          "value": 0,
+          "label": "Phi-4 Mini",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-03-10",
+          "value": 0,
+          "label": "Reka Flash 3",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-03-12",
+          "value": 0,
+          "label": "Gemma 3 27B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-03-12",
+          "value": 0,
+          "label": "Gemma 3 12B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-03-13",
+          "value": 0,
+          "label": "Cohere Command A",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-03-17",
+          "value": 0,
+          "label": "Mistral Small 3.1",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-03-24",
+          "value": 0,
+          "label": "DeepSeek-V3 (Mar 2025)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-05",
+          "value": 0,
+          "label": "Llama 4 Scout",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-06",
+          "value": 0,
+          "label": "Llama 4 Maverick",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-14",
+          "value": 0,
+          "label": "GPT-4.1 nano",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-14",
+          "value": 0,
+          "label": "GPT-4.1 mini",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-16",
+          "value": 1.1,
+          "label": "o3 (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-16",
+          "value": 0.6,
+          "label": "o4-mini (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-28",
+          "value": 0,
+          "label": "Qwen3-8B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 0.3,
+          "label": "Qwen3-32B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-04-29",
+          "value": 0,
+          "label": "Qwen3-14B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-05-22",
+          "value": 0.3,
+          "label": "Claude Opus 4",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-05-22",
+          "value": 0.3,
+          "label": "Claude Sonnet 4 (unknown thinking)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-06-17",
+          "value": 1.1,
+          "label": "Gemini 2.5 Flash (Jun 2025)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-06-20",
+          "value": 0,
+          "label": "Mistral Small 3.2",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-07-25",
+          "value": 0,
+          "label": "Qwen3-235B-A22B-Thinking-2507",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-07-30",
+          "value": 0.3,
+          "label": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-05",
+          "value": 1.4,
+          "label": "gpt-oss-20b",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-05",
+          "value": 1.1,
+          "label": "gpt-oss-120b",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-07",
+          "value": 0,
+          "label": "GPT-5 mini (unknown thinking)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-12",
+          "value": 0,
+          "label": "Mistral Medium 3.1",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-14",
+          "value": 0,
+          "label": "Gemma 3 270M",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-08-18",
+          "value": 0,
+          "label": "nvidia-nemotron-nano-9b-v2",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-09-18",
+          "value": 0.3,
+          "label": "Magistral Medium 1.2",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-09-18",
+          "value": 0.3,
+          "label": "Magistral Small 1.2",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-09-22",
+          "value": 1.7,
+          "label": "DeepSeek-V3.1-Terminus",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-09-29",
+          "value": 2.9,
+          "label": "DeepSeek-V3.2-Exp",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-09-29",
+          "value": 1.1,
+          "label": "Claude Sonnet 4.5 (unknown thinking)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-09-30",
+          "value": 1.1,
+          "label": "GLM-4.6 (Fireworks)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-10-02",
+          "value": 0,
+          "label": "granite-4.0-micro",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-10-15",
+          "value": 0,
+          "label": "Claude Haiku 4.5 (unknown thinking)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-10-28",
+          "value": 0,
+          "label": "granite-4.0-350m",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-11-13",
+          "value": 4.9,
+          "label": "GPT-5.1 (unknown thinking)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-11-18",
+          "value": 6.9,
+          "label": "Gemini 3 Pro Preview",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-11-19",
+          "value": 0,
+          "label": "Cogito v2.1 (671B)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-12-02",
+          "value": 0,
+          "label": "Nova 2.0 Pro Preview (medium)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-12-02",
+          "value": 0,
+          "label": "Mistral Large 3",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-12-09",
+          "value": 0,
+          "label": "Devstral Small 2",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2025-12-22",
+          "value": 1.7,
+          "label": "GLM-4.7 (Fireworks)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-01-27",
+          "value": 3.1,
+          "label": "Kimi K2.5 (Fireworks)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-01-27",
+          "value": 0,
+          "label": "Solar Pro 3",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-02",
+          "value": 0,
+          "label": "qwen3-coder-next",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-13",
+          "value": 0.9,
+          "label": "Qwen3.5 397B-A17B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-17",
+          "value": 3.1,
+          "label": "Claude Sonnet 4.6 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-19",
+          "value": 17.7,
+          "label": "Gemini 3.1 Pro Preview",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0.9,
+          "label": "Qwen3.5-122B-A10B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0.6,
+          "label": "Qwen3.5-35B-A3B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0.6,
+          "label": "Qwen3.5 9B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0,
+          "label": "Qwen3.5-4B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0,
+          "label": "Qwen3.5-2B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0,
+          "label": "Qwen3.5-0.8B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-03",
+          "value": 1.1,
+          "label": "Gemini 3.1 Flash-Lite",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-05",
+          "value": 23.4,
+          "label": "GPT-5.4 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-11",
+          "value": 3.1,
+          "label": "Nemotron 3 Super",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 10,
+          "label": "GPT-5.4 mini (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 9.3,
+          "label": "GPT-5.4 nano (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-18",
+          "value": 0.6,
+          "label": "MiniMax-M2.7",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 2.9,
+          "label": "Qwen 3.6 Plus (2026-04-02)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-01",
+          "value": 0.9,
+          "label": "Trinity Large Thinking",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 1.4,
+          "label": "Gemma 4 31B IT",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 0,
+          "label": "Gemma 4 26B A4B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 4.6,
+          "label": "GLM-5.1",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-08",
+          "value": 11.3,
+          "label": "Muse Spark",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 0.3,
+          "label": "Qwen3.6 35B-A3B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 12,
+          "label": "Claude Opus 4.7 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-17",
+          "value": 8,
+          "label": "Grok 4.3 Beta",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-20",
+          "value": 8,
+          "label": "Kimi K2.6",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 0.9,
+          "label": "Qwen3.6 27B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 27.1,
+          "label": "GPT-5.5 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 12.9,
+          "label": "DeepSeek v4 Pro (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 7.1,
+          "label": "DeepSeek v4 Flash (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-28",
+          "value": 0,
+          "label": "Mistral Medium 3.5",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-04-29",
+          "value": 0,
+          "label": "Granite 4.1 30B",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-05",
+          "value": 0,
+          "label": "GPT-5.5 Instant",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-14",
+          "value": 3.7,
+          "label": "Ring-2.6-1T",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-19",
+          "value": 13.4,
+          "label": "Qwen3.7 Max",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-19",
+          "value": 13.1,
+          "label": "Gemini 3.5 Flash",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-20",
+          "value": 0.3,
+          "label": "Command A+",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-28",
+          "value": 20.9,
+          "label": "Claude Opus 4.8",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-29",
+          "value": 9.1,
+          "label": "Grok Build 0.1",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-05-29",
+          "value": 2.3,
+          "label": "Step 3.7 Flash",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-06-01",
+          "value": 3.7,
+          "label": "MiniMax-M3",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-06-02",
+          "value": 9.1,
+          "label": "Qwen3.7 Plus",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-06-04",
+          "value": 3.1,
+          "label": "Nemotron 3 Ultra",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-06-09",
+          "value": 28.6,
+          "label": "Claude Fable 5 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-06-12",
+          "value": 10,
+          "label": "Kimi K2.7 Code",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-06-16",
+          "value": 20.9,
+          "label": "GLM-5.2",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-06-30",
+          "value": 16.9,
+          "label": "Claude Sonnet 5 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-08",
+          "value": 15.4,
+          "label": "Grok 4.5 (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 30,
+          "label": "GPT-5.6 Terra (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 20.6,
+          "label": "GPT-5.6 Luna (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 15.1,
+          "label": "Muse Spark 1.1 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-15",
+          "value": 8.3,
+          "label": "Inkling Small",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-15",
+          "value": 5.4,
+          "label": "Inkling (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-16",
+          "value": 23.4,
+          "label": "Kimi K3 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-21",
+          "value": 10.6,
+          "label": "Gemini 3.6 Flash",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-21",
+          "value": 0,
+          "label": "Gemini 3.5 Flash-Lite",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-24",
+          "value": 29.1,
+          "label": "Claude Opus 5 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-07-31",
+          "value": 16.6,
+          "label": "DeepSeek V4 Flash 0731 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-02",
+          "value": 20,
+          "label": "Qwen3.8 Max (unknown)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-05",
+          "value": 17.7,
+          "label": "Muse Spark 1.2 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-10",
+          "value": 2.6,
+          "label": "Muse Glimmer (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-12",
+          "value": 19.7,
+          "label": "Grok 4.6 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-13",
+          "value": 18.6,
+          "label": "DeepSeek V4 Pro 0813 (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-13",
+          "value": 14.3,
+          "label": "Gemini 3.7 Flash (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-14",
+          "value": 19.1,
+          "label": "GLM-5.3 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-14",
+          "value": 5.4,
+          "label": "Qwen3.8 27B (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-08-20",
+          "value": 15.4,
+          "label": "GLM-5.3-Flash (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 31.1,
+          "label": "Claude Fable 5.1 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 17.7,
+          "label": "Qwen3.8 Max (0902) (unknown)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-02",
+          "value": 26,
+          "label": "Muse Spark 1.3 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-02",
+          "value": 18.3,
+          "label": "Gemini 3.8 Flash (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-03",
+          "value": 31.7,
+          "label": "GPT-6 Astra (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-08",
+          "value": 0,
+          "label": "Mercury 2.5 (unknown)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-09",
+          "value": 14.3,
+          "label": "DeepSeek V4.1 Flash (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-18",
+          "value": 20.9,
+          "label": "Step 5 Preview (unknown)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-21",
+          "value": 26.6,
+          "label": "MiMo-V2.6 Pro",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-21",
+          "value": 18,
+          "label": "Grok 4.7 (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-21",
+          "value": 12,
+          "label": "MiMo-V2.6 Flash",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-22",
+          "value": 31.7,
+          "label": "Claude Opus 5.5 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-22",
+          "value": 30.9,
+          "label": "GPT-6 Sol (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-22",
+          "value": 19.4,
+          "label": "GPT-6 Luna (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-28",
+          "value": 31.4,
+          "label": "Claude Sonnet 5.5 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-09-29",
+          "value": 31.7,
+          "label": "GPT-6.1 Sol (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-05",
+          "value": 13.1,
+          "label": "Beam 1.0 (unknown)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-06",
+          "value": 10.6,
+          "label": "Mistral Large 4 Preview (unknown)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-07",
+          "value": 22.6,
+          "label": "Claude Haiku 5.5 (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-12",
+          "value": 28.3,
+          "label": "Muse Wonder (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-13",
+          "value": 27.1,
+          "label": "Gemini 4 Argon (high)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-15",
+          "value": 14.9,
+          "label": "Muse Spark Open (xhigh)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-17",
+          "value": 24,
+          "label": "DeepSeek V4.1 Flash 1017 (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-23",
+          "value": 24.6,
+          "label": "Kimi K3.1 Pro (unknown)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-26",
+          "value": 28,
+          "label": "GPT-6.1 Terra (max)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        },
+        {
+          "date": "2026-10-29",
+          "value": 11.1,
+          "label": "Mistral Large 4 (medium)",
+          "source": "https://critpt.com/",
+          "note": "CritPt result, compiled by Epoch AI"
+        }
+      ]
     }
   ]
 }

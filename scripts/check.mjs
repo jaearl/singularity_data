@@ -37,6 +37,7 @@ for (const file of files) {
     if (!s.name) say(file, "each series needs a name");
     if (s.human !== undefined && (typeof s.human !== "number" || !URL.test(s.human_source ?? ""))) say(file, `${s.name}: human must be a number with a human_source link`);
     if (s.human_label !== undefined && (typeof s.human_label !== "string" || !s.human_label)) say(file, `${s.name}: human_label must be text`);
+    if (s.hue !== undefined && !(Number.isInteger(s.hue) && s.hue >= 0 && s.hue < 6)) say(file, `${s.name}: hue must be a whole number from 0 to 5`);
     if (s.better !== undefined && !["higher", "lower"].includes(s.better)) say(file, `${s.name}: better must be higher or lower`);
     if (s.style !== undefined && !["line", "dots"].includes(s.style)) say(file, `${s.name}: style must be line or dots`);
     if (Array.isArray(s.points)) s.points.forEach((p, i) => { if (p.highlight !== undefined && typeof p.highlight !== "boolean") say(file, `${s.name} #${i + 1}: highlight must be true or false`); });
