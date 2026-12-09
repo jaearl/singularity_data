@@ -2,7 +2,7 @@
   "id": "benchmarks",
   "order": 2,
   "title": "Benchmarks reaching human level",
-  "about": "Each line is one test, from the first score reported on it up to the human baseline its authors measured. Each newer, harder test has fallen faster than the last.",
+  "about": "Each line is one test, from the first score reported on it up to the human baseline its authors measured. Tests built to measure progress for years were passed within a few.",
   "kind": "series",
   "unit": "percent",
   "scale": "linear",

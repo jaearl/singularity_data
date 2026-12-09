@@ -12,9 +12,21 @@
     {
       "name": "Cheapest model at 80% or more on MMLU",
       "points": [
-        { "date": "2023-03-14", "value": 30, "label": "GPT-4 (86.4%)", "source": "https://openai.com/index/gpt-4-research/", "note": "$0.03 per 1,000 prompt tokens at launch" },
-        { "date": "2024-07-18", "value": 0.15, "label": "GPT-4o mini (82.0%)", "source": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/" }
+        {
+          "date": "2023-03-14",
+          "value": 30,
+          "label": "GPT-4 (86.4%)",
+          "source": "https://openai.com/index/gpt-4-research/",
+          "note": "$0.03 per 1,000 prompt tokens at launch"
+        },
+        {
+          "date": "2024-07-18",
+          "value": 0.15,
+          "label": "GPT-4o mini (82.0%)",
+          "source": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
+        }
       ]
     }
-  ]
+  ],
+  "short": "Cost of intelligence"
 }

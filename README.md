@@ -47,6 +47,7 @@ One file per chart, in `charts/`. The page shows them in the order of their `ord
 - `scale`: `log` or `linear`, for the value axis.
 - `headline`: what the doubling-times panel shows for this chart. `doubling` (grows), `halving` (falls) or `none`.
   The page fits it from the points, so nobody types it in.
+- `short`: a few words naming the measure in the pace panel, e.g. "Task length" ("Task length doubles every ...").
 - A series can also have `released` (when a benchmark was published), `human` (the human baseline, drawn as a line,
   with its own `human_source` link), `better: "lower"` (when a lower value is better, such as an error rate) and
   `style: "dots"` (a scatter of separate things, such as models: no line joins the points, and only points marked

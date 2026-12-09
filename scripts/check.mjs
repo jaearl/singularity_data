@@ -25,6 +25,7 @@ for (const file of files) {
   if (ids.has(c.order)) say(file, `order ${c.order} is used twice`);
   ids.add(c.order);
   for (const k of ["title", "about"]) if (typeof c[k] !== "string" || !c[k]) say(file, `needs ${k}`);
+  if (c.short !== undefined && (typeof c.short !== "string" || c.short.length > 30)) say(file, "short must be a few words");
   if (!["series", "events", "bars"].includes(c.kind)) say(file, "kind must be series, events or bars");
   if (!["doubling", "halving", "none"].includes(c.headline)) say(file, "headline must be doubling, halving or none");
   for (const s of c.sources ?? []) if (!s.name || !URL.test(s.url ?? "")) say(file, "each source needs a name and a link");
