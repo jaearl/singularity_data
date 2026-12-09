@@ -3589,8 +3589,7 @@
           "label": "Grok 3",
           "source": "https://epoch.ai/data/notable-ai-models",
           "estimate": true,
-          "note": "Epoch's confidence: likely",
-          "highlight": true
+          "note": "Epoch's confidence: likely"
         },
         {
           "date": "2025-02-24",
@@ -3606,8 +3605,7 @@
           "label": "GPT-4.5",
           "source": "https://epoch.ai/data/notable-ai-models",
           "estimate": true,
-          "note": "Epoch's confidence: likely",
-          "highlight": true
+          "note": "Epoch's confidence: likely"
         },
         {
           "date": "2025-03-06",
