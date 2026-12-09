@@ -52,7 +52,8 @@
           "label": "o1",
           "source": "https://openai.com/index/learning-to-reason-with-llms/"
         }
-      ]
+      ],
+      "human_label": "IMO gold medalist, 90%"
     }
   ]
 }

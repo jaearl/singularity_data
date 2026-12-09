@@ -45,7 +45,8 @@
           "source": "https://openai.com/index/learning-to-reason-with-llms/",
           "note": "single attempt, scored September 2024; date of the model's release"
         }
-      ]
+      ],
+      "human_label": "PhD physicists, 57%"
     }
   ]
 }

@@ -124,16 +124,18 @@
         {
           "date": "2021-07-22",
           "value": 350000,
-          "label": "Launch, with the human proteome",
+          "label": "AlphaFold DB opens",
           "source": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/",
-          "note": "more than 350,000"
+          "note": "more than 350,000",
+          "highlight": true
         },
         {
           "date": "2022-07-28",
           "value": 200000000,
-          "label": "Nearly every catalogued protein",
+          "label": "200 million",
           "source": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/",
-          "note": "over 200 million"
+          "note": "over 200 million",
+          "highlight": true
         },
         {
           "date": "2023-09",
