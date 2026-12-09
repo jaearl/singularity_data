@@ -1,583 +1,455 @@
 {
   "id": "mathematics",
   "order": 9,
-  "title": "Mathematics: how long a problem AI can solve",
-  "short": "Maths problem length",
-  "about": "The length of maths problem, timed by how long it takes a skilled person, that a model solves half the time, estimated by METR from contest scores: MATH (competition problems) and mock AIME (the exam that picks the US Maths Olympiad team). In five years it went from seconds to hours. METR's study covers models up to mid-2025; each dot is a model, each line the best of its day.",
+  "title": "Mathematics: open problems AI has solved",
+  "short": "Open maths problems",
+  "about": "Erdős problems are open questions left by the mathematician Paul Erdős, many unsolved for decades. Counted here: problems AI fully solved, alone or working with mathematicians, where no full solution was already in print, by the date of the first solution. Partial results, rediscoveries of known proofs and unconfirmed claims are left out. The count comes from the record Terence Tao and others kept, which stopped on 30 June 2026.",
   "kind": "series",
-  "unit": "minutes",
-  "scale": "log",
+  "unit": "problems",
+  "scale": "linear",
   "headline": "doubling",
   "sources": [
     {
-      "name": "METR, How Does Time Horizon Vary Across Domains?",
-      "url": "https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains/"
+      "name": "Tao et al., AI contributions to Erdős problems",
+      "url": "https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems"
     },
     {
-      "name": "METR, cross-domain horizon data",
-      "url": "https://github.com/METR/cross-domain-horizon"
+      "name": "erdosproblems.com",
+      "url": "https://www.erdosproblems.com/"
     }
   ],
   "series": [
     {
-      "name": "Best on MATH competition problems",
-      "hue": 0,
+      "name": "Open Erdős problems solved with AI, total",
       "points": [
         {
-          "date": "2020-05-28",
-          "value": 0.172,
-          "label": "GPT-3 (davinci-002)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 19.1%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2022-07-01",
-          "value": 3.55,
-          "label": "Minerva 62B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 64.9%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2023-11-06",
-          "value": 25.2,
-          "label": "GPT-4 Turbo (Nov 2023)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 87.9%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-12-05",
-          "value": 178,
-          "label": "o1",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 96.4%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-01-31",
-          "value": 364,
-          "label": "o3-mini (high)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 97.9%; METR's estimate of the task length it finishes half the time"
-        }
-      ]
-    },
-    {
-      "name": "Every model on MATH (16)",
-      "style": "dots",
-      "hue": 0,
-      "points": [
-        {
-          "date": "2020-05-28",
-          "value": 0.0243,
-          "label": "GPT-3 175B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 5.2%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2022-07-01",
-          "value": 1.46,
-          "label": "Minerva 540B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 50.3%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2023-02-24",
-          "value": 0.0706,
-          "label": "LLaMA-65B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 10.6%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2023-12-01",
-          "value": 0.458,
-          "label": "Gemini Pro",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 32.6%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2023-12-19",
-          "value": 1.74,
-          "label": "Gemini Ultra",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 53.2%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-05-10",
-          "value": 1.22,
-          "label": "PaLM 2",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 48.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-05-13",
-          "value": 8.65,
-          "label": "GPT-4o",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 76.6%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-06-20",
-          "value": 5.07,
-          "label": "Claude 3.5 Sonnet",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 71.1%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-11-25",
-          "value": 10.3,
-          "label": "OpenMath2 Llama 3.1 70B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 79.6%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-02-05",
-          "value": 30.1,
-          "label": "Gemini 2.0 Flash (experimental)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 89.7%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-02-24",
-          "value": 178,
-          "label": "Claude 3.7 Sonnet",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
-          "estimate": true,
-          "note": "Scored 96.2%; METR's estimate of the task length it finishes half the time"
-        }
-      ]
-    },
-    {
-      "name": "Best on mock AIME",
-      "hue": 1,
-      "points": [
-        {
-          "date": "2023-07-11",
-          "value": 0.505,
-          "label": "Claude 2",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 2.5%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2023-11-21",
-          "value": 2.9,
-          "label": "Claude 2.1",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 1.9%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-09-12",
-          "value": 14,
-          "label": "o1-mini",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 44.7%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-12-05",
-          "value": 52.9,
-          "label": "o1",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 73.3%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-01-31",
-          "value": 79.2,
-          "label": "o3-mini",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 76.9%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-04-16",
-          "value": 119,
-          "label": "o3",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 83.9%; METR's estimate of the task length it finishes half the time"
-        }
-      ]
-    },
-    {
-      "name": "Every model on mock AIME (51)",
-      "style": "dots",
-      "hue": 1,
-      "points": [
-        {
-          "date": "2024-02-15",
+          "date": "2025-11-20",
           "value": 1,
-          "label": "gemini 1 0 pro 001",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 1.1%; METR's estimate of the task length it finishes half the time"
+          "label": "First: Erdős problem 848",
+          "source": "https://www.erdosproblems.com/848",
+          "note": "With mathematicians; GPT-5",
+          "highlight": true
         },
         {
-          "date": "2024-02-26",
-          "value": 0.01,
-          "label": "Mistral Large",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 1.9%; METR's estimate of the task length it finishes half the time"
+          "date": "2025-12-08",
+          "value": 2,
+          "label": "Erdős problem 1026",
+          "source": "https://www.erdosproblems.com/1026",
+          "note": "With mathematicians; AlphaEvolve, Aristotle, Gemini, GPT"
         },
         {
-          "date": "2024-02-29",
-          "value": 1.97,
-          "label": "Claude 3 Sonnet",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 2.5%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-05",
+          "value": 3,
+          "label": "Erdős problem 871",
+          "source": "https://www.erdosproblems.com/871",
+          "note": "AI, building on earlier partial results; Claude Opus 4.5, Gemini 3 Pro"
         },
         {
-          "date": "2024-02-29",
-          "value": 0.246,
-          "label": "Claude 3 Opus",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 4.7%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-06",
+          "value": 4,
+          "label": "Erdős problem 728",
+          "source": "https://www.erdosproblems.com/728",
+          "note": "AI, building on earlier partial results; Aristotle, GPT-5.2 Pro"
         },
         {
-          "date": "2024-03-07",
-          "value": 0.0715,
-          "label": "Claude 3 Haiku",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 1.8%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-10",
+          "value": 5,
+          "label": "First by AI alone: problem 205",
+          "source": "https://www.erdosproblems.com/205",
+          "note": "AI alone; Aristotle, GPT-5.2 Thinking",
+          "highlight": true
         },
         {
-          "date": "2024-04-09",
-          "value": 2.79,
-          "label": "GPT-4 Turbo (Apr 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 6.7%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-10",
+          "value": 6,
+          "label": "Erdős problem 729",
+          "source": "https://www.erdosproblems.com/729",
+          "note": "AI, building on earlier partial results; Aristotle, GPT-5.2 Pro"
         },
         {
-          "date": "2024-05-01",
-          "value": 0.665,
-          "label": "GPT-4o (May 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 6.3%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-11",
+          "value": 7,
+          "label": "Erdős problem 401",
+          "source": "https://www.erdosproblems.com/401",
+          "note": "With mathematicians; Aristotle, GPT-5.2 Pro"
         },
         {
-          "date": "2024-05-23",
-          "value": 0.01,
-          "label": "gemini 1 5 flash 001",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 3.9%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-13",
+          "value": 8,
+          "label": "Erdős problem 659",
+          "source": "https://www.erdosproblems.com/659",
+          "note": "With mathematicians; Gemini 3"
         },
         {
-          "date": "2024-05-24",
-          "value": 1.67,
-          "label": "gemini 1 5 pro 001",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 6.8%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-21",
+          "value": 9,
+          "label": "Erdős problem 543",
+          "source": "https://www.erdosproblems.com/543",
+          "note": "AI, building on earlier partial results; GPT-5.2 Pro"
         },
         {
-          "date": "2024-06-20",
-          "value": 0.518,
-          "label": "Claude 3.5 Sonnet (Jun 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 6.5%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-01-29",
+          "value": 10,
+          "label": "Erdős problem 1051",
+          "source": "https://www.erdosproblems.com/1051",
+          "note": "AI alone; Aletheia"
         },
         {
-          "date": "2024-06-24",
-          "value": 1.99,
-          "label": "Gemma 2 9B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 0.6%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-02-04",
+          "value": 11,
+          "label": "Erdős problem 347",
+          "source": "https://www.erdosproblems.com/347",
+          "note": "With mathematicians; Aristotle, Claude Opus, Codex, GPT"
         },
         {
-          "date": "2024-06-24",
-          "value": 1.12,
-          "label": "Gemma 2 27B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 1.4%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-02-25",
+          "value": 12,
+          "label": "Erdős problem 846",
+          "source": "https://www.erdosproblems.com/846",
+          "note": "AI, building on earlier partial results; DeepMind prover agent; OpenAI internal model (independently)"
         },
         {
-          "date": "2024-07-24",
-          "value": 0.543,
-          "label": "Mistral Large 2 (Jul 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 8.5%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-03-02",
+          "value": 13,
+          "label": "Erdős problem 457",
+          "source": "https://www.erdosproblems.com/457",
+          "note": "AI alone; Aristotle, GPT-5.2 Pro"
         },
         {
-          "date": "2024-08-06",
-          "value": 0.882,
-          "label": "GPT-4o (Aug 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 6.4%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-09-12",
-          "value": 8.03,
-          "label": "o1-preview",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 31.1%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-09-24",
-          "value": 3.47,
-          "label": "gemini 1 5 pro 002",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 23.1%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-09-24",
-          "value": 1.86,
-          "label": "gemini 1 5 flash 002",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 16.3%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-10-03",
-          "value": 0.473,
-          "label": "gemini 1 5 flash 8b 001",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 4.6%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-10-22",
-          "value": 0.363,
-          "label": "Claude 3.5 Sonnet (Oct 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 8.5%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-10-22",
-          "value": 0.228,
-          "label": "Claude 3.5 Haiku (Oct 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 4.3%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-11-01",
-          "value": 2.22,
-          "label": "Qwen-Turbo",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 6.1%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-11-18",
-          "value": 0.256,
-          "label": "Mistral Large 2411",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 7.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-11-20",
-          "value": 2.41,
-          "label": "GPT-4o (Nov 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 6.3%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-12-12",
-          "value": 3.18,
-          "label": "Phi-4",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 13.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2024-12-12",
-          "value": 0.907,
-          "label": "Grok-2 (Dec 2024)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 11.5%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-01-20",
-          "value": 19.9,
-          "label": "DeepSeek-R1-Distill-Llama-70B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 51.4%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-01-21",
-          "value": 26.7,
-          "label": "gemini 2 0 flash thinking exp 01 21",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 57.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-01-25",
-          "value": 2.77,
-          "label": "Qwen Plus (Jan 2025)",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 17.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-01-25",
-          "value": 2.56,
-          "label": "Mistral Small 3",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 5.3%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-01-25",
-          "value": 2.31,
-          "label": "Qwen2.5-Max",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 16.1%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-02-05",
-          "value": 6.97,
-          "label": "gemini 2 0 flash 001",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 31.1%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-02-24",
-          "value": 24.6,
-          "label": "Claude 3.7 Sonnet",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 57.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-02-27",
-          "value": 9.8,
-          "label": "gpt 4 5 preview",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 37.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-03-12",
-          "value": 4.65,
-          "label": "Gemma 3 27B",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 19.7%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-03-17",
-          "value": 2.54,
-          "label": "Mistral Small 3.1",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 5.8%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-04-09",
-          "value": 22.4,
-          "label": "Grok 3",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 55.6%; METR's estimate of the task length it finishes half the time"
-        },
-        {
-          "date": "2025-04-14",
+          "date": "2026-03-16",
           "value": 14,
-          "label": "gpt 4 1 mini",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 44.7%; METR's estimate of the task length it finishes half the time"
+          "label": "Erdős problem 1148",
+          "source": "https://www.erdosproblems.com/1148",
+          "note": "With mathematicians; Gemini 3 Pro, Gemini 3.1 Pro, GPT-5.2 Pro, GPT-5.2 Thinking, GPT-5.4 Pro"
         },
         {
-          "date": "2025-04-14",
-          "value": 10.5,
-          "label": "gpt 4 1",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 38.3%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-03-24",
+          "value": 15,
+          "label": "Erdős problem 1153",
+          "source": "https://www.erdosproblems.com/1153",
+          "note": "With mathematicians; AlphaEvolve, Claude, Gemini Pro, GPT-5.2 Thinking, GPT-5.4 Pro"
         },
         {
-          "date": "2025-04-14",
-          "value": 6.35,
-          "label": "gpt 4 1 nano",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 28.9%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-03-26",
+          "value": 16,
+          "label": "Erdős problem 369",
+          "source": "https://www.erdosproblems.com/369",
+          "note": "With mathematicians; GPT"
         },
         {
-          "date": "2025-04-16",
-          "value": 94.5,
-          "label": "o4-mini",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 81.7%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-03-30",
+          "value": 17,
+          "label": "Erdős problem 125",
+          "source": "https://www.erdosproblems.com/125",
+          "note": "AI alone; DeepMind prover agent"
         },
         {
-          "date": "2025-04-17",
-          "value": 68.8,
-          "label": "gemini 2 5 flash preview 04 17",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 73.1%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-03-31",
+          "value": 18,
+          "label": "Erdős problem 997",
+          "source": "https://www.erdosproblems.com/997",
+          "note": "AI, building on earlier partial results; OpenAI internal model"
         },
         {
-          "date": "2025-05-07",
-          "value": 7.26,
-          "label": "Mistral Medium 3",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 32.2%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-03-31",
+          "value": 19,
+          "label": "Erdős problem 380",
+          "source": "https://www.erdosproblems.com/380",
+          "note": "With mathematicians; GPT-5.4 Pro"
         },
         {
-          "date": "2025-05-20",
-          "value": 63.6,
-          "label": "gemini 2 5 flash preview 05 20",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 70.8%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-04-01",
+          "value": 20,
+          "label": "Erdős problem 1202",
+          "source": "https://www.erdosproblems.com/1202",
+          "note": "AI alone; GPT-5.4 Pro"
         },
         {
-          "date": "2025-05-22",
+          "date": "2026-04-03",
+          "value": 21,
+          "label": "Erdős problem 152",
+          "source": "https://www.erdosproblems.com/152",
+          "note": "AI, building on earlier partial results; DeepMind prover agent"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 22,
+          "label": "Erdős problem 960",
+          "source": "https://www.erdosproblems.com/960",
+          "note": "AI alone; OpenAI internal model"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 23,
+          "label": "Erdős problem 987",
+          "source": "https://www.erdosproblems.com/987",
+          "note": "AI alone; OpenAI internal model"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 24,
+          "label": "Erdős problem 990",
+          "source": "https://www.erdosproblems.com/990",
+          "note": "AI alone; OpenAI internal model"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 25,
+          "label": "Erdős problem 1091",
+          "source": "https://www.erdosproblems.com/1091",
+          "note": "AI alone; OpenAI internal model"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 26,
+          "label": "Erdős problem 1141",
+          "source": "https://www.erdosproblems.com/1141",
+          "note": "AI alone; OpenAI internal model"
+        },
+        {
+          "date": "2026-04-13",
+          "value": 27,
+          "label": "Erdős problem 1196",
+          "source": "https://www.erdosproblems.com/1196",
+          "note": "AI alone; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 28,
+          "label": "Erdős problem 258",
+          "source": "https://www.erdosproblems.com/258",
+          "note": "AI, building on earlier partial results; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-15",
+          "value": 29,
+          "label": "Erdős problem 858",
+          "source": "https://www.erdosproblems.com/858",
+          "note": "With mathematicians; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 30,
+          "label": "Erdős problem 741",
+          "source": "https://www.erdosproblems.com/741",
+          "note": "AI alone; DeepMind prover agent"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 31,
+          "label": "Erdős problem 1217",
+          "source": "https://www.erdosproblems.com/1217",
+          "note": "AI alone; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-19",
+          "value": 32,
+          "label": "Erdős problem 1195",
+          "source": "https://www.erdosproblems.com/1195",
+          "note": "With mathematicians; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-21",
+          "value": 33,
+          "label": "Erdős problem 603",
+          "source": "https://www.erdosproblems.com/603",
+          "note": "With mathematicians; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-21",
+          "value": 34,
+          "label": "Erdős problem 996",
+          "source": "https://www.erdosproblems.com/996",
+          "note": "With mathematicians; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 35,
+          "label": "Erdős problem 863",
+          "source": "https://www.erdosproblems.com/863",
+          "note": "With mathematicians; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 36,
+          "label": "Erdős problem 1014",
+          "source": "https://www.erdosproblems.com/1014",
+          "note": "AI alone; OpenAI internal model"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 37,
+          "label": "Erdős problem 202",
+          "source": "https://www.erdosproblems.com/202",
+          "note": "With mathematicians; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 38,
+          "label": "Erdős problem 1190",
+          "source": "https://www.erdosproblems.com/1190",
+          "note": "With mathematicians; GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 39,
+          "label": "Erdős problem 330",
+          "source": "https://www.erdosproblems.com/330",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-04-25",
+          "value": 40,
+          "label": "Erdős problem 38",
+          "source": "https://www.erdosproblems.com/38",
+          "note": "AI alone; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-04-25",
+          "value": 41,
+          "label": "Erdős problem 888",
+          "source": "https://www.erdosproblems.com/888",
+          "note": "With mathematicians; Aristotle, GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-04-25",
+          "value": 42,
+          "label": "Erdős problem 1138",
+          "source": "https://www.erdosproblems.com/1138",
+          "note": "With mathematicians; GPT-5.5 Pro, GPT-5.5 Thinking"
+        },
+        {
+          "date": "2026-04-26",
+          "value": 43,
+          "label": "Erdős problem 896",
+          "source": "https://www.erdosproblems.com/896",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-04-27",
+          "value": 44,
+          "label": "Erdős problem 42",
+          "source": "https://www.erdosproblems.com/42",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-04-27",
+          "value": 45,
+          "label": "Erdős problem 953",
+          "source": "https://www.erdosproblems.com/953",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-04-28",
+          "value": 46,
+          "label": "Erdős problem 1092",
+          "source": "https://www.erdosproblems.com/1092",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-04-30",
+          "value": 47,
+          "label": "Erdős problem 1151",
+          "source": "https://www.erdosproblems.com/1151",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-05-01",
+          "value": 48,
+          "label": "Erdős problem 694",
+          "source": "https://www.erdosproblems.com/694",
+          "note": "AI alone; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-05-03",
+          "value": 49,
+          "label": "Erdős problem 283",
+          "source": "https://www.erdosproblems.com/283",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-05-03",
+          "value": 50,
+          "label": "Erdős problem 351",
+          "source": "https://www.erdosproblems.com/351",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-05-03",
+          "value": 51,
+          "label": "Erdős problem 750",
+          "source": "https://www.erdosproblems.com/750",
+          "note": "With mathematicians; GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-05-08",
+          "value": 52,
+          "label": "Erdős problem 690",
+          "source": "https://www.erdosproblems.com/690",
+          "note": "With mathematicians; Multiscalar Fields System"
+        },
+        {
+          "date": "2026-05-20",
           "value": 53,
-          "label": "Claude Opus 4",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 64.4%; METR's estimate of the task length it finishes half the time"
+          "label": "Erdős problem 90",
+          "source": "https://www.erdosproblems.com/90",
+          "note": "AI alone; OpenAI internal model"
         },
         {
-          "date": "2025-05-22",
-          "value": 19.7,
-          "label": "Claude Sonnet 4",
-          "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
-          "estimate": true,
-          "note": "Scored 53.3%; METR's estimate of the task length it finishes half the time"
+          "date": "2026-06-05",
+          "value": 54,
+          "label": "Erdős problem 696",
+          "source": "https://www.erdosproblems.com/696",
+          "note": "With mathematicians; Aristotle, Claude Code, Claude Opus 4.7, GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-06-09",
+          "value": 55,
+          "label": "Erdős problem 619",
+          "source": "https://www.erdosproblems.com/619",
+          "note": "AI alone; Claude Fable 5, Codex, GPT-5.5"
+        },
+        {
+          "date": "2026-06-14",
+          "value": 56,
+          "label": "Erdős problem 326",
+          "source": "https://www.erdosproblems.com/326",
+          "note": "With mathematicians; Aristotle, Codex, GPT-5.5"
+        },
+        {
+          "date": "2026-06-16",
+          "value": 57,
+          "label": "Erdős problem 986",
+          "source": "https://www.erdosproblems.com/986",
+          "note": "With mathematicians; Claude, OpenAI internal model"
+        },
+        {
+          "date": "2026-06-21",
+          "value": 58,
+          "label": "Erdős problem 948",
+          "source": "https://www.erdosproblems.com/948",
+          "note": "AI, building on earlier partial results; Aristotle, GPT-5.5 Pro"
+        },
+        {
+          "date": "2026-06-21",
+          "value": 59,
+          "label": "Erdős problem 1197",
+          "source": "https://www.erdosproblems.com/1197",
+          "note": "AI, building on earlier partial results; Aristotle, Claude Opus 4.7, GPT-5.4 Pro"
+        },
+        {
+          "date": "2026-06-21",
+          "value": 60,
+          "label": "Erdős problem 346",
+          "source": "https://www.erdosproblems.com/346",
+          "note": "With mathematicians; Codex, GPT"
+        },
+        {
+          "date": "2026-06-22",
+          "value": 61,
+          "label": "Erdős problem 865",
+          "source": "https://www.erdosproblems.com/865",
+          "note": "With mathematicians; GPT-5.5 Pro"
         }
       ]
     }
