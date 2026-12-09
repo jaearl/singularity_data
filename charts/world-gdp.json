@@ -1,0 +1,18 @@
+{
+  "id": "world-gdp",
+  "order": 8,
+  "title": "World output over 2,000 years",
+  "about": "World GDP in today's dollars. Growth itself has sped up over history, which is why economists take the idea of a singularity seriously.",
+  "kind": "series",
+  "unit": "international dollars (2011 prices)",
+  "scale": "log",
+  "headline": "doubling",
+  "sources": [
+    { "name": "Maddison Project Database", "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/" },
+    { "name": "Our World in Data", "url": "https://ourworldindata.org/grapher/gdp-world-regions-stacked-area" },
+    { "name": "Roodman, Modeling the Human Trajectory", "url": "https://www.openphilanthropy.org/research/modeling-the-human-trajectory/" }
+  ],
+  "series": [
+    { "name": "World GDP", "points": [] }
+  ]
+}

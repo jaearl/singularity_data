@@ -1,0 +1,19 @@
+{
+  "id": "time-to-100m-users",
+  "order": 7,
+  "title": "Time to 100 million users",
+  "about": "How long each technology or service took to reach 100 million users, from its launch.",
+  "kind": "bars",
+  "unit": "months",
+  "scale": "log",
+  "headline": "none",
+  "sources": [],
+  "series": [
+    {
+      "name": "From launch to 100 million users",
+      "points": [
+        { "date": "2022-11-30", "value": 2, "label": "ChatGPT", "source": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/", "estimate": true, "note": "UBS estimate of monthly active users, January 2023" }
+      ]
+    }
+  ]
+}

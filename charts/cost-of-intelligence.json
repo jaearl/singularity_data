@@ -1,0 +1,20 @@
+{
+  "id": "cost-of-intelligence",
+  "order": 6,
+  "title": "The cost of a fixed level of intelligence",
+  "about": "The price of the cheapest model that scores at least 80% on MMLU, per million input tokens. The same capability gets many times cheaper each year.",
+  "kind": "series",
+  "unit": "US dollars per million input tokens",
+  "scale": "log",
+  "headline": "halving",
+  "sources": [],
+  "series": [
+    {
+      "name": "Cheapest model at 80% or more on MMLU",
+      "points": [
+        { "date": "2023-03-14", "value": 30, "label": "GPT-4 (86.4%)", "source": "https://openai.com/index/gpt-4-research/", "note": "$0.03 per 1,000 prompt tokens at launch" },
+        { "date": "2024-07-18", "value": 0.15, "label": "GPT-4o mini (82.0%)", "source": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "compute-per-dollar",
+  "order": 5,
+  "title": "Computing power per $1,000, since 1900",
+  "about": "How many calculations per second $1,000 (in today's dollars) buys, from mechanical calculators to GPUs.",
+  "kind": "series",
+  "unit": "FLOP per second per $1,000",
+  "scale": "log",
+  "headline": "doubling",
+  "sources": [
+    { "name": "Nordhaus, Two Centuries of Productivity Growth in Computing", "url": "https://doi.org/10.1017/S0022050707000058" },
+    { "name": "Epoch AI, Machine Learning Hardware", "url": "https://epoch.ai/data/machine-learning-hardware" }
+  ],
+  "series": [
+    { "name": "Best available machine", "points": [] }
+  ]
+}

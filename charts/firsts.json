@@ -1,0 +1,16 @@
+{
+  "id": "firsts",
+  "order": 3,
+  "title": "Firsts in math and science",
+  "about": "Moments when a machine first did something only the best people could. New marks arrive more and more often.",
+  "kind": "events",
+  "headline": "none",
+  "sources": [],
+  "events": [
+    { "date": "1997-05-11", "title": "Deep Blue beats the world chess champion", "detail": "IBM's Deep Blue defeats Garry Kasparov in a six-game match.", "source": "https://www.ibm.com/history/deep-blue" },
+    { "date": "2016-03-15", "title": "AlphaGo beats Lee Sedol at Go", "detail": "DeepMind's AlphaGo wins the match 4 to 1.", "source": "https://deepmind.google/research/breakthroughs/alphago/" },
+    { "date": "2020-11-30", "title": "AlphaFold solves protein structure prediction", "detail": "AlphaFold 2 reaches accuracy comparable to experiments at CASP14.", "source": "https://deepmind.google/discover/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/" },
+    { "date": "2024-07-25", "title": "Silver medal standard at the International Mathematical Olympiad", "detail": "AlphaProof and AlphaGeometry 2 solve four of six problems.", "source": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/" },
+    { "date": "2025-07-21", "title": "Gold medal standard at the International Mathematical Olympiad", "detail": "Gemini Deep Think's solutions are graded by IMO coordinators at gold medal standard.", "source": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "training-compute",
+  "order": 4,
+  "title": "Training compute of notable models",
+  "about": "The total computation used to train each notable AI model, in floating-point operations. Since about 2010 it has doubled roughly every six months.",
+  "kind": "series",
+  "unit": "FLOP",
+  "scale": "log",
+  "headline": "doubling",
+  "sources": [
+    { "name": "Epoch AI, Notable AI Models", "url": "https://epoch.ai/data/notable-ai-models" }
+  ],
+  "series": [
+    {
+      "name": "Notable models",
+      "points": [
+        { "date": "2012-09-30", "value": 4.7e17, "label": "AlexNet", "source": "https://epoch.ai/data/notable-ai-models", "estimate": true },
+        { "date": "2020-05-28", "value": 3.14e23, "label": "GPT-3 175B", "source": "https://arxiv.org/abs/2005.14165" },
+        { "date": "2023-03-14", "value": 2.1e25, "label": "GPT-4", "source": "https://epoch.ai/data/notable-ai-models", "estimate": true }
+      ]
+    }
+  ]
+}

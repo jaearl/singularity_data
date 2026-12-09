@@ -1,0 +1,37 @@
+{
+  "id": "benchmarks",
+  "order": 2,
+  "title": "Benchmarks reaching human level",
+  "about": "Each line is one test, from when it was published until AI passed the human baseline. Each harder test has fallen faster than the last.",
+  "kind": "series",
+  "unit": "percent",
+  "scale": "linear",
+  "headline": "none",
+  "sources": [
+    { "name": "Stanford AI Index", "url": "https://hai.stanford.edu/ai-index" },
+    { "name": "Epoch AI benchmarking hub", "url": "https://epoch.ai/data/ai-benchmarking-dashboard" }
+  ],
+  "series": [
+    {
+      "name": "ImageNet (top-5 error)",
+      "released": "2009",
+      "better": "lower",
+      "human": 5.1,
+      "human_source": "https://arxiv.org/abs/1409.0575",
+      "points": [
+        { "date": "2012", "value": 15.3, "label": "AlexNet", "source": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html" },
+        { "date": "2015-12-10", "value": 3.57, "label": "ResNet (ensemble)", "source": "https://arxiv.org/abs/1512.03385" }
+      ]
+    },
+    {
+      "name": "MMLU",
+      "released": "2020-09-07",
+      "human": 89.8,
+      "human_source": "https://arxiv.org/abs/2009.03300",
+      "points": [
+        { "date": "2020-09-07", "value": 43.9, "label": "GPT-3 (few-shot)", "source": "https://arxiv.org/abs/2009.03300" },
+        { "date": "2023-03-14", "value": 86.4, "label": "GPT-4", "source": "https://openai.com/index/gpt-4-research/" }
+      ]
+    }
+  ]
+}

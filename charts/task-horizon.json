@@ -1,0 +1,21 @@
+{
+  "id": "task-horizon",
+  "order": 1,
+  "title": "How long a task AI can do on its own",
+  "about": "The length of task, measured by how long it takes a skilled person, that frontier models complete with 50% reliability. It has doubled roughly every seven months since 2019.",
+  "kind": "series",
+  "unit": "minutes",
+  "scale": "log",
+  "headline": "doubling",
+  "sources": [
+    { "name": "METR, Measuring AI Ability to Complete Long Tasks", "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" }
+  ],
+  "series": [
+    {
+      "name": "Frontier models, 50% time horizon",
+      "points": [
+        { "date": "2025-02-24", "value": 50, "label": "Claude 3.7 Sonnet", "source": "https://arxiv.org/abs/2503.14499", "estimate": true, "note": "\"around 50 minutes\" in the paper's abstract" }
+      ]
+    }
+  ]
+}
