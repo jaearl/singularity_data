@@ -2,19 +2,169 @@
   "id": "task-horizon",
   "order": 1,
   "title": "How long a task AI can do on its own",
-  "about": "The length of task, measured by how long it takes a skilled person, that frontier models complete with 50% reliability. It has doubled roughly every seven months since 2019.",
+  "about": "The length of task, measured by how long it takes a skilled person, that the best AI model of its day completes with 50% reliability. It has doubled roughly every seven months since 2019, and faster since 2023.",
   "kind": "series",
   "unit": "minutes",
   "scale": "log",
   "headline": "doubling",
   "sources": [
-    { "name": "METR, Measuring AI Ability to Complete Long Tasks", "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" }
+    {
+      "name": "METR time horizons (v1.1)",
+      "url": "https://metr.org/time-horizons/"
+    },
+    {
+      "name": "METR, Measuring AI Ability to Complete Long Tasks",
+      "url": "https://arxiv.org/abs/2503.14499"
+    }
   ],
   "series": [
     {
-      "name": "Frontier models, 50% time horizon",
+      "name": "Best model at release, 50% time horizon",
       "points": [
-        { "date": "2025-02-24", "value": 50, "label": "Claude 3.7 Sonnet", "source": "https://arxiv.org/abs/2503.14499", "estimate": true, "note": "\"around 50 minutes\" in the paper's abstract" }
+        {
+          "date": "2019-02-14",
+          "value": 0.05378,
+          "label": "GPT-2",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 0.009994 to 0.1418 minutes"
+        },
+        {
+          "date": "2020-05-28",
+          "value": 0.1441,
+          "label": "GPT-3 (davinci-002)",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 0.09332 to 0.2212 minutes"
+        },
+        {
+          "date": "2022-03-15",
+          "value": 0.5992,
+          "label": "GPT-3.5 Turbo Instruct",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 0.2551 to 1.116 minutes"
+        },
+        {
+          "date": "2023-03-14",
+          "value": 3.987,
+          "label": "GPT-4",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 1.933 to 7.995 minutes"
+        },
+        {
+          "date": "2023-11-06",
+          "value": 4.045,
+          "label": "GPT-4 Turbo (Nov 2023)",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 1.867 to 8.443 minutes"
+        },
+        {
+          "date": "2024-05-13",
+          "value": 6.991,
+          "label": "GPT-4o",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 4.001 to 12.91 minutes"
+        },
+        {
+          "date": "2024-06-20",
+          "value": 11.4,
+          "label": "Claude 3.5 Sonnet",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 5.49 to 22.38 minutes"
+        },
+        {
+          "date": "2024-09-12",
+          "value": 20.33,
+          "label": "o1-preview",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 11.72 to 33.38 minutes"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 20.52,
+          "label": "Claude 3.5 Sonnet (Oct 2024)",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 10.14 to 40.82 minutes"
+        },
+        {
+          "date": "2024-12-05",
+          "value": 38.83,
+          "label": "o1",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 21.16 to 64.95 minutes"
+        },
+        {
+          "date": "2025-02-24",
+          "value": 60.39,
+          "label": "Claude 3.7 Sonnet",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 33.01 to 104.2 minutes"
+        },
+        {
+          "date": "2025-04-16",
+          "value": 119.7,
+          "label": "o3",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 74.62 to 190.9 minutes"
+        },
+        {
+          "date": "2025-08-07",
+          "value": 203,
+          "label": "GPT-5",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 112.6 to 405.6 minutes"
+        },
+        {
+          "date": "2025-11-18",
+          "value": 224.3,
+          "label": "Gemini 3 Pro",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 139.6 to 379.2 minutes"
+        },
+        {
+          "date": "2025-11-24",
+          "value": 293,
+          "label": "Claude Opus 4.5",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 161.7 to 623.7 minutes"
+        },
+        {
+          "date": "2025-12-11",
+          "value": 352.2,
+          "label": "GPT-5.2",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 198.1 to 815.2 minutes"
+        },
+        {
+          "date": "2026-02-05",
+          "value": 718.8,
+          "label": "Claude Opus 4.6",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 316.7 to 3634 minutes"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 1045,
+          "label": "Claude Mythos Preview (early)",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "estimate": true,
+          "note": "95% interval 508.9 to 3304 minutes"
+        }
       ]
     }
   ]

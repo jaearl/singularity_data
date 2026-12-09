@@ -2,14 +2,20 @@
   "id": "benchmarks",
   "order": 2,
   "title": "Benchmarks reaching human level",
-  "about": "Each line is one test, from when it was published until AI passed the human baseline. Each harder test has fallen faster than the last.",
+  "about": "Each line is one test, from the first score reported on it up to the human baseline its authors measured. Each newer, harder test has fallen faster than the last.",
   "kind": "series",
   "unit": "percent",
   "scale": "linear",
   "headline": "none",
   "sources": [
-    { "name": "Stanford AI Index", "url": "https://hai.stanford.edu/ai-index" },
-    { "name": "Epoch AI benchmarking hub", "url": "https://epoch.ai/data/ai-benchmarking-dashboard" }
+    {
+      "name": "Stanford AI Index",
+      "url": "https://hai.stanford.edu/ai-index"
+    },
+    {
+      "name": "Epoch AI benchmarking hub",
+      "url": "https://epoch.ai/data/ai-benchmarking-dashboard"
+    }
   ],
   "series": [
     {
@@ -19,8 +25,38 @@
       "human": 5.1,
       "human_source": "https://arxiv.org/abs/1409.0575",
       "points": [
-        { "date": "2012", "value": 15.3, "label": "AlexNet", "source": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html" },
-        { "date": "2015-12-10", "value": 3.57, "label": "ResNet (ensemble)", "source": "https://arxiv.org/abs/1512.03385" }
+        {
+          "date": "2012",
+          "value": 15.3,
+          "label": "AlexNet",
+          "source": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+        },
+        {
+          "date": "2015-12-10",
+          "value": 3.57,
+          "label": "ResNet (ensemble)",
+          "source": "https://arxiv.org/abs/1512.03385"
+        }
+      ]
+    },
+    {
+      "name": "SQuAD 1.1 (F1)",
+      "released": "2016-06-16",
+      "human": 86.8,
+      "human_source": "https://arxiv.org/abs/1606.05250",
+      "points": [
+        {
+          "date": "2016-06-16",
+          "value": 51,
+          "label": "Logistic regression baseline",
+          "source": "https://arxiv.org/abs/1606.05250"
+        },
+        {
+          "date": "2018-10-11",
+          "value": 93.2,
+          "label": "BERT",
+          "source": "https://arxiv.org/abs/1810.04805"
+        }
       ]
     },
     {
@@ -29,8 +65,25 @@
       "human": 89.8,
       "human_source": "https://arxiv.org/abs/2009.03300",
       "points": [
-        { "date": "2020-09-07", "value": 43.9, "label": "GPT-3 (few-shot)", "source": "https://arxiv.org/abs/2009.03300" },
-        { "date": "2023-03-14", "value": 86.4, "label": "GPT-4", "source": "https://openai.com/index/gpt-4-research/" }
+        {
+          "date": "2020-09-07",
+          "value": 43.9,
+          "label": "GPT-3 (few-shot)",
+          "source": "https://arxiv.org/abs/2009.03300"
+        },
+        {
+          "date": "2023-03-14",
+          "value": 86.4,
+          "label": "GPT-4",
+          "source": "https://openai.com/index/gpt-4-research/"
+        },
+        {
+          "date": "2024-09-12",
+          "value": 92.3,
+          "label": "o1-preview",
+          "source": "https://openai.com/index/learning-to-reason-with-llms/",
+          "note": "pass@1, from the appendix table"
+        }
       ]
     }
   ]

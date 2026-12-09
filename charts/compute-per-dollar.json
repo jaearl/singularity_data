@@ -1,17 +1,565 @@
 {
   "id": "compute-per-dollar",
   "order": 5,
-  "title": "Computing power per $1,000, since 1900",
-  "about": "How many calculations per second $1,000 (in today's dollars) buys, from mechanical calculators to GPUs.",
+  "title": "Computing power per $1,000, since 1945",
+  "about": "How many calculations a second $1,000 buys, in the dollars of the day: from ENIAC to today's chips, a rise of more than a trillion times.",
   "kind": "series",
   "unit": "FLOP per second per $1,000",
   "scale": "log",
   "headline": "doubling",
   "sources": [
-    { "name": "Nordhaus, Two Centuries of Productivity Growth in Computing", "url": "https://doi.org/10.1017/S0022050707000058" },
-    { "name": "Epoch AI, Machine Learning Hardware", "url": "https://epoch.ai/data/machine-learning-hardware" }
+    {
+      "name": "Wikipedia, cost of computing (sourced table)",
+      "url": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing"
+    },
+    {
+      "name": "Epoch AI, Machine Learning Hardware",
+      "url": "https://epoch.ai/data/machine-learning-hardware"
+    }
   ],
   "series": [
-    { "name": "Best available machine", "points": [] }
+    {
+      "name": "Cheapest computing of its time",
+      "points": [
+        {
+          "date": "1945",
+          "value": 0.7905,
+          "label": "ENIAC",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $1,265,000,000,000 per GFLOPS at the time"
+        },
+        {
+          "date": "1961",
+          "value": 53.56,
+          "label": "IBM 7030 Stretch",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $18,670,000,000 per GFLOPS at the time"
+        },
+        {
+          "date": "1964",
+          "value": 434.8,
+          "label": "CDC 6600",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $2,300,000,000 per GFLOPS at the time"
+        },
+        {
+          "date": "1984",
+          "value": 53330,
+          "label": "Cray X-MP/48",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $18,750,000 per GFLOPS at the time"
+        },
+        {
+          "date": "1997",
+          "value": 33330000,
+          "label": "Beowulf clusters (Pentium Pro)",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $30,000 per GFLOPS at the time"
+        },
+        {
+          "date": "2000-04",
+          "value": 1000000000,
+          "label": "Bunyip Beowulf cluster",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $1,000 per GFLOPS at the time"
+        },
+        {
+          "date": "2000-05",
+          "value": 1563000000,
+          "label": "KLAT2",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $640 per GFLOPS at the time"
+        },
+        {
+          "date": "2003-08",
+          "value": 11920000000,
+          "label": "KASY0",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $83.86 per GFLOPS at the time"
+        },
+        {
+          "date": "2007-08",
+          "value": 20700000000,
+          "label": "Microwulf",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $48.31 per GFLOPS at the time"
+        },
+        {
+          "date": "2011-03",
+          "value": 555600000000,
+          "label": "HPU4Science",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $1.8 per GFLOPS at the time"
+        },
+        {
+          "date": "2012-08",
+          "value": 1333000000000,
+          "label": "Quad AMD Radeon 7970 System",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.750 per GFLOPS at the time"
+        },
+        {
+          "date": "2013-06",
+          "value": 4613000000000,
+          "label": "Sony PlayStation 4",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.217 per GFLOPS at the time"
+        },
+        {
+          "date": "2013-11",
+          "value": 6207000000000,
+          "label": "AMD Sempron 145 & GeForce GTX 760 system",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.161 per GFLOPS at the time"
+        },
+        {
+          "date": "2013-12",
+          "value": 8058000000000,
+          "label": "Pentium G550 & Radeon R9 290 system",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.124 per GFLOPS at the time"
+        },
+        {
+          "date": "2015-01",
+          "value": 12740000000000,
+          "label": "Celeron G1830 & Radeon R9 295X2 system",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0785 per GFLOPS at the time"
+        },
+        {
+          "date": "2017-06",
+          "value": 16670000000000,
+          "label": "AMD Ryzen 7 1700 & AMD Radeon Vega Frontier Edition system",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0600 per GFLOPS at the time"
+        },
+        {
+          "date": "2017-10",
+          "value": 36630000000000,
+          "label": "Intel Celeron G3930 & AMD RX Vega 64 system",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0273 per GFLOPS at the time"
+        },
+        {
+          "date": "2020-11",
+          "value": 31850000000000,
+          "label": "AMD Ryzen 3600 & 3× NVIDIA RTX 3080 system",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0314 per GFLOPS at the time"
+        },
+        {
+          "date": "2020-11",
+          "value": 25770000000000,
+          "label": "PlayStation 5",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0388 per GFLOPS at the time"
+        },
+        {
+          "date": "2020-11",
+          "value": 24330000000000,
+          "label": "Xbox Series X",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0411 per GFLOPS at the time"
+        },
+        {
+          "date": "2022-09",
+          "value": 51550000000000,
+          "label": "RTX 4090",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0194 per GFLOPS at the time"
+        },
+        {
+          "date": "2025-03",
+          "value": 81300000000000,
+          "label": "Radeon RX 9070 XT",
+          "source": "https://en.wikipedia.org/wiki/FLOPS#Cost_of_computing",
+          "note": "about $0.0123 per GFLOPS at the time"
+        }
+      ]
+    },
+    {
+      "name": "AI chips at release price (FP32)",
+      "style": "dots",
+      "points": [
+        {
+          "date": "2008-06-16",
+          "value": 958600000000,
+          "label": "NVIDIA GeForce GTX 280",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "0.6221 TFLOP/s (FP32) for $649 at release"
+        },
+        {
+          "date": "2010-11-09",
+          "value": 3168000000000,
+          "label": "NVIDIA GeForce GTX 580",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "1.581 TFLOP/s (FP32) for $499 at release"
+        },
+        {
+          "date": "2012-11-12",
+          "value": 1100000000000,
+          "label": "NVIDIA Tesla K20c",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "3.52 TFLOP/s (FP32) for $3,199 at release"
+        },
+        {
+          "date": "2012-11-12",
+          "value": 511100000000,
+          "label": "NVIDIA Tesla K20X",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "3.935 TFLOP/s (FP32) for $7,699 at release"
+        },
+        {
+          "date": "2013-02-19",
+          "value": 4714000000000,
+          "label": "NVIDIA GeForce GTX TITAN",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "4.709 TFLOP/s (FP32) for $999 at release"
+        },
+        {
+          "date": "2013-03-01",
+          "value": 980300000000,
+          "label": "NVIDIA Quadro K4000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "1.244 TFLOP/s (FP32) for $1,269 at release"
+        },
+        {
+          "date": "2013-05-23",
+          "value": 6404000000000,
+          "label": "NVIDIA GeForce GTX 780",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "4.156 TFLOP/s (FP32) for $649 at release"
+        },
+        {
+          "date": "2013-07-23",
+          "value": 986900000000,
+          "label": "NVIDIA Quadro K6000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "5.196 TFLOP/s (FP32) for $5,265 at release"
+        },
+        {
+          "date": "2013-11-22",
+          "value": 655400000000,
+          "label": "NVIDIA Tesla K40s",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "5.046 TFLOP/s (FP32) for $7,699 at release"
+        },
+        {
+          "date": "2013-11-22",
+          "value": 655400000000,
+          "label": "NVIDIA Tesla K40t",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "5.046 TFLOP/s (FP32) for $7,699 at release"
+        },
+        {
+          "date": "2014-02-18",
+          "value": 5651000000000,
+          "label": "NVIDIA GeForce GTX Titan Black",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "5.645 TFLOP/s (FP32) for $999 at release"
+        },
+        {
+          "date": "2014-09-19",
+          "value": 9073000000000,
+          "label": "NVIDIA GeForce GTX 980",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "4.981 TFLOP/s (FP32) for $549 at release"
+        },
+        {
+          "date": "2014-11-17",
+          "value": 1625000000000,
+          "label": "NVIDIA Tesla K80",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "8.126 TFLOP/s (FP32) for $5,000 at release"
+        },
+        {
+          "date": "2015-03-17",
+          "value": 6698000000000,
+          "label": "NVIDIA GeForce GTX TITAN X",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "6.691 TFLOP/s (FP32) for $999 at release"
+        },
+        {
+          "date": "2015-11-10",
+          "value": 632700000000,
+          "label": "NVIDIA M40",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "6.832 TFLOP/s (FP32) for $10,799 at release"
+        },
+        {
+          "date": "2016-04-05",
+          "value": 1632000000000,
+          "label": "NVIDIA P100",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "9.3 TFLOP/s (FP32) for $5,699 at release"
+        },
+        {
+          "date": "2016-05-27",
+          "value": 14810000000000,
+          "label": "NVIDIA GeForce GTX 1080",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "8.873 TFLOP/s (FP32) for $599 at release"
+        },
+        {
+          "date": "2016-09-13",
+          "value": 2064000000000,
+          "label": "NVIDIA P40",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "11.76 TFLOP/s (FP32) for $5,699 at release"
+        },
+        {
+          "date": "2016-10-01",
+          "value": 3551000000000,
+          "label": "NVIDIA Quadro P5000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "8.873 TFLOP/s (FP32) for $2,499 at release"
+        },
+        {
+          "date": "2016-10-01",
+          "value": 2105000000000,
+          "label": "NVIDIA Quadro P6000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "12.63 TFLOP/s (FP32) for $5,999 at release"
+        },
+        {
+          "date": "2017-02-06",
+          "value": 6508000000000,
+          "label": "NVIDIA Quadro P4000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "5.304 TFLOP/s (FP32) for $815 at release"
+        },
+        {
+          "date": "2017-02-07",
+          "value": 6719000000000,
+          "label": "NVIDIA Quadro P600",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "1.196 TFLOP/s (FP32) for $178 at release"
+        },
+        {
+          "date": "2017-03-10",
+          "value": 16220000000000,
+          "label": "NVIDIA GeForce GTX 1080 Ti",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "11.34 TFLOP/s (FP32) for $699 at release"
+        },
+        {
+          "date": "2017-04-06",
+          "value": 10130000000000,
+          "label": "NVIDIA TITAN Xp",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "12.15 TFLOP/s (FP32) for $1,199 at release"
+        },
+        {
+          "date": "2017-06-21",
+          "value": 1325000000000,
+          "label": "NVIDIA Tesla V100 PCIe 16 GB",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "14.13 TFLOP/s (FP32) for $10,664 at release"
+        },
+        {
+          "date": "2017-07-01",
+          "value": 1363000000000,
+          "label": "NVIDIA Tesla V100 SXM2",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "15.67 TFLOP/s (FP32) for $11,500 at release"
+        },
+        {
+          "date": "2017-12-01",
+          "value": 4968000000000,
+          "label": "NVIDIA Titan V",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "14.9 TFLOP/s (FP32) for $2,999 at release"
+        },
+        {
+          "date": "2018-03-27",
+          "value": 1233000000000,
+          "label": "NVIDIA Tesla V100 PCIe 32 GB",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "14.13 TFLOP/s (FP32) for $11,458 at release"
+        },
+        {
+          "date": "2018-03-27",
+          "value": 1368000000000,
+          "label": "NVIDIA Tesla V100 SXM2 32 GB",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "15.67 TFLOP/s (FP32) for $11,458 at release"
+        },
+        {
+          "date": "2018-08-13",
+          "value": 2589000000000,
+          "label": "NVIDIA Quadro RTX 6000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "16.31 TFLOP/s (FP32) for $6,300 at release"
+        },
+        {
+          "date": "2018-08-13",
+          "value": 4848000000000,
+          "label": "NVIDIA Quadro RTX 5000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "11.15 TFLOP/s (FP32) for $2,300 at release"
+        },
+        {
+          "date": "2018-09-20",
+          "value": 13460000000000,
+          "label": "NVIDIA GeForce RTX 2080 Ti 11GB",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "13.45 TFLOP/s (FP32) for $999 at release"
+        },
+        {
+          "date": "2018-11-13",
+          "value": 7919000000000,
+          "label": "NVIDIA Quadro RTX 4000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "7.119 TFLOP/s (FP32) for $899 at release"
+        },
+        {
+          "date": "2020-05-14",
+          "value": 1299000000000,
+          "label": "NVIDIA A100 SXM4 40 GB",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "19.49 TFLOP/s (FP32) for $15,000 at release"
+        },
+        {
+          "date": "2020-09-01",
+          "value": 42590000000000,
+          "label": "NVIDIA GeForce RTX 3080",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "29.77 TFLOP/s (FP32) for $699 at release"
+        },
+        {
+          "date": "2020-09-01",
+          "value": 23740000000000,
+          "label": "NVIDIA GeForce RTX 3090",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "35.58 TFLOP/s (FP32) for $1,499 at release"
+        },
+        {
+          "date": "2020-10-05",
+          "value": 8324000000000,
+          "label": "NVIDIA RTX A6000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "38.7 TFLOP/s (FP32) for $4,649 at release"
+        },
+        {
+          "date": "2021-04-12",
+          "value": 19170000000000,
+          "label": "NVIDIA RTX A4000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "19.17 TFLOP/s (FP32) for $1,000 at release"
+        },
+        {
+          "date": "2021-04-12",
+          "value": 12340000000000,
+          "label": "NVIDIA RTX A5000",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "27.77 TFLOP/s (FP32) for $2,250 at release"
+        },
+        {
+          "date": "2021-04-12",
+          "value": 11160000000000,
+          "label": "NVIDIA A10 PCIe",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "31.24 TFLOP/s (FP32) for $2,800 at release"
+        },
+        {
+          "date": "2021-11-08",
+          "value": 3301000000000,
+          "label": "AMD Radeon Instinct MI250X",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "47.87 TFLOP/s (FP32) for $14,500 at release"
+        },
+        {
+          "date": "2022-03-17",
+          "value": 5577000000000,
+          "label": "Huawei Ascend 910B",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "94 TFLOP/s (FP32) for $16,854 at release"
+        },
+        {
+          "date": "2022-03-29",
+          "value": 20010000000000,
+          "label": "NVIDIA GeForce RTX 3090 Ti",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "40 TFLOP/s (FP32) for $1,999 at release"
+        },
+        {
+          "date": "2022-09-20",
+          "value": 51660000000000,
+          "label": "NVIDIA GeForce RTX 4090",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "82.6 TFLOP/s (FP32) for $1,599 at release"
+        },
+        {
+          "date": "2022-09-20",
+          "value": 1991000000000,
+          "label": "NVIDIA H100 SXM5 80GB",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "66.91 TFLOP/s (FP32) for $33,600 at release"
+        },
+        {
+          "date": "2022-09-20",
+          "value": 40650000000000,
+          "label": "NVIDIA GeForce RTX 4080",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "48.74 TFLOP/s (FP32) for $1,199 at release"
+        },
+        {
+          "date": "2022-11-03",
+          "value": 61480000000000,
+          "label": "AMD Radeon RX 7900 XTX",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "61.42 TFLOP/s (FP32) for $999 at release"
+        },
+        {
+          "date": "2022-12-03",
+          "value": 13390000000000,
+          "label": "NVIDIA RTX 6000 Ada Generation",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "91.06 TFLOP/s (FP32) for $6,799 at release"
+        },
+        {
+          "date": "2023-09-16",
+          "value": 13810000000000,
+          "label": "NVIDIA L20 PCle",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "59.35 TFLOP/s (FP32) for $4,299 at release"
+        },
+        {
+          "date": "2023-11-09",
+          "value": 3667000000000,
+          "label": "NVIDIA HGX H20",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "44 TFLOP/s (FP32) for $12,000 at release"
+        },
+        {
+          "date": "2023-12-06",
+          "value": 10890000000000,
+          "label": "AMD Instinct MI300X",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "163.4 TFLOP/s (FP32) for $15,000 at release"
+        },
+        {
+          "date": "2024-11-18",
+          "value": 2230000000000,
+          "label": "NVIDIA H200 SXM",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "66.91 TFLOP/s (FP32) for $30,000 at release"
+        },
+        {
+          "date": "2025-02-15",
+          "value": 2432000000000,
+          "label": "NVIDIA GB200",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "90 TFLOP/s (FP32) for $37,000 at release"
+        },
+        {
+          "date": "2025-08-22",
+          "value": 1860000000000,
+          "label": "NVIDIA GB300 (Blackwell Ultra)",
+          "source": "https://epoch.ai/data/machine-learning-hardware",
+          "note": "80 TFLOP/s (FP32) for $43,000 at release"
+        }
+      ]
+    }
   ]
 }

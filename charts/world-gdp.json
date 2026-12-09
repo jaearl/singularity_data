@@ -2,17 +2,285 @@
   "id": "world-gdp",
   "order": 8,
   "title": "World output over 2,000 years",
-  "about": "World GDP in today's dollars. Growth itself has sped up over history, which is why economists take the idea of a singularity seriously.",
+  "about": "World GDP since the year 1, adjusted for inflation. It took 1,500 years to double the first time, and now doubles in about 25. Growth itself has sped up over history, which is why economists take the idea of a singularity seriously.",
   "kind": "series",
-  "unit": "international dollars (2011 prices)",
+  "unit": "trillion international dollars (2021 prices)",
   "scale": "log",
   "headline": "doubling",
   "sources": [
-    { "name": "Maddison Project Database", "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/" },
-    { "name": "Our World in Data", "url": "https://ourworldindata.org/grapher/gdp-world-regions-stacked-area" },
-    { "name": "Roodman, Modeling the Human Trajectory", "url": "https://www.openphilanthropy.org/research/modeling-the-human-trajectory/" }
+    {
+      "name": "Our World in Data, Global GDP over the long run",
+      "url": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+    },
+    {
+      "name": "Maddison Project Database",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/"
+    },
+    {
+      "name": "Roodman, Modeling the Human Trajectory",
+      "url": "https://www.openphilanthropy.org/research/modeling-the-human-trajectory/"
+    }
   ],
   "series": [
-    { "name": "World GDP", "points": [] }
+    {
+      "name": "World GDP",
+      "points": [
+        {
+          "date": "0001",
+          "value": 0.248,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1000",
+          "value": 0.2851,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1500",
+          "value": 0.5842,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1600",
+          "value": 0.7795,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1700",
+          "value": 0.8729,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1820",
+          "value": 1.631,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1850",
+          "value": 2.147,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1870",
+          "value": 2.725,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1900",
+          "value": 4.864,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1920",
+          "value": 6.699,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1940",
+          "value": 10.62,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1950",
+          "value": 11.75,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1960",
+          "value": 18.52,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1970",
+          "value": 30.46,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1980",
+          "value": 44.4,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1990",
+          "value": 59.75,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1991",
+          "value": 60.26,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1992",
+          "value": 61.05,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1993",
+          "value": 61.98,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1994",
+          "value": 63.65,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1995",
+          "value": 65.64,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1996",
+          "value": 68.07,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1997",
+          "value": 70.78,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1998",
+          "value": 72.51,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "1999",
+          "value": 75.13,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2000",
+          "value": 78.75,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2001",
+          "value": 80.65,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2002",
+          "value": 82.91,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2003",
+          "value": 85.95,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2004",
+          "value": 90.38,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2005",
+          "value": 94.54,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2006",
+          "value": 99.46,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2007",
+          "value": 104.7,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2008",
+          "value": 107.6,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2009",
+          "value": 106.9,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2010",
+          "value": 112.4,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2011",
+          "value": 116.8,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2012",
+          "value": 120.5,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2013",
+          "value": 124.4,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2014",
+          "value": 128.7,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2015",
+          "value": 133,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2016",
+          "value": 137.3,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2017",
+          "value": 142.5,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2018",
+          "value": 147.7,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2019",
+          "value": 152.1,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2020",
+          "value": 147.8,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2021",
+          "value": 157.4,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2022",
+          "value": 163.1,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2023",
+          "value": 168.5,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2024",
+          "value": 174.2,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        },
+        {
+          "date": "2025",
+          "value": 180,
+          "source": "https://ourworldindata.org/grapher/global-gdp-over-the-long-run"
+        }
+      ]
+    }
   ]
 }

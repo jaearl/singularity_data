@@ -1,16 +1,83 @@
 {
   "id": "firsts",
   "order": 3,
-  "title": "Firsts in math and science",
-  "about": "Moments when a machine first did something only the best people could. New marks arrive more and more often.",
+  "title": "Firsts: machines matching the best people",
+  "about": "Moments when a machine first matched or beat the best people, in games, science and mathematics. The marks come closer and closer together.",
   "kind": "events",
   "headline": "none",
   "sources": [],
   "events": [
-    { "date": "1997-05-11", "title": "Deep Blue beats the world chess champion", "detail": "IBM's Deep Blue defeats Garry Kasparov in a six-game match.", "source": "https://www.ibm.com/history/deep-blue" },
-    { "date": "2016-03-15", "title": "AlphaGo beats Lee Sedol at Go", "detail": "DeepMind's AlphaGo wins the match 4 to 1.", "source": "https://deepmind.google/research/breakthroughs/alphago/" },
-    { "date": "2020-11-30", "title": "AlphaFold solves protein structure prediction", "detail": "AlphaFold 2 reaches accuracy comparable to experiments at CASP14.", "source": "https://deepmind.google/discover/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/" },
-    { "date": "2024-07-25", "title": "Silver medal standard at the International Mathematical Olympiad", "detail": "AlphaProof and AlphaGeometry 2 solve four of six problems.", "source": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/" },
-    { "date": "2025-07-21", "title": "Gold medal standard at the International Mathematical Olympiad", "detail": "Gemini Deep Think's solutions are graded by IMO coordinators at gold medal standard.", "source": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/" }
+    {
+      "date": "1997-05-11",
+      "title": "Deep Blue beats the world chess champion",
+      "detail": "IBM's Deep Blue defeats Garry Kasparov in a six-game match.",
+      "source": "https://www.ibm.com/history/deep-blue"
+    },
+    {
+      "date": "2011-02",
+      "title": "Watson wins Jeopardy!",
+      "detail": "IBM Watson defeats the show's two greatest champions, Ken Jennings and Brad Rutter.",
+      "source": "https://www.ibm.com/history/watson-jeopardy"
+    },
+    {
+      "date": "2016-03-15",
+      "title": "AlphaGo beats Lee Sedol at Go",
+      "detail": "DeepMind's AlphaGo wins the match 4 to 1.",
+      "source": "https://deepmind.google/research/breakthroughs/alphago/"
+    },
+    {
+      "date": "2017-12",
+      "title": "AlphaZero masters chess, shogi and Go from the rules alone",
+      "detail": "Self-taught in hours, it beats the strongest programs in all three.",
+      "source": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "date": "2019-07",
+      "title": "Pluribus beats professionals at six-player poker",
+      "detail": "The first AI to beat top professionals in multiplayer no-limit Texas hold'em.",
+      "source": "https://ai.meta.com/blog/pluribus-first-ai-to-beat-pros-in-6-player-poker/"
+    },
+    {
+      "date": "2019-10",
+      "title": "AlphaStar reaches Grandmaster in StarCraft II",
+      "detail": "Ranked above 99.8% of active players on the official server.",
+      "source": "https://deepmind.google/discover/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning/"
+    },
+    {
+      "date": "2020-11-30",
+      "title": "AlphaFold solves protein structure prediction",
+      "detail": "AlphaFold 2 reaches accuracy comparable to experiments at CASP14.",
+      "source": "https://deepmind.google/discover/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/"
+    },
+    {
+      "date": "2023-12",
+      "title": "FunSearch makes a new discovery in mathematics",
+      "detail": "An LLM-driven search finds new constructions for the cap set problem.",
+      "source": "https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/"
+    },
+    {
+      "date": "2024-07-25",
+      "title": "Silver medal standard at the International Mathematical Olympiad",
+      "detail": "AlphaProof and AlphaGeometry 2 solve four of six problems.",
+      "source": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/"
+    },
+    {
+      "date": "2024-10-09",
+      "title": "A Nobel Prize for AI-made science",
+      "detail": "Half the Chemistry prize goes to Demis Hassabis and John Jumper for AlphaFold.",
+      "source": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "date": "2025-05",
+      "title": "AlphaEvolve beats a 56-year-old matrix algorithm",
+      "detail": "It multiplies 4x4 complex matrices with 48 multiplications, improving on Strassen (1969).",
+      "source": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    },
+    {
+      "date": "2025-07-21",
+      "title": "Gold medal standard at the International Mathematical Olympiad",
+      "detail": "Gemini Deep Think's solutions are graded by IMO coordinators at gold medal standard.",
+      "source": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    }
   ]
 }

@@ -48,7 +48,9 @@ One file per chart, in `charts/`. The page shows them in the order of their `ord
 - `headline`: what the doubling-times panel shows for this chart. `doubling` (grows), `halving` (falls) or `none`.
   The page fits it from the points, so nobody types it in.
 - A series can also have `released` (when a benchmark was published), `human` (the human baseline, drawn as a line,
-  with its own `human_source` link) and `better: "lower"` (when a lower value is better, such as an error rate).
+  with its own `human_source` link), `better: "lower"` (when a lower value is better, such as an error rate) and
+  `style: "dots"` (a scatter of separate things, such as models: no line joins the points, and only points marked
+  `highlight` are named on the chart).
 
 ### A point (`series` and `bars`)
 
@@ -60,6 +62,7 @@ One file per chart, in `charts/`. The page shows them in the order of their `ord
 | `label` | no | what the point is, e.g. a model's name |
 | `estimate` | no | `true` when the source estimates it rather than reports it |
 | `note` | no | anything a reader needs, in one sentence |
+| `highlight` | no | `true` to name the point on a scatter (`style: "dots"`) |
 
 ### An event (`events`)
 
@@ -74,8 +77,8 @@ One file per chart, in `charts/`. The page shows them in the order of their `ord
 4. Keep points in date order within a series.
 5. One commit per day's update is fine: "2026-12-08: METR horizon for X, cost point for Y".
 
-The starter points in this repo were written from memory to show the format. Each one must be checked against its
-source before the page launches.
+Each chart lists where its data comes from in `sources`. The big series (task length, training compute, computing
+power per dollar, world GDP) are taken whole from published datasets; the rest were checked by hand against each source.
 
 ## Check before pushing
 

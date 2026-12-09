@@ -2,21 +2,4083 @@
   "id": "training-compute",
   "order": 4,
   "title": "Training compute of notable models",
-  "about": "The total computation used to train each notable AI model, in floating-point operations. Since about 2010 it has doubled roughly every six months.",
+  "about": "The total computation used to train each notable AI model since 1950, in floating-point operations. It grew with Moore's law until about 2010, then took off, doubling roughly every six months.",
   "kind": "series",
   "unit": "FLOP",
   "scale": "log",
   "headline": "doubling",
   "sources": [
-    { "name": "Epoch AI, Notable AI Models", "url": "https://epoch.ai/data/notable-ai-models" }
+    {
+      "name": "Epoch AI, Notable AI Models",
+      "url": "https://epoch.ai/data/notable-ai-models"
+    }
   ],
   "series": [
     {
       "name": "Notable models",
+      "style": "dots",
       "points": [
-        { "date": "2012-09-30", "value": 4.7e17, "label": "AlexNet", "source": "https://epoch.ai/data/notable-ai-models", "estimate": true },
-        { "date": "2020-05-28", "value": 3.14e23, "label": "GPT-3 175B", "source": "https://arxiv.org/abs/2005.14165" },
-        { "date": "2023-03-14", "value": 2.1e25, "label": "GPT-4", "source": "https://epoch.ai/data/notable-ai-models", "estimate": true }
+        {
+          "date": "1950-07-02",
+          "value": 40,
+          "label": "Theseus",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false,
+          "highlight": true
+        },
+        {
+          "date": "1957-01-01",
+          "value": 694900,
+          "label": "Perceptron Mark I",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely",
+          "highlight": true
+        },
+        {
+          "date": "1959-02-01",
+          "value": 600000000,
+          "label": "Pandemonium (morse)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1959-07-01",
+          "value": 428400000,
+          "label": "Samuel Neural Checkers",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1960-03-30",
+          "value": 720000000,
+          "label": "Perceptron (1960)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1960-06-30",
+          "value": 6600,
+          "label": "ADALINE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1962-06-01",
+          "value": 1559000,
+          "label": "Linear Decision Functions",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1963-01-01",
+          "value": 22500000,
+          "label": "Print Recognition Logic",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1965-10-01",
+          "value": 1080000,
+          "label": "Heuristic Reinforcement Learning",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1966-11-01",
+          "value": 105900000,
+          "label": "LTE speaker verification system",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1975-09-01",
+          "value": 5184000,
+          "label": "Cognitron",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1980-04-01",
+          "value": 273700000,
+          "label": "Neocognitron",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1983-09-01",
+          "value": 324000000,
+          "label": "ASE+ACE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1986-08-15",
+          "value": 388800000,
+          "label": "Distributed representation NN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1986-10-01",
+          "value": 673900000,
+          "label": "MLP with back-propagation",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1987-06-06",
+          "value": 28330000000,
+          "label": "NetTalk (transcription)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1987-06-06",
+          "value": 27660000000,
+          "label": "NetTalk (dictionary)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1987-06-15",
+          "value": 18030000000,
+          "label": "Translation-invariant MLP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1988-08-01",
+          "value": 296400000,
+          "label": "MLN-ASR",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1989-06-18",
+          "value": 27000000000,
+          "label": "Invariant image recognition",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1989-11-27",
+          "value": 7486000000,
+          "label": "Speaker-independent vowel classification",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1989-11-27",
+          "value": 181400000000,
+          "label": "Handwritten digit recognition network",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1989-12-01",
+          "value": 1496000000000,
+          "label": "Zip CNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1990-06-01",
+          "value": 35810000000,
+          "label": "NETtalk reimplementation",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1990-06-17",
+          "value": 3059000000,
+          "label": "Bankruptcy-NN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1990-10-01",
+          "value": 78780000000,
+          "label": "SexNet compression",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1991-12-02",
+          "value": 75470000000,
+          "label": "Weight Decay",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1992-05-01",
+          "value": 18230000000000,
+          "label": "TD-Gammon",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1992-10-16",
+          "value": 53460000,
+          "label": "Cancer drug mechanism prediction",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1993-08-01",
+          "value": 12870000000000,
+          "label": "Siamese-TDNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1993-11-29",
+          "value": 17530000000,
+          "label": "ANN Eye Tracker",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1994-01-07",
+          "value": 4531000000,
+          "label": "Ceramic-MLP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1994-12-02",
+          "value": 18620000000000,
+          "label": "Predictive Coding NN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1994-12-02",
+          "value": 858700000000,
+          "label": "NeuroChess",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1994-12-02",
+          "value": 453600000000,
+          "label": "Mixture of linear models",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1994-12-02",
+          "value": 80830000,
+          "label": "JPMAX",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "1995-11-27",
+          "value": 195500000000,
+          "label": "LISSOM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1996-06-03",
+          "value": 881700000000,
+          "label": "MUSIC perceptron",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1996-06-18",
+          "value": 25860000000,
+          "label": "System 11",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1997-01-31",
+          "value": 31430000000,
+          "label": "SOM-CNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1997-11-15",
+          "value": 31510000000000,
+          "label": "LSTM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1998-11-01",
+          "value": 2811000000000,
+          "label": "LeNet-5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "1999-06-02",
+          "value": 3864000000000,
+          "label": "RECONTRA-uncategorized",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "1999-06-02",
+          "value": 8014000000000,
+          "label": "RECONTRA-categorized",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2000-11-28",
+          "value": 51810000000000,
+          "label": "PoE MNIST",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2000-11-28",
+          "value": 6339000000000000,
+          "label": "Neural LM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2001-12-08",
+          "value": 63000000000000,
+          "label": "Decision tree (classification)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2003-03-15",
+          "value": 132100000000000,
+          "label": "NPLM (Brown)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2003-03-15",
+          "value": 1667000000000000,
+          "label": "NPLM (AP News)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2004-06-27",
+          "value": 974200000000,
+          "label": "Invariant CNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2004-12-01",
+          "value": 2782000000000000,
+          "label": "LMICA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2005-01-06",
+          "value": 115800000000000,
+          "label": "Hierarchical LM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2005-08-07",
+          "value": 3482000000000,
+          "label": "RankNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2006-06-17",
+          "value": 745200000000000,
+          "label": "SVM-CNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2007-06-22",
+          "value": 1449000000000000000,
+          "label": "SB-LM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2007-06-22",
+          "value": 773000000000000000,
+          "label": "KN-LM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2008-12-09",
+          "value": 1615000000,
+          "label": "GNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2009-06-15",
+          "value": 1000000000000000,
+          "label": "GPU DBNs",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2009-09-01",
+          "value": 20750000000000,
+          "label": "Two Stage Feature Extraction (MNIST)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2009-11-22",
+          "value": 2452000000000000,
+          "label": "LCNP NORB",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2009-11-22",
+          "value": 4182000000000000,
+          "label": "LCNP MNIST",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2009-11-22",
+          "value": 3295000000000000,
+          "label": "LCNP LabelMe",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2010-05-13",
+          "value": 350000000000000,
+          "label": "Feedforward NN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2010-06-13",
+          "value": 1080000000000000,
+          "label": "iCCCP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2010-09-15",
+          "value": 1456000000000000,
+          "label": "Pooling CNN (NORB)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2010-09-15",
+          "value": 1221000000000000,
+          "label": "Pooling CNN (Caltech 101)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2010-09-26",
+          "value": 53960000000000000,
+          "label": "RNN LM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2011-04-29",
+          "value": 36730000000000000,
+          "label": "Deep Autoencoders",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2011-07-16",
+          "value": 25800000000000000,
+          "label": "High Performance CNN (NORB)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2011-09-18",
+          "value": 26000000000000000,
+          "label": "CNN Committee (NIST)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2011-09-18",
+          "value": 52000000000000000,
+          "label": "CNN Committee (MNIST)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2011-10-03",
+          "value": 992000000000000,
+          "label": "CNN committee (traffic sign)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2012-06-03",
+          "value": 6039000000000000,
+          "label": "Dropout (MNIST)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2012-06-03",
+          "value": 273200000000000000,
+          "label": "Dropout (ImageNet)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2012-06-03",
+          "value": 4269000000000000,
+          "label": "Dropout (CIFAR)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2012-07-12",
+          "value": 600000000000000000,
+          "label": "Unsupervised High-level Feature Learner",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2012-09-09",
+          "value": 16600000000000000,
+          "label": "LSTM LM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2012-09-30",
+          "value": 470000000000000000,
+          "label": "AlexNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false,
+          "highlight": true
+        },
+        {
+          "date": "2012-12-03",
+          "value": 478000000000000000,
+          "label": "DNN EM segmentation",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2012-12-03",
+          "value": 311400000000000000,
+          "label": "DistBelief Speech",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2013-01-16",
+          "value": 2613000000000000000,
+          "label": "DistBelief NNLM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2013-05-26",
+          "value": 127700000000000000,
+          "label": "ReLU-Speech",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2013-08-01",
+          "value": 237700000000000000,
+          "label": "Hierarchical Scene Labeling (Stanford Background)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2013-10-01",
+          "value": 14220000000000000,
+          "label": "RNTN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2013-10-01",
+          "value": 9331000000000000,
+          "label": "RCTM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2013-10-16",
+          "value": 38880000000000000,
+          "label": "Word2Vec (large)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2013-11-12",
+          "value": 532000000000000000,
+          "label": "Visualizing CNNs",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2013-12-05",
+          "value": 1341000000000000000,
+          "label": "TransE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2013-12-19",
+          "value": 2847000000000000,
+          "label": "DQN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2013-12-20",
+          "value": 475200000000000,
+          "label": "Image generation",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2014-06-10",
+          "value": 518400000000000000,
+          "label": "GANs",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2014-06-18",
+          "value": 3411000000000000000,
+          "label": "SPPNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2014-07-01",
+          "value": 69000000000000000,
+          "label": "SmooCT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2014-07-15",
+          "value": 76380000000000,
+          "label": "ACF-WIDER",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2014-09-01",
+          "value": 1555000000000000000,
+          "label": "RNNsearch-50*",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2014-09-04",
+          "value": 11000000000000000000,
+          "label": "VGG19",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2014-09-04",
+          "value": 12290000000000000000,
+          "label": "VGG16",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2014-09-10",
+          "value": 56000000000000000000,
+          "label": "Seq2Seq LSTM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2014-09-14",
+          "value": 44000000000000000,
+          "label": "SPN-4+KN5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2014-09-17",
+          "value": 1510000000000000000,
+          "label": "GoogLeNet / InceptionV1",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2014-11-29",
+          "value": 10850000000000000,
+          "label": "TA-CNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2014-12-03",
+          "value": 297600000000000000000,
+          "label": "SNM-skip",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2014-12-18",
+          "value": 100000000000000000,
+          "label": "Fractional Max-Pooling",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2014-12-22",
+          "value": 625000000000000,
+          "label": "ADAM (CIFAR-10)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2015-02-06",
+          "value": 23970000000000000000,
+          "label": "MSRA (C, PReLU)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2015-03-17",
+          "value": 34150000000000000,
+          "label": "genCNN + dyn eval",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2015-04-06",
+          "value": 194100000000000000,
+          "label": "TC-DNN-BLSTM-DNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2015-05-18",
+          "value": 50830000000000000,
+          "label": "U-Net",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2015-08-07",
+          "value": 481000000000000000,
+          "label": "DCNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2015-10-01",
+          "value": 380000000000000000000,
+          "label": "AlphaGo Fan",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2015-10-28",
+          "value": 12310000000000000000,
+          "label": "SAF R-CNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2015-12-02",
+          "value": 100000000000000000000,
+          "label": "Inception v3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2015-12-10",
+          "value": 10410000000000000000,
+          "label": "ResNet-152 (ImageNet)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2015-12-10",
+          "value": 7004000000000000000,
+          "label": "ResNet-101 (ImageNet)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2015-12-16",
+          "value": 5886000000000000,
+          "label": "Variational (untied weights, MC) LSTM (Large)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-01-27",
+          "value": 1.9e+21,
+          "label": "AlphaGo Lee",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative",
+          "highlight": true
+        },
+        {
+          "date": "2016-03-04",
+          "value": 96940000000000000,
+          "label": "Named Entity Recognition model",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-06-21",
+          "value": 719400000000000000,
+          "label": "R-FCN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-09-17",
+          "value": 29740000000000000000,
+          "label": "ResNet-200",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2016-09-26",
+          "value": 7490000000000000,
+          "label": "Pointer Sentinel-LSTM (medium)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-09-26",
+          "value": 6.62e+21,
+          "label": "GNMT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2016-10-07",
+          "value": 436000000000000000000,
+          "label": "Xception",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-10-28",
+          "value": 18220000000000000,
+          "label": "SPIDER2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2016-11-04",
+          "value": 21300000000000000,
+          "label": "VD-LSTM+REAL Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-11-05",
+          "value": 2.2e+21,
+          "label": "NASv3 (CIFAR-10)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2016-11-05",
+          "value": 10500000000000000,
+          "label": "NAS with base 8 and shared embeddings",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-11-05",
+          "value": 3469000000000000000,
+          "label": "BIDAF",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-11-16",
+          "value": 12000000000000000000,
+          "label": "ResNeXt-101 (64×4d)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-11-17",
+          "value": 64000000000000000000,
+          "label": "PolyNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2016-12-13",
+          "value": 7077000000000000000,
+          "label": "HR-ResNet101",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2016-12-23",
+          "value": 130800000000000000,
+          "label": "EnhanceNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-01-06",
+          "value": 14460000000000000000,
+          "label": "DeepStack",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2017-01-23",
+          "value": 93940000000000000000,
+          "label": "MoE-Multi",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-06-12",
+          "value": 7425000000000000000,
+          "label": "Transformer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-07-07",
+          "value": 578100000000000000,
+          "label": "DeepLoc",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2017-07-10",
+          "value": 843000000000000000000,
+          "label": "JFT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-07-25",
+          "value": 56400000000000000000,
+          "label": "ConvS2S (ensemble of 8 models)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2017-08-07",
+          "value": 2065000000000000000,
+          "label": "RetinaNet-R101",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-08-07",
+          "value": 297000000000000000,
+          "label": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-08-11",
+          "value": 604600000000000000000,
+          "label": "OpenAI TI7 DOTA 1v1",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-08-14",
+          "value": 10600000000000000,
+          "label": "EI-REHN-1000D",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-08-19",
+          "value": 551000000000000000000,
+          "label": "Libratus",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2017-08-29",
+          "value": 456000000000000000,
+          "label": "GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-09-06",
+          "value": 2340000000000000,
+          "label": "PyramidNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2017-09-15",
+          "value": 3400000000000000,
+          "label": "ISS",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-09-26",
+          "value": 3180000000000000,
+          "label": "AWD-LSTM+WT+Cache+IOG (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-10-18",
+          "value": 649400000000000000000,
+          "label": "AlphaGo Zero",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2017-10-19",
+          "value": 341000000000000000000,
+          "label": "AlphaGo Master",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2017-10-31",
+          "value": 306000000000000000,
+          "label": "Fraternal dropout + AWD-LSTM 3-layer (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2017-11-10",
+          "value": 3360000000000000000,
+          "label": "AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2017-12-05",
+          "value": 106000000000000000000,
+          "label": "AlphaZero",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-02-01",
+          "value": 688700000000000000,
+          "label": "QRNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-02-01",
+          "value": 3300000000000000,
+          "label": "ELMo",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2018-02-05",
+          "value": 168000000000000000000,
+          "label": "IMPALA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-03-22",
+          "value": 591600000000000000,
+          "label": "4 layer QRNN (h=2500)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-04-08",
+          "value": 13420000000000000000,
+          "label": "YOLOv3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-05-02",
+          "value": 8.744e+21,
+          "label": "ResNeXt-101 32x48d",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-05-03",
+          "value": 127000000000000000,
+          "label": "Dropout-LSTM+Noise(Bernoulli) (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-05-22",
+          "value": 72960000000000000,
+          "label": "aLSTM(depth-2)+RecurrentPolicy (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-06-01",
+          "value": 17580000000000000000,
+          "label": "GPT-1",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-07-03",
+          "value": 34900000000000000000,
+          "label": "FTW (For The Win)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2018-07-10",
+          "value": 429000000000000000,
+          "label": "Big-Little Net (speech)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2018-07-10",
+          "value": 246000000000000000,
+          "label": "Big-Little Net",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-08-28",
+          "value": 478100000000000000000,
+          "label": "Big Transformer for Back-Translation",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-08-30",
+          "value": 666000000000000000,
+          "label": "(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-09-17",
+          "value": 11000000000000000000,
+          "label": "Transformer + Simple Recurrent Unit",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-09-24",
+          "value": 982800000000000,
+          "label": "LSTM+NeuralCache",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-09-28",
+          "value": 44700000000000000000,
+          "label": "Transformer (Adaptive Input Embeddings) WT103",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-10-11",
+          "value": 285000000000000000000,
+          "label": "BERT-Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-10-15",
+          "value": 2780000000000000000,
+          "label": "TrellisNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-11-05",
+          "value": 161700000000000000000,
+          "label": "Mesh-TensorFlow Transformer 4.9B (language)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-11-05",
+          "value": 68430000000000000000,
+          "label": "Mesh-TensorFlow Transformer 2.9B (translation)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-11-12",
+          "value": 51880000000000000,
+          "label": "Fine-tuned-AWD-LSTM-DOC (fin)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2018-11-15",
+          "value": 2007000000000000,
+          "label": "Multi-cell LSTM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2018-12-12",
+          "value": 39300000000000000,
+          "label": "StyleGAN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-01-09",
+          "value": 378300000000000000000,
+          "label": "Transformer-XL (257M)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-02-01",
+          "value": 4300000000000000000,
+          "label": "Hanabi 4 player",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-02-14",
+          "value": 1.92e+21,
+          "label": "GPT-2 (1.5B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-02-27",
+          "value": 23200000000000000000,
+          "label": "KataGo",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-03-26",
+          "value": 89270000000000000000,
+          "label": "SciBERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-04-04",
+          "value": 2560000000000000000,
+          "label": "Cross-lingual alignment",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-04-08",
+          "value": 730000000000000000,
+          "label": "WeNet (Penn Treebank)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-04-20",
+          "value": 154100000000000000000,
+          "label": "BERT-Large-CAS (PTB+WT2+WT103)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-04-25",
+          "value": 220800000000000000000,
+          "label": "MuseNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-05-14",
+          "value": 408000000000000000,
+          "label": "AWD-LSTM-DRILL + dynamic evaluation† (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-05-31",
+          "value": 4000000000000000000,
+          "label": "DLRM-2020",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-06-01",
+          "value": 6.19e+21,
+          "label": "XLNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-06-04",
+          "value": 378500000000000000000,
+          "label": "Transformer-XL Large + Phrase Induction",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-06-10",
+          "value": 315000000000000000,
+          "label": "AWD-LSTM + MoS + Partial Shuffled",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-07-01",
+          "value": 8.507e+21,
+          "label": "RoBERTa Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-07-11",
+          "value": 66000000000000000,
+          "label": "Pluribus",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-08-22",
+          "value": 38050000000000000000,
+          "label": "trRosetta",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-09-04",
+          "value": 637000000000000000,
+          "label": "UDSMProt",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-09-17",
+          "value": 9.1e+21,
+          "label": "Megatron-LM (8.3B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-09-17",
+          "value": 1.13e+21,
+          "label": "Megatron-LM (1.2B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-09-17",
+          "value": 2.2e+22,
+          "label": "Megatron-BERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-10-02",
+          "value": 12440000000000000000,
+          "label": "DistilBERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-10-02",
+          "value": 889300000000000000,
+          "label": "AlphaX-1",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-10-23",
+          "value": 3.3e+22,
+          "label": "T5-11B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-10-23",
+          "value": 9e+21,
+          "label": "T5-3B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-10-30",
+          "value": 1.077e+23,
+          "label": "AlphaStar",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-11-01",
+          "value": 30530000000000000000,
+          "label": "Base LM + kNN LM + Continuous Cache",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-11-05",
+          "value": 2.076e+22,
+          "label": "XLM-RoBERTa",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-11-10",
+          "value": 23500000000000000000,
+          "label": "Sandwich Transformer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-11-10",
+          "value": 830000000000000000000,
+          "label": "CamemBERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-11-11",
+          "value": 2.612e+22,
+          "label": "Noisy Student (L2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-11-19",
+          "value": 48000000000000000000,
+          "label": "MuZero",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-11-27",
+          "value": 1743000000000000000,
+          "label": "Transformer-XL DeFINE (141M)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2019-12-05",
+          "value": 193800000000000000,
+          "label": "MMLSTM (WT-2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-12-05",
+          "value": 58300000000000000,
+          "label": "MMLSTM (PTB)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2019-12-13",
+          "value": 1.3e+22,
+          "label": "OpenAI Five Rerun",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-12-13",
+          "value": 6.7e+22,
+          "label": "OpenAI Five",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2019-12-19",
+          "value": 780000000000000000000,
+          "label": "DD-PPO",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2020-01-15",
+          "value": 100000000000000000000,
+          "label": "AlphaFold",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2020-01-19",
+          "value": 8.16e+21,
+          "label": "ContextNet + Noisy Student",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-01-28",
+          "value": 1.12e+23,
+          "label": "Meena",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-02-08",
+          "value": 26990000000000000000,
+          "label": "TaLK Convolution",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2020-02-09",
+          "value": 2.39e+21,
+          "label": "ALBERT-xxlarge",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2020-02-13",
+          "value": 1.57e+22,
+          "label": "Turing-NLG",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2020-02-14",
+          "value": 33690000000000000000,
+          "label": "FFN SwiGLU",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-02-21",
+          "value": 7691000000000000000,
+          "label": "Feedback Transformer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2020-03-11",
+          "value": 26290000000000000000,
+          "label": "TransformerXL + spectrum control",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2020-03-17",
+          "value": 1580000000000000000,
+          "label": "Tensor-Transformer(1core)+PN (WT103)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-03-23",
+          "value": 3.1e+21,
+          "label": "ELECTRA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2020-03-24",
+          "value": 9511000000000000000,
+          "label": "MetNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2020-04-29",
+          "value": 623700000000000000000,
+          "label": "Once for All",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-05-02",
+          "value": 16500000000000000000,
+          "label": "UnifiedQA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-05-26",
+          "value": 400000000000000000000,
+          "label": "DETR",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-05-28",
+          "value": 3.14e+23,
+          "label": "GPT-3 175B (davinci)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false,
+          "highlight": true
+        },
+        {
+          "date": "2020-06-30",
+          "value": 4.765e+22,
+          "label": "GShard (dense)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-08-03",
+          "value": 3802000000000000000,
+          "label": "DeLighT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2020-08-06",
+          "value": 200000000000000000000,
+          "label": "ERNIE-GEN (large)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2020-09-01",
+          "value": 9720000000000000000,
+          "label": "ProBERTa",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-10-02",
+          "value": 1.814e+22,
+          "label": "LUKE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2020-10-20",
+          "value": 8.2e+22,
+          "label": "mT5-XXL",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-10-20",
+          "value": 7.6e+21,
+          "label": "Conformer + Wav2vec 2.0 + Noisy Student",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-10-21",
+          "value": 1.428e+21,
+          "label": "German ELECTRA Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-10-22",
+          "value": 3.871e+21,
+          "label": "wave2vec 2.0 LARGE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-10-22",
+          "value": 4.262e+21,
+          "label": "ViT-Huge/14",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-11-23",
+          "value": 1.66e+21,
+          "label": "KEPLER",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-11-30",
+          "value": 2.99e+21,
+          "label": "AlphaFold 2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2020-12-01",
+          "value": 260500000000000000000,
+          "label": "CPM-Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-12-15",
+          "value": 5.1e+21,
+          "label": "ESM1b",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-12-23",
+          "value": 2100000000000000000,
+          "label": "DensePhrases",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2020-12-25",
+          "value": 540000000000000000,
+          "label": "CT-MoS (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2020-12-31",
+          "value": 30300000000000000000,
+          "label": "ERNIE-Doc (247M)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-01-05",
+          "value": 4.7e+22,
+          "label": "DALL-E",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-01-05",
+          "value": 1.05e+22,
+          "label": "CLIP (ViT L/14@336px)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-01-11",
+          "value": 8.22e+22,
+          "label": "Switch",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-01-15",
+          "value": 78840000000000000000,
+          "label": "DeiT-B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-02-09",
+          "value": 5685000000000000000,
+          "label": "DLWP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-02-13",
+          "value": 5.49e+21,
+          "label": "MSA Transformer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-02-24",
+          "value": 21170000000000000000,
+          "label": "SRU++ Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-03-01",
+          "value": 4.79e+22,
+          "label": "Meta Pseudo Labels",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-03-05",
+          "value": 5.5e+21,
+          "label": "M6-T",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-03-05",
+          "value": 1.449e+22,
+          "label": "Generative BST",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-04-19",
+          "value": 3.6e+22,
+          "label": "PLUG",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-05-04",
+          "value": 1.87e+22,
+          "label": "ProtT5-XL-U50",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-05-04",
+          "value": 3.9e+22,
+          "label": "ProtBERT-BFD",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-05-11",
+          "value": 6.2e+21,
+          "label": "ADM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-05-20",
+          "value": 9470000000000000000,
+          "label": "MedBERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-05-26",
+          "value": 24060000000000000000,
+          "label": "Transformer local-attention (NesT-B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-05-26",
+          "value": 2.68e+22,
+          "label": "CogView",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-05-28",
+          "value": 8.1e+22,
+          "label": "ByT5-XXL",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-06-08",
+          "value": 5.85e+22,
+          "label": "ViT-G/14",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-09",
+          "value": 1.91e+21,
+          "label": "EMDR",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-09",
+          "value": 4.27e+22,
+          "label": "CoAtNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-10",
+          "value": 2.588e+22,
+          "label": "DeBERTa",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-11",
+          "value": 78400000000000000000,
+          "label": "Denoising Diffusion Probabilistic Models (LSUN Bedroom)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-11",
+          "value": 2.599e+22,
+          "label": "ALIGN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-21",
+          "value": 1.702e+21,
+          "label": "StyleGAN3-T",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-21",
+          "value": 2.428e+21,
+          "label": "StyleGAN3-R",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-23",
+          "value": 95600000000000000000,
+          "label": "EfficientNetV2-XL",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-06-24",
+          "value": 140000000000000000,
+          "label": "Fold2Seq",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2021-06-28",
+          "value": 85800000000000000000,
+          "label": "Adaptive Input Transformer + RD",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-07-05",
+          "value": 2.25e+22,
+          "label": "ERNIE 3.0",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-07-07",
+          "value": 7.344e+22,
+          "label": "Codex",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-07-27",
+          "value": 5.54e+21,
+          "label": "HuBERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2021-07-27",
+          "value": 2.412e+22,
+          "label": "GOAT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2021-07-29",
+          "value": 1.8e+22,
+          "label": "SEER",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-08-06",
+          "value": 634300000000000000000,
+          "label": "YOLOX-X",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-08-11",
+          "value": 801600000000000000000,
+          "label": "Zidong Taichu",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-08-11",
+          "value": 3.7e+23,
+          "label": "Jurassic-1-Jumbo",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-08-15",
+          "value": 107000000000000000000,
+          "label": "DNABERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-08-17",
+          "value": 3.366e+22,
+          "label": "XLMR-XXL",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-09-03",
+          "value": 2.047e+24,
+          "label": "FLAN 137B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-09-06",
+          "value": 2775000000000000000,
+          "label": "PermuteFormer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2021-09-10",
+          "value": 2e+23,
+          "label": "HyperCLOVA 204B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2021-09-20",
+          "value": 9.9e+21,
+          "label": "PLATO-XL",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-09-28",
+          "value": 2.898e+22,
+          "label": "Turing ULRv5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-10-04",
+          "value": 4.35e+21,
+          "label": "AlphaFold-Multimer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-10-11",
+          "value": 8.586e+23,
+          "label": "Megatron-Turing NLG 530B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-10-12",
+          "value": 3.538e+23,
+          "label": "Yuan 1.0",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-10-17",
+          "value": 52590000000000000000,
+          "label": "base LM+GNN+kNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-10-31",
+          "value": 78330000000000000000,
+          "label": "S4",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-11-01",
+          "value": 10500000000000000000,
+          "label": "Projected GAN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-11-01",
+          "value": 1.56e+21,
+          "label": "CodeT5-base",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-11-11",
+          "value": 460000000000000000000,
+          "label": "Masked Autoencoders ViT-H",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2021-11-18",
+          "value": 1.1e+21,
+          "label": "Swin Transformer V2 (SwinV2-G)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-11-19",
+          "value": 4.12e+22,
+          "label": "BASIC-L",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-11-22",
+          "value": 4.831e+22,
+          "label": "Florence",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-11-24",
+          "value": 7.246e+21,
+          "label": "NÜWA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-12-06",
+          "value": 3.668e+22,
+          "label": "Student of Games",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2021-12-08",
+          "value": 6.31e+23,
+          "label": "Gopher (280B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-12-13",
+          "value": 3.636e+23,
+          "label": "GLaM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-12-16",
+          "value": 157000000000000000000,
+          "label": "Contriever",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2021-12-20",
+          "value": 2.25e+22,
+          "label": "XGLM-7.5B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2021-12-23",
+          "value": 1.042e+24,
+          "label": "ERNIE 3.0 Titan",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-01-07",
+          "value": 23440000000000000000,
+          "label": "Detic",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2022-01-27",
+          "value": 3.192e+23,
+          "label": "InstructGPT 175B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-02-02",
+          "value": 2.38e+23,
+          "label": "AlphaCode",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-02-07",
+          "value": 1.68e+22,
+          "label": "RETRO-7B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-02-09",
+          "value": 9.316e+22,
+          "label": "GPT-NeoX-20B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-02-10",
+          "value": 65000000000000000000,
+          "label": "ProteinBERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-02-10",
+          "value": 3.55e+23,
+          "label": "LaMDA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-02-17",
+          "value": 2.9e+23,
+          "label": "ST-MoE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-02-22",
+          "value": 345000000000000000000,
+          "label": "FourCastNet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-02-26",
+          "value": 1.1e+21,
+          "label": "PolyCoder",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-03-02",
+          "value": 1.79e+22,
+          "label": "Statement Curriculum Learning",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-03-10",
+          "value": 3.4e+21,
+          "label": "ViT-G (model soup)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-03-15",
+          "value": 2.578e+24,
+          "label": "GPT-3.5 (davinci-002)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2022-03-21",
+          "value": 26500000000000000000,
+          "label": "Segatron-XL large, M=384 + HCP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-03-24",
+          "value": 6.417e+21,
+          "label": "Make-A-Scene",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-03-29",
+          "value": 5.76e+23,
+          "label": "Chinchilla",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-04-04",
+          "value": 2.527e+24,
+          "label": "PaLM (540B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-04-06",
+          "value": 3.37e+23,
+          "label": "DALL·E 2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2022-04-07",
+          "value": 140000000000000000000,
+          "label": "BERT-RBP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-04-13",
+          "value": 5e+22,
+          "label": "Stable Diffusion (LDM-KL-8-G)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-04-14",
+          "value": 532200000000000000000,
+          "label": "Sparse all-MLP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-04-29",
+          "value": 2.19e+23,
+          "label": "Flamingo",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-05-02",
+          "value": 4.3e+23,
+          "label": "OPT-175B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-05-10",
+          "value": 1.2e+23,
+          "label": "UL2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-05-12",
+          "value": 4.02e+21,
+          "label": "Gato",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-05-23",
+          "value": 1.46e+22,
+          "label": "Imagen",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-05-27",
+          "value": 7.24e+21,
+          "label": "Tranception",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-05-27",
+          "value": 892800000000000000000,
+          "label": "GPT-2 Medium (FlashAttention)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-06-06",
+          "value": 3318000000000000000,
+          "label": "DITTO",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-06-14",
+          "value": 7.3e+22,
+          "label": "CoCa",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-06-22",
+          "value": 5.096e+23,
+          "label": "Parti",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-06-27",
+          "value": 1.35e+22,
+          "label": "ProGen2-xlarge",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-06-29",
+          "value": 2.742e+24,
+          "label": "Minerva (540B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-07-05",
+          "value": 2.72e+21,
+          "label": "CodeT5-large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-07-06",
+          "value": 1.751e+22,
+          "label": "NLLB",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-07-11",
+          "value": 3.657e+23,
+          "label": "BLOOM-176B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-07-21",
+          "value": 7.35e+22,
+          "label": "ESM2-15B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-07-22",
+          "value": 1.035e+22,
+          "label": "OmegaPLM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-08-02",
+          "value": 2.044e+23,
+          "label": "AlexaTM 20B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-08-04",
+          "value": 3.549e+23,
+          "label": "GLM-130B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-08-10",
+          "value": 4.3e+23,
+          "label": "BlenderBot 3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-08-22",
+          "value": 70000000000000000000,
+          "label": "BEIT-3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-09-14",
+          "value": 1.69e+23,
+          "label": "PaLI",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-09-21",
+          "value": 4.207e+21,
+          "label": "Whisper",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-10-04",
+          "value": 72000000000000000000,
+          "label": "DiffDock",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-10-05",
+          "value": 714100000000000000000,
+          "label": "AlphaTensor",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-10-11",
+          "value": 1.42e+21,
+          "label": "GenSLM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-10-20",
+          "value": 2.53e+24,
+          "label": "U-PaLM (540B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-10-20",
+          "value": 2.54e+24,
+          "label": "Flan-PaLM 540B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-11-02",
+          "value": 54600000000000000000,
+          "label": "eDiff-I",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-11-03",
+          "value": 140000000000000000,
+          "label": "Mogrifier RLSTM (WT2)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-11-10",
+          "value": 2.408e+21,
+          "label": "InternImage",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-11-14",
+          "value": 1.501e+22,
+          "label": "EVA-01",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-11-16",
+          "value": 3.24e+23,
+          "label": "Galactica",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-11-18",
+          "value": 130000000000000000000,
+          "label": "Fusion in Encoder",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-11-20",
+          "value": 510000000000000000000,
+          "label": "AR-LDM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-11-28",
+          "value": 215700000000000000000,
+          "label": "Discriminator Guidance",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-12-04",
+          "value": 7.76e+22,
+          "label": "Vega v2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2022-12-19",
+          "value": 29000000000000000000,
+          "label": "CaLM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2022-12-28",
+          "value": 6.48e+21,
+          "label": "Hybrid H3-2.7B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-01-05",
+          "value": 10100000000000000000,
+          "label": "VALL-E",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-01-10",
+          "value": 220300000000000000000,
+          "label": "DreamerV3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-01-15",
+          "value": 8.08e+21,
+          "label": "Nucleotide Transformer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-01-16",
+          "value": 6.5e+21,
+          "label": "Ankh_large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-01-27",
+          "value": 350000000000000000000,
+          "label": "DDPM-IP (CelebA)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-01-30",
+          "value": 1.2e+21,
+          "label": "BLIP-2 (Q-Former)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-02-10",
+          "value": 1.932e+23,
+          "label": "ViT-22B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-02-24",
+          "value": 5.5e+23,
+          "label": "LLaMA-65B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-03-02",
+          "value": 600000000000000000000,
+          "label": "DiT-XL/2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-03-05",
+          "value": 9.5e+21,
+          "label": "AudioGen",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-03-15",
+          "value": 2.1e+25,
+          "label": "GPT-4 (Mar 2023)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely",
+          "highlight": true
+        },
+        {
+          "date": "2023-03-15",
+          "value": 2.4e+23,
+          "label": "Falcon-40B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-03-20",
+          "value": 4.67e+23,
+          "label": "PanGu-Σ",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-03-27",
+          "value": 4.947e+21,
+          "label": "SigLIP 400M",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-03-29",
+          "value": 9.7e+21,
+          "label": "VideoMAE V2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-03-30",
+          "value": 2.36e+23,
+          "label": "BloombergGPT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-04-05",
+          "value": 7.8e+21,
+          "label": "Segment Anything Model",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-04-09",
+          "value": 3e+21,
+          "label": "Incoder-6.7B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-04-14",
+          "value": 7.419e+21,
+          "label": "DINOv2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-04-17",
+          "value": 7.805e+22,
+          "label": "LLaVA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-05-09",
+          "value": 8.46e+22,
+          "label": "StarCoder",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-05-10",
+          "value": 7.34e+24,
+          "label": "PaLM 2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-05-11",
+          "value": 194000000000000000000,
+          "label": "InstructBLIP",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-05-18",
+          "value": 180000000000000000000,
+          "label": "ONE-PEACE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-05-29",
+          "value": 5.6e+23,
+          "label": "PaLI-X",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-06-13",
+          "value": 2.1e+25,
+          "label": "GPT-4 (Jun 2023)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-06-27",
+          "value": 1.811e+21,
+          "label": "HyenaDNA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-07-05",
+          "value": 3.98e+22,
+          "label": "Pangu-Weather",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-07-06",
+          "value": 6.2e+23,
+          "label": "xTrimoPGLM -100B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-07-06",
+          "value": 9.984e+23,
+          "label": "InternLM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-07-11",
+          "value": 3.866e+24,
+          "label": "Claude 2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-07-18",
+          "value": 8.1e+23,
+          "label": "Llama 2-70B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-07-18",
+          "value": 8.4e+22,
+          "label": "Llama 2-7B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-07-26",
+          "value": 3900000000000000000,
+          "label": "AudioLM",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-08-05",
+          "value": 7.56e+21,
+          "label": "GGNN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-08-28",
+          "value": 49000000000000000,
+          "label": "PeptideBERT",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-08-29",
+          "value": 4.895e+22,
+          "label": "Jais",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-08-30",
+          "value": 53370000000000000,
+          "label": "Swift",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-09-06",
+          "value": 3.76e+24,
+          "label": "Falcon-180B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-09-28",
+          "value": 4.8e+24,
+          "label": "Amazon Titan",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-10-07",
+          "value": 1.6e+23,
+          "label": "FinGPT-13B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-10-09",
+          "value": 214000000000000000000,
+          "label": "RoseTTAFold All-Atom (RFAA)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-10-26",
+          "value": 7920000000000000000,
+          "label": "CODEFUSION (Python)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-10-27",
+          "value": 5.04e+22,
+          "label": "ChatGLM3-6B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-10-30",
+          "value": 2.5e+23,
+          "label": "Skywork-13B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-02",
+          "value": 6.1e+23,
+          "label": "Yi-34B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-04",
+          "value": 2.9e+24,
+          "label": "Grok-1",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-11-05",
+          "value": 7.807e+22,
+          "label": "LLaVA 1.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-06",
+          "value": 6.331e+22,
+          "label": "CogVLM-17B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-08",
+          "value": 2163000000000000000,
+          "label": "RoFormer",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-08",
+          "value": 26000000000000000000,
+          "label": "MultiBand Diffusion",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-13",
+          "value": 4.56e+22,
+          "label": "Volcano 13B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-11-13",
+          "value": 3.04e+22,
+          "label": "SPHINX (Llama 2 13B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-11-14",
+          "value": 2.1e+22,
+          "label": "GraphCast",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-11-15",
+          "value": 1.8e+23,
+          "label": "Nemotron-3-8B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-22",
+          "value": 1.001e+25,
+          "label": "Inflection-2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-11-30",
+          "value": 1.3e+24,
+          "label": "Qwen-72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-12-06",
+          "value": 5e+25,
+          "label": "Gemini 1.0 Ultra",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-12-07",
+          "value": 1.6e+23,
+          "label": "Llama Guard",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-12-11",
+          "value": 7.74e+23,
+          "label": "Mixtral 8x7B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-12-12",
+          "value": 2.3e+21,
+          "label": "VILA-13B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-12-14",
+          "value": 3.87e+23,
+          "label": "FunSearch",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2023-12-14",
+          "value": 6.707e+22,
+          "label": "CogAgent",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2023-12-21",
+          "value": 2.556e+23,
+          "label": "nekomata-14b",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2023-12-23",
+          "value": 3.491e+22,
+          "label": "GQA-8-XXL",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-02-04",
+          "value": 1.3e+24,
+          "label": "Qwen1.5-72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-02-22",
+          "value": 5e+22,
+          "label": "Stable Diffusion 3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-02-23",
+          "value": 3.9e+24,
+          "label": "MegaScale (Production)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2024-03-04",
+          "value": 1.05e+25,
+          "label": "Aramco Metabrain AI",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-03-07",
+          "value": 8e+24,
+          "label": "Inflection-2.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-03-14",
+          "value": 4.86e+23,
+          "label": "MM1-30B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-03-27",
+          "value": 2.6e+24,
+          "label": "DBRX",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-04-15",
+          "value": 8.4e+24,
+          "label": "Reka Core",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2024-04-18",
+          "value": 7.861e+24,
+          "label": "Llama 3-70B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 817000000000000000000,
+          "label": "GenCast",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-05-03",
+          "value": 2.3e+21,
+          "label": "VILA1.5-13B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-05-08",
+          "value": 4.141e+22,
+          "label": "AlphaFold 3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-05-13",
+          "value": 1.8e+24,
+          "label": "Yi-Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2024-05-20",
+          "value": 585000000000000000000,
+          "label": "Octo-Base",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-05-21",
+          "value": 1.062e+24,
+          "label": "ALLaM adapted 70B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-06-07",
+          "value": 3.02e+24,
+          "label": "Qwen2-72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-06-13",
+          "value": 1.1e+23,
+          "label": "OpenVLA",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-06-14",
+          "value": 1.8e+25,
+          "label": "Nemotron-4 340B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-06-17",
+          "value": 1.285e+24,
+          "label": "DeepSeek-Coder-V2 236B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-06-20",
+          "value": 2.7e+25,
+          "label": "Claude 3.5 Sonnet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2024-06-25",
+          "value": 1.07e+24,
+          "label": "ESM3 (98B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-07-23",
+          "value": 3.8e+25,
+          "label": "Llama 3.1-405B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-07-29",
+          "value": 4.3e+24,
+          "label": "AFM-server",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-07-29",
+          "value": 4.513e+23,
+          "label": "AFM-on-device",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-08-06",
+          "value": 3.037e+24,
+          "label": "LLaVA-OV-72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-08-13",
+          "value": 2.96e+25,
+          "label": "Grok-2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-09-06",
+          "value": 1.789e+24,
+          "label": "DeepSeek-V2.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-09-17",
+          "value": 3.51e+24,
+          "label": "Qwen2.5-32B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-09-19",
+          "value": 7.8e+24,
+          "label": "Qwen2.5-72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-09-19",
+          "value": 7.852e+24,
+          "label": "Qwen2.5 Instruct (72B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-09-20",
+          "value": 6.9e+24,
+          "label": "Telechat2-115B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-09-24",
+          "value": 5.79e+23,
+          "label": "Llama 3.2 11B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-10-04",
+          "value": 1.65e+24,
+          "label": "Movie Gen Video",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-10-10",
+          "value": 4.06e+22,
+          "label": "RDT-1B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-10-12",
+          "value": 7.929e+24,
+          "label": "Llama-3.1-Nemotron-70B-Instruct",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-10-15",
+          "value": 7.761e+21,
+          "label": "CHAI-1",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-10-16",
+          "value": 1.5e+24,
+          "label": "Yi-Lightning",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-10-22",
+          "value": 3.04e+24,
+          "label": "NVLM-X 72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 3.02e+24,
+          "label": "NVLM-H 72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 3.02e+24,
+          "label": "NVLM-D 72B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-10-28",
+          "value": 2.505e+25,
+          "label": "Doubao-pro",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2024-11-06",
+          "value": 3.492e+24,
+          "label": "Hunyuan-Large",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-12-03",
+          "value": 6e+24,
+          "label": "Amazon Nova Pro",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2024-12-06",
+          "value": 6.865e+24,
+          "label": "Llama 3.3 70B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-12-09",
+          "value": 1.25e+24,
+          "label": "EXAONE 3.5 32B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2024-12-24",
+          "value": 3.3e+24,
+          "label": "DeepSeek-V3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-01-02",
+          "value": 401900000000000000000,
+          "label": "Eurus-2-7B-PRIME",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2025-01-20",
+          "value": 4.716e+22,
+          "label": "Eagle 2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-01-20",
+          "value": 3.3e+24,
+          "label": "DeepSeek-R1",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-02-17",
+          "value": 3.5e+26,
+          "label": "Grok 3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely",
+          "highlight": true
+        },
+        {
+          "date": "2025-02-24",
+          "value": 3.35e+25,
+          "label": "Claude 3.7 Sonnet",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-02-27",
+          "value": 3.8e+26,
+          "label": "GPT-4.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely",
+          "highlight": true
+        },
+        {
+          "date": "2025-03-06",
+          "value": 3.51e+24,
+          "label": "QwQ-32B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2025-03-11",
+          "value": 5.4e+24,
+          "label": "Hunyuan-TurboS",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-03-16",
+          "value": 1.26e+24,
+          "label": "EXAONE Deep 32B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-03-24",
+          "value": 3.3e+24,
+          "label": "DeepSeek-V3 (Mar 2025)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-04-05",
+          "value": 4.08e+24,
+          "label": "Llama 4 Scout",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-04-05",
+          "value": 2.244e+24,
+          "label": "Llama 4 Maverick",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-04-05",
+          "value": 5.184e+25,
+          "label": "Llama 4 Behemoth (preview)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-04-10",
+          "value": 1.069e+25,
+          "label": "Pangu Ultra",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-04-29",
+          "value": 4.752e+24,
+          "label": "Qwen3-235B-A22B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-05-11",
+          "value": 1.389e+24,
+          "label": "Seed1.5-VL",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-05-28",
+          "value": 3.3e+24,
+          "label": "DeepSeek-R1 (May 2025)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-06-12",
+          "value": 9.619e+21,
+          "label": "FGN",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-07-09",
+          "value": 5e+26,
+          "label": "Grok 4",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2025-07-11",
+          "value": 2.976e+24,
+          "label": "Kimi K2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-07-15",
+          "value": 2.69e+24,
+          "label": "EXAONE 4.0 (32B)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-07-22",
+          "value": 1.575e+24,
+          "label": "Qwen3-Coder-480B-A35B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-07-25",
+          "value": 4.752e+24,
+          "label": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-07-25",
+          "value": 4.752e+24,
+          "label": "Qwen3-235B-A22B (Jul 2025)",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-07-28",
+          "value": 4.42e+24,
+          "label": "GLM-4.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-08-05",
+          "value": 4.94e+24,
+          "label": "gpt-oss-120b",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-08-05",
+          "value": 5.49e+23,
+          "label": "gpt-oss-20b",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-08-07",
+          "value": 6.6e+25,
+          "label": "GPT-5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2025-09-01",
+          "value": 3.726e+24,
+          "label": "LongCat-Flash",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-09-05",
+          "value": 1.512e+25,
+          "label": "Qwen3-Max",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2025-09-16",
+          "value": 6.537e+23,
+          "label": "AgentFounder-30B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-09-22",
+          "value": 3.6e+22,
+          "label": "Qwen3-Omni-30B-A3B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-09-23",
+          "value": 5.038e+24,
+          "label": "Qwen3-VL-235B-A22B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-09-30",
+          "value": 4.42e+24,
+          "label": "GLM-4.6",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-10-10",
+          "value": 6e+24,
+          "label": "Ling-1T",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-11-06",
+          "value": 4.2e+24,
+          "label": "Kimi K2 Thinking",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-11-20",
+          "value": 1.1e+24,
+          "label": "Olmo 3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-12-15",
+          "value": 4.8e+23,
+          "label": "Nemotron 3-Nano-30B-A3B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-12-22",
+          "value": 4.42e+24,
+          "label": "GLM-4.7",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2025-12-31",
+          "value": 1.4e+24,
+          "label": "Solar Open 100B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2025-12-31",
+          "value": 1.52e+24,
+          "label": "K-EXAONE",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-02-02",
+          "value": 5.8e+24,
+          "label": "Kimi K2.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-02-12",
+          "value": 6.84e+24,
+          "label": "GLM-5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-03-19",
+          "value": 2.32e+25,
+          "label": "Composer 2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-04-05",
+          "value": 1.1e+22,
+          "label": "MolmoAct 2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 3.85e+24,
+          "label": "EXAONE 4.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-04-22",
+          "value": 4.32e+24,
+          "label": "MiMo-V2.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 6.804e+24,
+          "label": "MiMo-V2.5-Pro",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 9.702e+24,
+          "label": "DeepSeek-V4-Pro",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 2.496e+24,
+          "label": "DeepSeek-V4-Flash",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-05-18",
+          "value": 3.87e+25,
+          "label": "Composer 2.5",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-06-04",
+          "value": 6.6e+24,
+          "label": "Nemotron 3 Ultra",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-06-28",
+          "value": 1.05e+24,
+          "label": "Solar Open2 250B",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-06-29",
+          "value": 1.008e+25,
+          "label": "LongCat-2.0",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-07-15",
+          "value": 1.1e+25,
+          "label": "Inkling",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-07-16",
+          "value": 2e+25,
+          "label": "Kimi K3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2026-07-29",
+          "value": 1.8e+24,
+          "label": "A.X K2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-07-31",
+          "value": 3.55e+24,
+          "label": "K-EXAONE 2.0",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-08-07",
+          "value": 1.1e+24,
+          "label": "Motif-3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-08-20",
+          "value": 3.24e+24,
+          "label": "GLM-5.3-Flash",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-09-03",
+          "value": 2.073e+23,
+          "label": "WeatherNext 3",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: speculative"
+        },
+        {
+          "date": "2026-09-03",
+          "value": 9.4e+26,
+          "label": "GPT-6 Astra",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely",
+          "highlight": true
+        },
+        {
+          "date": "2026-09-09",
+          "value": 4.32e+24,
+          "label": "DeepSeek V4.1 Flash",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-10-06",
+          "value": 1.24e+25,
+          "label": "Mistral Large 4",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-10-15",
+          "value": 2.4e+25,
+          "label": "MAI-Base-2",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-10-17",
+          "value": 4.32e+24,
+          "label": "DeepSeek V4.1 Flash 1017",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": false
+        },
+        {
+          "date": "2026-11-04",
+          "value": 4.837e+24,
+          "label": "Ripple-65B Preview",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        },
+        {
+          "date": "2026-11-05",
+          "value": 2.134e+23,
+          "label": "Inkling 2 Small",
+          "source": "https://epoch.ai/data/notable-ai-models",
+          "estimate": true,
+          "note": "Epoch's confidence: likely"
+        }
       ]
     }
   ]
