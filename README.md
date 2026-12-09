@@ -12,9 +12,9 @@ One file per chart, in `charts/`. The page shows them in the order of their `ord
 | --- | --- |
 | `task-horizon.json` | How long a task AI can do on its own |
 | `benchmarks.json` | Benchmarks reaching human level |
-| `firsts.json` | Firsts in math and science (a timeline) |
+| `firsts.json` | Firsts: machines matching the best people (a timeline) |
 | `training-compute.json` | Training compute of notable models |
-| `compute-per-dollar.json` | Computing power per $1,000, since 1900 |
+| `compute-per-dollar.json` | Computing power per $1,000, since 1945 |
 | `cost-of-intelligence.json` | The cost of a fixed level of intelligence |
 | `time-to-100m-users.json` | Time to 100 million users |
 | `world-gdp.json` | World output over 2,000 years |
