@@ -26,7 +26,7 @@
         {
           "date": "2020-05-28",
           "value": 0.172,
-          "label": "davinci 002 175b",
+          "label": "GPT-3 (davinci-002)",
           "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
           "estimate": true,
           "note": "Scored 19.1%; METR's estimate of the task length it finishes half the time"
@@ -34,7 +34,7 @@
         {
           "date": "2022-07-01",
           "value": 3.55,
-          "label": "minerva 62b",
+          "label": "Minerva 62B",
           "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
           "estimate": true,
           "note": "Scored 64.9%; METR's estimate of the task length it finishes half the time"
@@ -58,7 +58,7 @@
         {
           "date": "2025-01-31",
           "value": 364,
-          "label": "o3 mini high",
+          "label": "o3-mini (high)",
           "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/hendrycks_math.csv",
           "estimate": true,
           "note": "Scored 97.9%; METR's estimate of the task length it finishes half the time"
@@ -167,7 +167,7 @@
         {
           "date": "2023-07-11",
           "value": 0.505,
-          "label": "claude 2 0",
+          "label": "Claude 2",
           "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
           "estimate": true,
           "note": "Scored 2.5%; METR's estimate of the task length it finishes half the time"
@@ -175,7 +175,7 @@
         {
           "date": "2023-11-21",
           "value": 2.9,
-          "label": "claude 2 1",
+          "label": "Claude 2.1",
           "source": "https://github.com/METR/cross-domain-horizon/blob/main/data/horizons/mock_aime.csv",
           "estimate": true,
           "note": "Scored 1.9%; METR's estimate of the task length it finishes half the time"
