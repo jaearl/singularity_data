@@ -1,0 +1,51 @@
+{
+  "id": "physics",
+  "order": 10,
+  "title": "Physics: graduate questions",
+  "short": "Physics",
+  "about": "AI scores on the physics questions of GPQA Diamond, written by physicists to be hard even with web search. PhD physicists answering questions in their own field scored 57%. Few labs report physics separately, so the points are few.",
+  "kind": "series",
+  "unit": "percent",
+  "scale": "linear",
+  "headline": "none",
+  "sources": [
+    {
+      "name": "OpenAI, Learning to reason with LLMs",
+      "url": "https://openai.com/index/learning-to-reason-with-llms/"
+    },
+    {
+      "name": "Rein et al., GPQA",
+      "url": "https://arxiv.org/abs/2311.12022"
+    }
+  ],
+  "series": [
+    {
+      "name": "GPQA Diamond, physics questions",
+      "human": 57.3,
+      "human_source": "https://arxiv.org/abs/2311.12022",
+      "points": [
+        {
+          "date": "2024-05-13",
+          "value": 59.5,
+          "label": "GPT-4o",
+          "source": "https://openai.com/index/learning-to-reason-with-llms/",
+          "note": "single attempt; date of the model's release, scored by OpenAI in September 2024"
+        },
+        {
+          "date": "2024-09-12",
+          "value": 89.4,
+          "label": "o1-preview",
+          "source": "https://openai.com/index/learning-to-reason-with-llms/",
+          "note": "single attempt"
+        },
+        {
+          "date": "2024-12-05",
+          "value": 92.8,
+          "label": "o1",
+          "source": "https://openai.com/index/learning-to-reason-with-llms/",
+          "note": "single attempt, scored September 2024; date of the model's release"
+        }
+      ]
+    }
+  ]
+}

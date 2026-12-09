@@ -1,0 +1,147 @@
+{
+  "id": "protein-structures",
+  "order": 11,
+  "title": "Biology: known protein structures",
+  "short": "Protein structures",
+  "about": "Protein structures worked out by experiment over fifty years, against those predicted by AlphaFold. In one year the predictions went from 350,000 to over 200 million, nearly every protein known to science.",
+  "kind": "series",
+  "unit": "structures",
+  "scale": "log",
+  "headline": "none",
+  "sources": [
+    {
+      "name": "RCSB Protein Data Bank",
+      "url": "https://www.rcsb.org/statistics/growth/overall-structures"
+    },
+    {
+      "name": "EMBL-EBI, AlphaFold 200 million",
+      "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/"
+    },
+    {
+      "name": "Varadi et al., AlphaFold DB in 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/"
+    }
+  ],
+  "series": [
+    {
+      "name": "Solved by experiment (Protein Data Bank)",
+      "points": [
+        {
+          "date": "1976",
+          "value": 13,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "1980",
+          "value": 69,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "1985",
+          "value": 195,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "1990",
+          "value": 507,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "1995",
+          "value": 3812,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2000",
+          "value": 13583,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2005",
+          "value": 34013,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2010",
+          "value": 69484,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2015",
+          "value": 114289,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2020",
+          "value": 172801,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2021",
+          "value": 185385,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2022",
+          "value": 199669,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2023",
+          "value": 214167,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2024",
+          "value": 229621,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        },
+        {
+          "date": "2025",
+          "value": 247219,
+          "source": "https://www.rcsb.org/statistics/growth/overall-structures",
+          "note": "structures released by the end of the year still in the archive, from the RCSB search API"
+        }
+      ]
+    },
+    {
+      "name": "Predicted by AlphaFold",
+      "points": [
+        {
+          "date": "2021-07-22",
+          "value": 350000,
+          "label": "Launch, with the human proteome",
+          "source": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/",
+          "note": "more than 350,000"
+        },
+        {
+          "date": "2022-07-28",
+          "value": 200000000,
+          "label": "Nearly every catalogued protein",
+          "source": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/",
+          "note": "over 200 million"
+        },
+        {
+          "date": "2023-09",
+          "value": 214000000,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/",
+          "note": "over 214 million"
+        }
+      ]
+    }
+  ]
+}
