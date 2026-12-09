@@ -25,7 +25,7 @@
         {
           "date": "2025-11-20",
           "value": 1,
-          "label": "First: Erdős problem 848",
+          "label": "First: Erdős problem 848, with mathematicians",
           "source": "https://www.erdosproblems.com/848",
           "note": "With mathematicians; GPT-5",
           "highlight": true
