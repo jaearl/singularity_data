@@ -9,12 +9,16 @@
   "headline": "none",
   "sources": [
     {
-      "name": "Stanford AI Index",
-      "url": "https://hai.stanford.edu/ai-index"
+      "name": "GLUE leaderboard",
+      "url": "https://gluebenchmark.com/leaderboard"
     },
     {
-      "name": "Epoch AI benchmarking hub",
-      "url": "https://epoch.ai/data/ai-benchmarking-dashboard"
+      "name": "SuperGLUE leaderboard",
+      "url": "https://super.gluebenchmark.com/leaderboard"
+    },
+    {
+      "name": "Stanford AI Index",
+      "url": "https://hai.stanford.edu/ai-index"
     }
   ],
   "series": [
@@ -30,6 +34,20 @@
           "value": 15.3,
           "label": "AlexNet",
           "source": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+        },
+        {
+          "date": "2014-09-17",
+          "value": 6.66,
+          "label": "GoogLeNet",
+          "source": "https://arxiv.org/abs/1502.01852",
+          "note": "the ILSVRC 2014 winner, as cited in the PReLU paper"
+        },
+        {
+          "date": "2015-02-06",
+          "value": 4.94,
+          "label": "PReLU-Net",
+          "source": "https://arxiv.org/abs/1502.01852",
+          "note": "the first result past human level"
         },
         {
           "date": "2015-12-10",
@@ -60,6 +78,75 @@
       ]
     },
     {
+      "name": "GLUE",
+      "released": "2018-04-20",
+      "human": 87.1,
+      "human_source": "https://gluebenchmark.com/leaderboard",
+      "points": [
+        {
+          "date": "2018-04-20",
+          "value": 70,
+          "label": "BiLSTM+ELMo+Attn baseline",
+          "source": "https://gluebenchmark.com/leaderboard"
+        },
+        {
+          "date": "2018-10-11",
+          "value": 80.5,
+          "label": "BERT",
+          "source": "https://gluebenchmark.com/leaderboard"
+        },
+        {
+          "date": "2019-07-26",
+          "value": 88.1,
+          "label": "RoBERTa",
+          "source": "https://gluebenchmark.com/leaderboard",
+          "note": "date of the RoBERTa paper"
+        },
+        {
+          "date": "2019-10-23",
+          "value": 90.3,
+          "label": "T5",
+          "source": "https://gluebenchmark.com/leaderboard",
+          "note": "date of the T5 paper"
+        }
+      ]
+    },
+    {
+      "name": "SuperGLUE",
+      "released": "2019-05-02",
+      "human": 89.8,
+      "human_source": "https://super.gluebenchmark.com/leaderboard",
+      "points": [
+        {
+          "date": "2019-05-02",
+          "value": 69,
+          "label": "BERT baseline",
+          "source": "https://super.gluebenchmark.com/leaderboard"
+        },
+        {
+          "date": "2019-07-26",
+          "value": 84.6,
+          "label": "RoBERTa",
+          "source": "https://super.gluebenchmark.com/leaderboard",
+          "note": "date of the RoBERTa paper"
+        },
+        {
+          "date": "2019-10-23",
+          "value": 89.3,
+          "label": "T5",
+          "source": "https://super.gluebenchmark.com/leaderboard",
+          "note": "date of the T5 paper"
+        },
+        {
+          "date": "2021-01-06",
+          "value": 90.3,
+          "label": "DeBERTa",
+          "source": "https://super.gluebenchmark.com/leaderboard",
+          "note": "top of the leaderboard on this date, per the DeBERTa paper"
+        }
+      ]
+    },
+    {
       "name": "MMLU",
       "released": "2020-09-07",
       "human": 89.8,
@@ -70,6 +157,12 @@
           "value": 43.9,
           "label": "GPT-3 (few-shot)",
           "source": "https://arxiv.org/abs/2009.03300"
+        },
+        {
+          "date": "2022-03-29",
+          "value": 67.5,
+          "label": "Chinchilla",
+          "source": "https://arxiv.org/abs/2203.15556"
         },
         {
           "date": "2023-03-14",
