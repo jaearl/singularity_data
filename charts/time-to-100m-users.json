@@ -5,7 +5,7 @@
   "about": "How long each app took to reach 100 million users, from its launch. Threads counts sign-ups, made easy by existing Instagram accounts; the others count monthly users.",
   "kind": "bars",
   "unit": "months",
-  "scale": "log",
+  "scale": "linear",
   "headline": "none",
   "sources": [
     {

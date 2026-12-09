@@ -1,13 +1,13 @@
 {
   "id": "medicine",
   "order": 12,
-  "title": "Medicine: licensing exam questions",
-  "short": "Medicine",
-  "about": "Questions in the style of the US Medical Licensing Examination that every American doctor must pass. The line is the best published score of its day; the dots are every model Vals AI has run since, most now far above the pass mark of about 60%.",
+  "title": "Medicine: licensing questions answered per mistake",
+  "short": "Medicine, per mistake",
+  "about": "Questions in the style of the US Medical Licensing Examination that every American doctor must pass, counted as how many questions it takes, on average, to meet one wrong answer. Passing takes about 60% right, one mistake in 2.5 questions; the best models now go almost 30 questions per mistake. A few questions are thought to be mislabelled, which caps how high this can go. The line is the best of its day, from papers and Vals AI's runs; each dot is a model.",
   "kind": "series",
-  "unit": "percent",
-  "scale": "linear",
-  "headline": "none",
+  "unit": "questions per mistake",
+  "scale": "log",
+  "headline": "doubling",
   "sources": [
     {
       "name": "Jin et al., MedQA",
@@ -32,722 +32,726 @@
   ],
   "series": [
     {
-      "name": "Best AI score on MedQA (US, four options)",
-      "released": "2020-09-28",
-      "human": 60,
-      "human_label": "Pass mark, about 60%",
+      "name": "Best model of its day",
+      "hue": 0,
+      "human": 2.5,
+      "human_label": "Pass mark, about 60% right",
       "human_source": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000198",
       "points": [
         {
           "date": "2020-09-28",
-          "value": 36.7,
+          "value": 1.58,
           "label": "BioBERT",
           "source": "https://arxiv.org/abs/2203.15827",
-          "note": "the best result when the test was published, as tabled in the LinkBERT paper"
+          "note": "36.7% correct; the best result when the test was published, as tabled in the LinkBERT paper"
         },
         {
           "date": "2022-03-29",
-          "value": 44.6,
+          "value": 1.81,
           "label": "BioLinkBERT",
-          "source": "https://arxiv.org/abs/2203.15827"
+          "source": "https://arxiv.org/abs/2203.15827",
+          "note": "44.6% correct"
         },
         {
           "date": "2022-12-26",
-          "value": 67.6,
+          "value": 3.09,
           "label": "Flan-PaLM",
           "source": "https://arxiv.org/abs/2212.13138",
-          "note": "the first model past the pass mark",
+          "note": "67.6% correct; the first model past the pass mark",
           "highlight": true
         },
         {
           "date": "2023-05-16",
-          "value": 86.5,
+          "value": 7.41,
           "label": "Med-PaLM 2",
-          "source": "https://arxiv.org/abs/2305.09617"
+          "source": "https://arxiv.org/abs/2305.09617",
+          "note": "86.5% correct"
         },
         {
           "date": "2023-11-28",
-          "value": 90.2,
+          "value": 10.2,
           "label": "GPT-4 with Medprompt",
-          "source": "https://arxiv.org/abs/2311.16452"
+          "source": "https://arxiv.org/abs/2311.16452",
+          "note": "90.2% correct"
         },
         {
           "date": "2024-04-29",
-          "value": 91.1,
+          "value": 11.2,
           "label": "Med-Gemini",
-          "source": "https://arxiv.org/abs/2404.18416"
+          "source": "https://arxiv.org/abs/2404.18416",
+          "note": "91.1% correct"
+        },
+        {
+          "date": "2024-08-13",
+          "value": 13,
+          "label": "Grok 2",
+          "source": "https://www.vals.ai/benchmarks/medqa",
+          "note": "92.32% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-09-12",
-          "value": 96,
+          "value": 25,
           "label": "o1-preview",
           "source": "https://arxiv.org/abs/2411.03590",
-          "note": "no special prompting"
+          "note": "96% correct; no special prompting"
+        },
+        {
+          "date": "2024-12-05",
+          "value": 28.7,
+          "label": "o1",
+          "source": "https://www.vals.ai/benchmarks/medqa",
+          "note": "96.52% correct; Vals AI's MedQA run"
         }
       ]
     },
     {
-      "name": "Every model on Vals AI's MedQA board (94)",
+      "name": "Every other model (92)",
       "style": "dots",
       "hue": 0,
       "points": [
         {
           "date": "2023-03-01",
-          "value": 58.47,
+          "value": 2.41,
           "label": "GPT 3.5",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "58.47% correct; Vals AI's MedQA run"
         },
         {
           "date": "2023-11-06",
-          "value": 81.99,
+          "value": 5.55,
           "label": "GPT 4 Turbo",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "81.99% correct; Vals AI's MedQA run"
         },
         {
           "date": "2023-12-11",
-          "value": 53.22,
+          "value": 2.14,
           "label": "Mixtral (8x7B)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "53.22% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-02-26",
-          "value": 56.98,
+          "value": 2.32,
           "label": "Mistral Small (02/2024)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "56.98% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-04-17",
-          "value": 62.14,
+          "value": 2.64,
           "label": "together/mistralai/Mixtral-8x22B-Instruct-v0.1",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "62.14% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-06-20",
-          "value": 83.19,
+          "value": 5.95,
           "label": "Claude 3.5 Sonnet Latest",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "83.19% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-07-18",
-          "value": 72.44,
+          "value": 3.63,
           "label": "GPT 4o Mini",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "72.44% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-07-23",
-          "value": 88.24,
+          "value": 8.5,
           "label": "Llama 3.1 Instruct Turbo (405B)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "88.24% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-07-23",
-          "value": 84.78,
+          "value": 6.57,
           "label": "Llama 3.1 Instruct Turbo (70B)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "84.78% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-07-23",
-          "value": 62.61,
+          "value": 2.67,
           "label": "Llama 3.1 Instruct Turbo (8B)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "62.61% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-08-06",
-          "value": 88.16,
+          "value": 8.45,
           "label": "GPT 4o (2024-08-06)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
-        },
-        {
-          "date": "2024-08-13",
-          "value": 92.32,
-          "label": "Grok 2",
-          "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "88.16% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-08-22",
-          "value": 68.11,
+          "value": 3.14,
           "label": "Jamba 1.5 Large",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "68.11% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-08-22",
-          "value": 55.18,
+          "value": 2.23,
           "label": "Jamba 1.5 Mini",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "55.18% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-09-12",
-          "value": 93.01,
+          "value": 14.3,
           "label": "o1-preview-2024-09-12",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "93.01% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-09-12",
-          "value": 90.22,
+          "value": 10.2,
           "label": "o1-mini-2024-09-12",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "90.22% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-09-19",
-          "value": 77.39,
+          "value": 4.42,
           "label": "Qwen 2.5 Instruct Turbo (72B)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "77.39% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-09-24",
-          "value": 76.53,
+          "value": 4.26,
           "label": "Gemini 1.5 Pro (002)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "76.53% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-11-18",
-          "value": 76.22,
+          "value": 4.21,
           "label": "Mistral Large (11/2024)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
-        },
-        {
-          "date": "2024-12-05",
-          "value": 96.52,
-          "label": "o1",
-          "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "76.22% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-12-11",
-          "value": 81.47,
+          "value": 5.4,
           "label": "Gemini 2.0 Flash (001)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "81.47% correct; Vals AI's MedQA run"
         },
         {
           "date": "2024-12-26",
-          "value": 80.9,
+          "value": 5.24,
           "label": "DeepSeek V3",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "80.9% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-01-20",
-          "value": 90.8,
+          "value": 10.9,
           "label": "DeepSeek R1",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "90.8% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-01-31",
-          "value": 94.83,
+          "value": 19.3,
           "label": "o3 Mini",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "94.83% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-02-24",
-          "value": 90.22,
+          "value": 10.2,
           "label": "Claude 3.7 Sonnet (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "90.22% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-03-06",
-          "value": 52.52,
+          "value": 2.11,
           "label": "Jamba 1.6 Mini",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "52.52% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-03-06",
-          "value": 50.7,
+          "value": 2.03,
           "label": "Jamba 1.6 Large",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "50.7% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-03-13",
-          "value": 80.55,
+          "value": 5.14,
           "label": "Command A",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "80.55% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-03-17",
-          "value": 69.1,
+          "value": 3.24,
           "label": "Mistral Small 3.1 (03/2025)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "69.1% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-03-24",
-          "value": 82,
+          "value": 5.56,
           "label": "DeepSeek V3 (03/24/2025)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "82% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-05",
-          "value": 50.9,
+          "value": 2.04,
           "label": "Llama 4 Scout",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "50.9% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-05",
-          "value": 43.3,
+          "value": 1.76,
           "label": "Llama 4 Maverick",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "43.3% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-09",
-          "value": 90.1,
+          "value": 10.1,
           "label": "Grok 3 Mini Reasoning",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "90.1% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-09",
-          "value": 88.65,
+          "value": 8.81,
           "label": "Grok 3 Mini Reasoning",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "88.65% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-09",
-          "value": 83.85,
+          "value": 6.19,
           "label": "Grok 3",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "83.85% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-14",
-          "value": 91.18,
+          "value": 11.3,
           "label": "GPT 4.1",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "91.18% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-14",
-          "value": 84.63,
+          "value": 6.51,
           "label": "GPT 4.1 Mini",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "84.63% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-14",
-          "value": 68.22,
+          "value": 3.15,
           "label": "GPT 4.1 Nano",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "68.22% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-16",
-          "value": 96.06,
+          "value": 25.4,
           "label": "o3",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.06% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-16",
-          "value": 96.02,
+          "value": 25.1,
           "label": "o4 Mini",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.02% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-17",
-          "value": 91.02,
+          "value": 11.1,
           "label": "Gemini 2.5 Flash Preview 4/17 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "91.02% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-17",
-          "value": 86.73,
+          "value": 7.54,
           "label": "Gemini 2.5 Flash Preview 4/17 (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "86.73% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-04-29",
-          "value": 90.62,
+          "value": 10.7,
           "label": "Qwen 3 (235B)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "90.62% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-05-22",
-          "value": 92.87,
+          "value": 14,
           "label": "Claude Opus 4 (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.87% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-05-22",
-          "value": 92.71,
+          "value": 13.7,
           "label": "Claude Sonnet 4 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.71% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-05-22",
-          "value": 90.35,
+          "value": 10.4,
           "label": "Claude Sonnet 4 (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "90.35% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-06-05",
-          "value": 93.14,
+          "value": 14.6,
           "label": "Gemini 2.5 Pro Exp",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "93.14% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-07-09",
-          "value": 92.49,
+          "value": 13.3,
           "label": "Grok 4",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.49% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-07-12",
-          "value": 83.97,
+          "value": 6.24,
           "label": "Kimi K2 Instruct",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "83.97% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-03",
-          "value": 89.97,
+          "value": 9.97,
           "label": "GLM 4.5",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "89.97% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-05",
-          "value": 93.59,
+          "value": 15.6,
           "label": "Claude Opus 4.1 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "93.59% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-05",
-          "value": 92.53,
+          "value": 13.4,
           "label": "Claude Opus 4.1 (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.53% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-05",
-          "value": 91.36,
+          "value": 11.6,
           "label": "GPT OSS 120B",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "91.36% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-05",
-          "value": 82.88,
+          "value": 5.84,
           "label": "GPT OSS 20B",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "82.88% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-07",
-          "value": 96.32,
+          "value": 27.2,
           "label": "GPT 5",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.32% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-07",
-          "value": 96.06,
+          "value": 25.4,
           "label": "GPT 5 Mini",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.06% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-07",
-          "value": 93.26,
+          "value": 14.8,
           "label": "GPT 5 Nano",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "93.26% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-08-12",
-          "value": 78.23,
+          "value": 4.59,
           "label": "Mistral Medium 3.1 (05/2025)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "78.23% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-18",
-          "value": 89.47,
+          "value": 9.5,
           "label": "Magistral Medium 1.2 (09/2025)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "89.47% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-18",
-          "value": 82.36,
+          "value": 5.67,
           "label": "Magistral Small 1.2 (09/2025)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "82.36% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-19",
-          "value": 92.07,
+          "value": 12.6,
           "label": "Grok 4 Fast (Reasoning)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.07% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-19",
-          "value": 75.36,
+          "value": 4.06,
           "label": "Grok 4 Fast (Non-Reasoning)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "75.36% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-24",
-          "value": 87.38,
+          "value": 7.92,
           "label": "Qwen 3 Max Preview",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "87.38% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-24",
-          "value": 87.37,
+          "value": 7.92,
           "label": "Qwen 3 Max",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "87.37% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-25",
-          "value": 91.43,
+          "value": 11.7,
           "label": "Gemini 2.5 Flash Preview (9/25) (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "91.43% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-25",
-          "value": 91.17,
+          "value": 11.3,
           "label": "Gemini 2.5 Flash Preview (9/25) (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "91.17% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-25",
-          "value": 88.87,
+          "value": 8.98,
           "label": "Gemini 2.5 Flash Lite (9/25) (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "88.87% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-25",
-          "value": 80.33,
+          "value": 5.08,
           "label": "Gemini 2.5 Flash Lite (9/25) (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "80.33% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-29",
-          "value": 94.71,
+          "value": 18.9,
           "label": "Claude Sonnet 4.5 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "94.71% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-29",
-          "value": 93.92,
+          "value": 16.4,
           "label": "DeepSeek V3.2 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "93.92% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-29",
-          "value": 89.45,
+          "value": 9.48,
           "label": "DeepSeek V3.2 (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "89.45% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-09-30",
-          "value": 92.22,
+          "value": 12.9,
           "label": "GLM 4.6",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.22% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-10-15",
-          "value": 79.57,
+          "value": 4.89,
           "label": "Claude Haiku 4.5 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "79.57% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-11-06",
-          "value": 92.59,
+          "value": 13.5,
           "label": "Kimi K2 Thinking",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.59% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-11-13",
-          "value": 96.38,
+          "value": 27.6,
           "label": "GPT 5.1",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.38% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-11-18",
-          "value": 96.03,
+          "value": 25.2,
           "label": "Gemini 3 Pro (11/25)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.03% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-11-19",
-          "value": 92.08,
+          "value": 12.6,
           "label": "Grok 4.1 Fast (Reasoning)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.08% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-11-19",
-          "value": 76.03,
+          "value": 4.17,
           "label": "Grok 4.1 Fast Non-Reasoning",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "76.03% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-11-24",
-          "value": 95.88,
+          "value": 24.3,
           "label": "Claude Opus 4.5 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "95.88% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-11-24",
-          "value": 93.16,
+          "value": 14.6,
           "label": "Claude Opus 4.5 (Nonthinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "93.16% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-12-02",
-          "value": 82.23,
+          "value": 5.63,
           "label": "Mistral Large 3",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "82.23% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-12-11",
-          "value": 94.13,
+          "value": 17,
           "label": "GPT 5.2",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "94.13% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-12-17",
-          "value": 95.81,
+          "value": 23.9,
           "label": "Gemini 3 Flash (12/25)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "95.81% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-12-22",
-          "value": 93.74,
+          "value": 16,
           "label": "GLM 4.7",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "93.74% correct; Vals AI's MedQA run"
         },
         {
           "date": "2025-12-23",
-          "value": 91.16,
+          "value": 11.3,
           "label": "MiniMax-M2.1",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "91.16% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-01-27",
-          "value": 94.37,
+          "value": 17.8,
           "label": "Kimi K2.5",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "94.37% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-02-05",
-          "value": 95.41,
+          "value": 21.8,
           "label": "Claude Opus 4.6 (Thinking)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "95.41% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-02-11",
-          "value": 94.27,
+          "value": 17.5,
           "label": "GLM 5",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "94.27% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-02-12",
-          "value": 92.53,
+          "value": 13.4,
           "label": "MiniMax-M2.5",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.53% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-02-16",
-          "value": 95.21,
+          "value": 20.9,
           "label": "Qwen 3.5 Plus",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "95.21% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-02-17",
-          "value": 94.55,
+          "value": 18.3,
           "label": "Grok 4.20 (Reasoning)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "94.55% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-02-17",
-          "value": 92.06,
+          "value": 12.6,
           "label": "Claude Sonnet 4.6",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "92.06% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-02-19",
-          "value": 96.37,
+          "value": 27.5,
           "label": "Gemini 3.1 Pro Preview (02/26)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.37% correct; Vals AI's MedQA run"
         },
         {
           "date": "2026-03-05",
-          "value": 96.09,
+          "value": 25.6,
           "label": "GPT 5.4 (xhigh)",
           "source": "https://www.vals.ai/benchmarks/medqa",
-          "note": "Vals AI's MedQA run"
+          "note": "96.09% correct; Vals AI's MedQA run"
         }
       ]
     }
