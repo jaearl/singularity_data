@@ -16,7 +16,6 @@ One file per chart, in `charts/`. The page shows them in the order of their `ord
 | `training-compute.json` | Training compute of notable models |
 | `compute-per-dollar.json` | Computing power per $1,000, since 1945 |
 | `cost-of-intelligence.json` | The cost of a fixed level of intelligence |
-| `time-to-100m-users.json` | Time to 100 million users |
 | `world-gdp.json` | World output over 2,000 years |
 
 ## A chart file
